@@ -285,7 +285,7 @@ def reindex():
     s = re.sub(r"(  <!-- ITEMS: newest first -->\n).*?(</channel>)", lambda m: m.group(1) + items + m.group(2), s, flags=re.S)
     write("feed.xml", s)
     # sitemap
-    urls = ["index.html", "briefs/index.html", "weekly/index.html", "deep-dives/index.html", "about.html", "companies/spacex.html"] + [f"layers/{l}.html" for l in LAYERS]
+    urls = ["index.html", "briefs/index.html", "weekly/index.html", "deep-dives/index.html", "about.html", "companies/index.html", "companies/spacex.html"] + [f"layers/{l}.html" for l in LAYERS]
     body = "".join(f"  <url><loc>{BASE}{u}</loc></url>\n" for u in urls)
     body += "".join(f'  <url><loc>{BASE}briefs/{p["slug"]}.html</loc><lastmod>{p["date"]}</lastmod></url>\n' for p in posts)
     body += "".join(f'  <url><loc>{BASE}weekly/{w["slug"]}.html</loc><lastmod>{w["date"]}</lastmod></url>\n' for w in weeks)

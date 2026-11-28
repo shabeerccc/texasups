@@ -504,3 +504,8 @@ em.meta { font-style: normal; font: 500 .68rem/1 var(--font-mono); text-transfor
 .field-error { margin: 0; font-size: .86rem; color: var(--amber-text); min-height: 0; }
 .field-error:empty { display: none; }
 .contact-form input[aria-invalid="true"] { border-color: var(--amber-text); }
+.interest.company-link { display: inline-flex; align-items: center; text-decoration: none; color: var(--cyan); border-color: var(--cyan); background: var(--cyan-dim); font-weight: 600; }
+.interest.company-link:hover { color: var(--on-accent); background: var(--cyan); }
+.card.coming { border-style: dashed; }
+.nav a { white-space: nowrap; }
+@media (min-width: 761px) and (max-width: 1100px) { .nav { gap: 0; } .nav a { padding: 8px 8px; font-size: .88rem; } }

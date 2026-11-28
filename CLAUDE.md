@@ -144,6 +144,9 @@ Use `tools/publish.py` (it only writes the static HTML; the site has no build st
   brief supersedes (with its source). Edits to facts on the page go through Stage 2 like a brief.
 - Same rules as briefs: every fact cites an opened source, inferences in the analysis box, no
   investment content (company revenue and spending are fine; valuations, prices and ratings are not).
+- Company pages are reached from the **Companies** link in every page header (`companies/index.html`, a card per
+  company), the "SpaceX across the pipe" chip on the home map, and the footer. A new company page gets a card on
+  the hub and an entry in the sitemap list in `tools/publish.py`.
 - More companies (Tesla, Nvidia) may follow in the same format when the owner asks.
 
 ## Videos (Deep dives)
