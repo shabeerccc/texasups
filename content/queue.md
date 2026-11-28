@@ -25,6 +25,18 @@ Stage 2 pass. These lines are leads from the owner's research, not sources.
    Leads (owner's research PDF, Nov 28 2026): IDC Q3 2026 preliminary results; Mercury Research
    via Tom's Hardware; Intel Q3 2026 earnings release; Apple Newsroom (M5 Max); AMD; Nvidia
    newsroom (RTX Spark); Notebookcheck. Strong candidate for an AI Stack episode.
+   Sites this story needs (owner adding to the allowlist): www.tomshardware.com, www.idc.com,
+   my.idc.com, www.intc.com, www.businesswire.com, www.apple.com, www.amd.com,
+   www.notebookcheck.net, 9to5mac.com, www.qualcomm.com (nvidianews.nvidia.com already allowed).
+   Test each with one polite request first. If the core sources (IDC shipments, Mercury share via
+   Tom's Hardware, Intel's Q3 release) are still blocked, leave this item at #1 untouched and move
+   on to #2; don't publish a thinner version.
+   Handling: (a) Qualcomm ~1% is the owner's estimate: find a published figure, otherwise put it
+   in the analysis box labelled as ours. (b) RTX Spark benchmarks are unverified leaks: keep them
+   out, or mark them clearly as unverified; compare on published specs (memory bandwidth, cores,
+   unified memory). (c) Intel results only for what they show about factory capacity and market
+   shifts (client -5%, data center +78%), never stock or valuation talk. (d) Overall share blends
+   (Intel ~60%, AMD ~25%, Apple ~13%) are derived numbers: label them as our analysis.
 2. **Memory chip revenue up 369% while shipments grew ~4% (Q3 2026).** AI buyers lock up DRAM/HBM
    supply, so the jump is price, not volume, and it is already pushing up phone and laptop prices.
    Maps to: pumping-station, water-tower. Lead: TechRadar Pro citing Counterpoint Research,
