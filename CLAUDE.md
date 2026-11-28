@@ -115,16 +115,20 @@ Use `tools/publish.py` (it only writes the static HTML; the site has no build st
    (6 newest), briefs index, layer hubs, map story counts and "Latest story" links, RSS, sitemap.
 5. If a draft fails verification for good, delete `briefs/<slug>.html` and its spec; publish nothing.
 
-## Weekly: State of the pipe (owner's option A)
+## Weekly: State of the pipe (fully automatic during the test window)
 
 - Every Sunday a scheduled run drafts `content/weekly/YYYY-MM-DD-state-of-the-pipe.json` from
   that week's VERIFIED briefs only (no new claims): the thread tying the week together, then one
   short section per stage that moved (pipe order), then links to the week's briefs.
 - `python3 tools/publish.py weekly-draft <spec>`, then a separate Stage 2 verifier checks every
-  summary against its brief and the thread for fairness.
-- **Space Techie's take is the owner's own words.** Never write it for them. The run ends by asking
-  the owner for it; `weekly-publish` refuses while `take_html` is empty. Publish (with
-  `--verified`) only after the owner's take is added and Stage 2 passed. Never commit a draft.
+  summary against its brief and the thread for fairness. On a clean pass:
+  `weekly-publish <spec> --verified YYYY-MM-DD`, commit, push. No owner sign-off needed
+  (owner's decision, 2026-11-28, while the site is only on GitHub Pages).
+- **"Space Techie's take" is the owner's own words only. Never write it, paraphrase their
+  past posts into it, or imply they wrote anything.** Leave `take_html` empty and the section is
+  omitted. If the owner sends a take, add it verbatim and republish.
+- Before moving to txsejournal.com, ask the owner whether to switch back to requiring their take
+  (option A).
 
 ## Videos (Deep dives)
 

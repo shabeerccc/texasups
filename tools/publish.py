@@ -30,15 +30,16 @@ SPEC.json fields:
                "analysis": true}]   (analysis=true labels the link as our own inference;
              reindex adds the reverse link to the other brief automatically)
 
-Weekly "State of the pipe" (option A: needs the owner's take before it can publish):
+Weekly "State of the pipe" (fully automatic during the test window; the take section only
+appears when the owner supplies take_html, and is never written for them):
 
   python3 tools/publish.py weekly-draft   WEEKLY_SPEC.json
   python3 tools/publish.py weekly-publish WEEKLY_SPEC.json --verified YYYY-MM-DD
 
 WEEKLY_SPEC.json fields: slug ("YYYY-MM-DD-state-of-the-pipe"), date, title, dek, week_label,
   thread_html (the paragraph tying the week together), sections [{"layer": slug, "html": ...}]
-  in pipe order, briefs [slugs of that week's verified briefs], take_html (the owner's own
-  words; weekly-publish refuses while it is empty).
+  in pipe order, briefs [slugs of that week's verified briefs], take_html (optional: the owner's
+  own words only; leave empty and the section is omitted).
 """
 from collections import defaultdict
 import datetime, email.utils, glob, html, json, os, re, sys
@@ -303,8 +304,7 @@ def build_weekly(spec, verified):
 {x["html"]}
       </div>''' for x in spec["sections"])
     take = spec.get("take_html", "").strip()
-    take_block = (f'    <aside class="take"><span class="take-by">Space Techie\'s take</span>\n{take}\n    </aside>' if take else
-                  '    <aside class="take pending"><span class="take-by">Space Techie\'s take</span><p>Waiting for the owner\'s take. This issue cannot publish without it.</p></aside>')
+    take_block = (f"\n    <h2>Space Techie's take</h2>\n    <aside class=\"take\"><span class=\"take-by\">Space Techie's take</span>\n{take}\n    </aside>\n" if take else "")
     blist = "\n".join(f'        <li><a href="../briefs/{b}.html">{by_slug[b]["title"]}</a></li>' for b in spec["briefs"] if b in by_slug)
     main = f'''<main id="main">
 <script type="application/json" id="post-meta">{json.dumps(meta, ensure_ascii=False)}</script>
@@ -331,9 +331,7 @@ def build_weekly(spec, verified):
 {secs}
     </div>
 
-    <h2>Space Techie's take</h2>
 {take_block}
-
     <h2>This week's briefs</h2>
     <ul class="week-briefs">
 {blist}
@@ -355,7 +353,6 @@ def main():
         spec = json.load(open(sys.argv[2], encoding="utf-8"))
         verified = ""
         if cmd == "weekly-publish":
-            if not spec.get("take_html", "").strip(): sys.exit("weekly-publish refused: take_html (the owner's take) is empty")
             if "--verified" not in sys.argv: sys.exit("weekly-publish needs --verified YYYY-MM-DD (only after a clean Stage 2 pass)")
             verified = sys.argv[sys.argv.index("--verified") + 1]; datetime.date.fromisoformat(verified)
         build_weekly(spec, verified)
