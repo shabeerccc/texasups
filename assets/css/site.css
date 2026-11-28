@@ -374,3 +374,6 @@ tr:last-child td { border-bottom: 0; }
 .site-footer a { color: var(--text-3); text-decoration: none; }
 .site-footer a:hover { color: var(--cyan); }
 .footer-note { margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--border-soft); font-size: .8rem; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+
+/* secondary water-pipe label next to a plain name */
+em.meta { font-style: normal; font: 500 .68rem/1 var(--font-mono); text-transform: uppercase; letter-spacing: .08em; color: var(--text-3); margin-left: 6px; }
