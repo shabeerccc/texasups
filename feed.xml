@@ -2,43 +2,43 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>Tech, Space &amp; Energy Journal</title>
-  <link>https://shabeerccc.github.io/texasups/</link>
-  <atom:link href="https://shabeerccc.github.io/texasups/feed.xml" rel="self" type="application/rss+xml"/>
+  <link>https://txsejournal.com/</link>
+  <atom:link href="https://txsejournal.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Daily briefs and video deep dives on AI infrastructure, SpaceX, Tesla and physical robotics.</description>
   <language>en-us</language>
   <!-- ITEMS: newest first -->
   <item>
     <title>PC Shipments Fell 20.1% in Q3 as Intel Prioritizes Xeon Supply</title>
-    <link>https://shabeerccc.github.io/texasups/briefs/2026-11-28-pc-chip-war-q3-2026.html</link>
-    <guid>https://shabeerccc.github.io/texasups/briefs/2026-11-28-pc-chip-war-q3-2026.html</guid>
+    <link>https://txsejournal.com/briefs/2026-11-28-pc-chip-war-q3-2026.html</link>
+    <guid>https://txsejournal.com/briefs/2026-11-28-pc-chip-war-q3-2026.html</guid>
     <pubDate>Sat, 28 Nov 2026 16:00:00 +0000</pubDate>
     <description>62.7 million PCs shipped in Q3, down 20.1%. Intel took desktop share back from AMD, prioritized Xeon supply, and now faces Arm chips sold on up to 128GB of unified memory.</description>
   </item>
   <item>
     <title>DRAM Revenue Jumped 369% While Shipments Grew About 4%</title>
-    <link>https://shabeerccc.github.io/texasups/briefs/2026-11-28-dram-revenue-369-percent-price-not-volume.html</link>
-    <guid>https://shabeerccc.github.io/texasups/briefs/2026-11-28-dram-revenue-369-percent-price-not-volume.html</guid>
+    <link>https://txsejournal.com/briefs/2026-11-28-dram-revenue-369-percent-price-not-volume.html</link>
+    <guid>https://txsejournal.com/briefs/2026-11-28-dram-revenue-369-percent-price-not-volume.html</guid>
     <pubDate>Sat, 28 Nov 2026 15:30:00 +0000</pubDate>
     <description>Q3 DRAM revenue hit nearly $200 billion on about 4% more bits. A 16Gb DDR5 chip went from $8.70 to $48 in a year, and phone and PC shipments fell about 20%.</description>
   </item>
   <item>
     <title>FCC Clears 1 Million Orbital Data Centers; Four of Six Shells Await a Debris Plan</title>
-    <link>https://shabeerccc.github.io/texasups/briefs/2026-11-28-fcc-starmind-million-orbital-data-centers.html</link>
-    <guid>https://shabeerccc.github.io/texasups/briefs/2026-11-28-fcc-starmind-million-orbital-data-centers.html</guid>
+    <link>https://txsejournal.com/briefs/2026-11-28-fcc-starmind-million-orbital-data-centers.html</link>
+    <guid>https://txsejournal.com/briefs/2026-11-28-fcc-starmind-million-orbital-data-centers.html</guid>
     <pubDate>Sat, 28 Nov 2026 14:02:00 +0000</pubDate>
     <description>The FCC&#x27;s Starmind order grants 500–1,002 km orbits and sets 2033–2040 deadlines. No satellite may fly above 600 km until SpaceX files a final debris plan.</description>
   </item>
   <item>
     <title>SpaceX Turns Down Up to $738M in BEAD Grants and Keeps the Rural Locations</title>
-    <link>https://shabeerccc.github.io/texasups/briefs/2026-11-28-spacex-declines-bead-subsidies.html</link>
-    <guid>https://shabeerccc.github.io/texasups/briefs/2026-11-28-spacex-declines-bead-subsidies.html</guid>
+    <link>https://txsejournal.com/briefs/2026-11-28-spacex-declines-bead-subsidies.html</link>
+    <guid>https://txsejournal.com/briefs/2026-11-28-spacex-declines-bead-subsidies.html</guid>
     <pubDate>Sat, 28 Nov 2026 14:01:00 +0000</pubDate>
     <description>Under NTIA&#x27;s new zero-outlay agreement, Starlink still has to deliver 100/20 Mbps and hand out free dishes. In exchange, states lose financial audits and default penalties.</description>
   </item>
   <item>
     <title>Tesla&#x27;s $29,990 Cybercab Won&#x27;t Move Without a $299-a-Month Subscription</title>
-    <link>https://shabeerccc.github.io/texasups/briefs/2026-11-28-tesla-cybercab-orders-subscription.html</link>
-    <guid>https://shabeerccc.github.io/texasups/briefs/2026-11-28-tesla-cybercab-orders-subscription.html</guid>
+    <link>https://txsejournal.com/briefs/2026-11-28-tesla-cybercab-orders-subscription.html</link>
+    <guid>https://txsejournal.com/briefs/2026-11-28-tesla-cybercab-orders-subscription.html</guid>
     <pubDate>Sat, 28 Nov 2026 14:00:00 +0000</pubDate>
     <description>Invite-only orders opened Nov 13. A 47.6 kWh pack, 165 Wh/mi, and a mandatory subscription, while NHTSA weighs whether a car with no brake pedal meets the safety rules.</description>
   </item>

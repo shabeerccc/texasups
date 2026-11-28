@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /briefs/_template.html
 Disallow: /deep-dives/_template.html
-Sitemap: https://shabeerccc.github.io/texasups/sitemap.xml
+Sitemap: https://txsejournal.com/sitemap.xml

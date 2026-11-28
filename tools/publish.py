@@ -45,7 +45,7 @@ from collections import defaultdict
 import datetime, email.utils, glob, html, json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BASE = "https://shabeerccc.github.io/texasups/"
+BASE = "https://txsejournal.com/"
 LAYERS = ["reservoir", "pumping-station", "mains", "water-tower", "treatment", "tap", "regulation", "financial-plumbing"]
 PLAIN = {"reservoir": "Power &amp; money", "pumping-station": "Chips &amp; factories", "mains": "Grid, cables &amp; satellites",
          "water-tower": "Data centers &amp; clouds", "treatment": "AI models", "tap": "Apps, cars &amp; robots",

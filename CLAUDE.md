@@ -3,8 +3,9 @@
 This repo is the **Tech, Space & Energy Journal** website (domain: txsejournal.com), home of the
 "AI Stack" YouTube series from the Space Techie channel (AI infrastructure,
 SpaceX, Tesla, physical robotics). It is a static site for GitHub Pages: plain HTML/CSS
-plus a little vanilla JS, no framework and no build step. Every link is **relative**,
-because a project Pages site is served from `/texasups/`.
+plus a little vanilla JS, no framework and no build step. It is served at
+**https://txsejournal.com/** (the `CNAME` file). Keep internal links **relative** so the site
+also works from any preview URL; only canonical/og/RSS/sitemap URLs are absolute (txsejournal.com).
 
 ## Data sources: READ-ONLY, always
 
@@ -97,8 +98,8 @@ unearned superlatives ("revolutionary", "game-changing").
    - flags AI-sounding filler, reflexive caveats, clichés and superlatives;
    - checks the investment-content ban.
 3. On failure, fix the specific claims or lines it names and verify again.
-   **A clean Stage 2 pass is enough to publish.** No human sign-off is needed during the
-   test window (owner's decision, 2026-11-28).
+   **A clean Stage 2 pass is enough to publish.** No human sign-off is needed (owner's
+   decision, 2026-11-28).
 
 ## Publishing a post
 
@@ -127,8 +128,8 @@ Use `tools/publish.py` (it only writes the static HTML; the site has no build st
 - **"Space Techie's take" is the owner's own words only. Never write it, paraphrase their
   past posts into it, or imply they wrote anything.** Leave `take_html` empty and the section is
   omitted. If the owner sends a take, add it verbatim and republish.
-- Before moving to txsejournal.com, ask the owner whether to switch back to requiring their take
-  (option A).
+- The site is live on txsejournal.com. The owner decides whether the weekly issue should wait for
+  their take again (option A); until they say so, it stays fully automatic.
 
 ## Videos (Deep dives)
 
@@ -146,9 +147,11 @@ Use `tools/publish.py` (it only writes the static HTML; the site has no build st
 
 ## Branches and Pages
 
-- Test window: work on `claude/dazzling-shannon-13zh11`. GitHub Pages points at that branch.
-- Don't push to `main` until the owner approves. After approval, merge to `main` and
-  switch Pages and the custom domain over.
+- GitHub Pages publishes branch `claude/dazzling-shannon-13zh11` to https://txsejournal.com
+  (custom domain via the `CNAME` file; owner approved going live on 2026-11-28). The daily and
+  weekly scheduled tasks push to this branch, so it IS the live site: every push goes public.
+- `main` is optional: update it only by a pull request the owner approves. Never push to it directly.
+- Never delete or change the `CNAME` file without the owner's say-so.
 
 ## Brand
 
@@ -156,7 +159,6 @@ Use `tools/publish.py` (it only writes the static HTML; the site has no build st
   (it's also the Texas Stock Exchange's name). The domain txsejournal.com is only the address.
 - "AI Stack" is the video series; "Space Techie" is the channel/host name.
   X: https://x.com/shabeerdreams (linked as "Follow on X" in the header, footer and after each brief).
-- Custom domain (txsejournal.com) is on hold: do NOT add a CNAME file until the owner says so.
 - Never use or link texasUPS.com (UPS trademark).
 - Logo: ringed planet with amber spark (`assets/img/logo-color.svg` on dark, `logo-light-bg.svg`
   on light, `logo-white.svg` one-colour, `favicon.svg` adapts to light/dark tabs). Lockup:
