@@ -37,7 +37,8 @@
   color-scheme: dark;
 }
 /* Light theme: follows the device unless the visitor picked a theme */
-@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) {
+/* Light is the default; dark only when the visitor picks it (data-theme="dark") */
+:root:not([data-theme="dark"]) {
   --bg: #f7f8fb; --bg-2: #eef1f7; --card: #ffffff; --card-2: #f3f5fa;
   --border: #d5dce9; --border-soft: #e5e9f2;
   --text: #0b1220; --text-2: #3b4661; --text-3: #5f6b86;
@@ -47,7 +48,7 @@
   --on-accent: #ffffff; --text-body: #1f2a44; --tag-reg: #8f5300; --tag-fin: #5547c9; --ok: #137a4b;
   --header-bg: rgba(255,255,255,.85); --card-hover-border: #b6c1d6; --flow-dash: rgba(255,255,255,.95);
   color-scheme: light;
-} }
+}
 :root[data-theme="light"] {
   --bg: #f7f8fb; --bg-2: #eef1f7; --card: #ffffff; --card-2: #f3f5fa;
   --border: #d5dce9; --border-soft: #e5e9f2;
@@ -448,7 +449,7 @@ em.meta { font-style: normal; font: 500 .68rem/1 var(--font-mono); text-transfor
 .theme-toggle svg { width: 18px; height: 18px; }
 .theme-toggle .sun { display: none; }
 .logo-on-light { display: none; }
-@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) .logo-on-light { display: inline; } :root:not([data-theme="dark"]) .logo-on-dark { display: none; } :root:not([data-theme="dark"]) .theme-toggle .sun { display: block; } :root:not([data-theme="dark"]) .theme-toggle .moon { display: none; } }
+:root:not([data-theme="dark"]) .logo-on-light { display: inline; } :root:not([data-theme="dark"]) .logo-on-dark { display: none; } :root:not([data-theme="dark"]) .theme-toggle .sun { display: block; } :root:not([data-theme="dark"]) .theme-toggle .moon { display: none; }
 :root[data-theme="light"] .logo-on-light { display: inline; }
 :root[data-theme="light"] .logo-on-dark { display: none; }
 :root[data-theme="light"] .theme-toggle .sun { display: block; }

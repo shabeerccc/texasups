@@ -190,7 +190,7 @@ Use `tools/publish.py` (it only writes the static HTML; the site has no build st
 Background `#0a0f1c`, text `#eef2ff`, cyan `#38d6e0`, amber key-node `#f5a623`,
 purple financial layer `#8b7cf6`, card `#121a2e`, border `#2a3550`.
 Headings in Space Grotesk, body in Inter. All tokens live in `assets/css/site.css`.
-Light mode: the site follows the visitor's device setting, and the header toggle overrides it
-(saved in localStorage). Light tokens live under `prefers-color-scheme: light` and
-`[data-theme="light"]` in `site.css`. Never hardcode colours; use the tokens so both themes work.
+Light mode is the default for everyone (owner's choice, 2026-11-28); the header toggle switches
+to dark and the choice is saved in localStorage. Light tokens live under
+`:root:not([data-theme="dark"])` and `[data-theme="light"]` in `site.css`; the `:root` values are the dark set. Never hardcode colours; use the tokens so both themes work.
 The header shows `logo-color.svg` on dark and `logo-light-bg.svg` on light.

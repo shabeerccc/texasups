@@ -10,13 +10,12 @@
     });
   }
 
-  // Theme toggle: follows the device by default; a click picks light/dark and remembers it.
+  // Theme toggle: light by default; a click switches light/dark and remembers it.
   var root = document.documentElement;
   var themeBtn = document.querySelector('.theme-toggle');
   if (themeBtn) {
     themeBtn.addEventListener('click', function () {
-      var current = root.getAttribute('data-theme') ||
-        (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+      var current = root.getAttribute('data-theme') || 'light';
       var next = current === 'light' ? 'dark' : 'light';
       root.setAttribute('data-theme', next);
       try { localStorage.setItem('theme', next); } catch (e) {}
