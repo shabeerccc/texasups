@@ -9,24 +9,40 @@ Stage 2 pass. These lines are leads from the owner's research, not sources.
 
 ## Up next
 
-1. **Memory chip revenue up 369% while shipments grew ~4% (Q3 2026).** AI buyers lock up DRAM/HBM
+1. **The PC chip war nobody is watching (Q3 2026).** Five chipmakers fight over a market that
+   shrank 20.1% in Q3 (IDC: 62.7M units). x86: Intel ~69.7% / AMD 30.3% of x86 client CPUs
+   (AMD's first time above 30%, up from 24.1%; Mercury Research). Arm: ~14.4% of PCs, almost all
+   Apple; Qualcomm is tiny despite years of Snapdragon laptops (~1% is the OWNER'S ESTIMATE,
+   not a published figure: label it as analysis or find a sourced number). Nvidia's RTX Spark
+   (20-core Arm CPU with MediaTek, Blackwell GPU, up to 128GB unified memory, ~300 GB/s reported)
+   enters vs Apple M5 Max (up to 614 GB/s), AMD Ryzen AI Max+ 395 (256 GB/s), Intel Core Ultra
+   X9 388H. Mechanism to explain: x86 vs Arm, why unified-memory bandwidth decides local AI,
+   CUDA as Nvidia's moat, and Intel moving fab capacity from PC chips to Xeon (data center
+   revenue +78% to $7.3bn; client revenue $8.1bn, -5%; Intel expects 2026 PC units ~-12%).
+   Link to the memory-price story: higher memory/component costs are a stated cause of the drop.
+   Maps to: pumping-station (primary), tap. Rules: leaked benchmarks stay out unless clearly
+   labelled as unverified; market-share blends are our analysis; no stock talk.
+   Leads (owner's research PDF, Nov 28 2026): IDC Q3 2026 preliminary results; Mercury Research
+   via Tom's Hardware; Intel Q3 2026 earnings release; Apple Newsroom (M5 Max); AMD; Nvidia
+   newsroom (RTX Spark); Notebookcheck. Strong candidate for an AI Stack episode.
+2. **Memory chip revenue up 369% while shipments grew ~4% (Q3 2026).** AI buyers lock up DRAM/HBM
    supply, so the jump is price, not volume, and it is already pushing up phone and laptop prices.
    Maps to: pumping-station, water-tower. Lead: TechRadar Pro citing Counterpoint Research,
    https://www.techradar.com/pro/memory-price-skyrockets-as-demand-for-ai-data-centers-drives-369-percent-year-over-year-surge
    (prefer Counterpoint's own release if reachable).
-2. **SpaceX's $74B+ AI compute campuses: Starbase, TX (>$24B, self-generated power) and Cochise
+3. **SpaceX's $74B+ AI compute campuses: Starbase, TX (>$24B, self-generated power) and Cochise
    County, AZ (~$50B).** Gigawatts, on-site power, jobs. Maps to: reservoir, water-tower.
    Lead was a stock-news site: find SpaceX's own announcement, Reuters, or other primary reporting.
-3. **SK hynix MARS: several AI servers share one pool of conversation (KV-cache) memory
+4. **SK hynix MARS: several AI servers share one pool of conversation (KV-cache) memory
    (Supercomputing 2026, Nov 20).** Maps to: pumping-station, treatment.
    Lead: https://news.skhynix.com/en/sc26-ai-hpc-exhibition/
-4. **Marvell Photonic Fabric: optical links connect memory and processors across racks
+5. **Marvell Photonic Fabric: optical links connect memory and processors across racks
    (Supercomputing 2026).** Maps to: pumping-station, mains. Lead (primary):
    https://investor.marvell.com/news-events/press-releases/detail/1043/marvell-scales-connectivity-to-address-ai-infrastructures-next-bottleneck-at-supercomputing-2026
-5. **Tesla Powercore solid-state transformer: grid power straight to 800V DC (RE+, Nov 17).**
+6. **Tesla Powercore solid-state transformer: grid power straight to 800V DC (RE+, Nov 17).**
    Fewer conversion steps, less loss. Maps to: mains, reservoir. pv-tech.org refuses automated
    readers: use Tesla's own page or Electrek.
-6. **Ciena + Internet2: 800 Gb/s over 2,104 km of installed fibre with a pluggable optic.**
+7. **Ciena + Internet2: 800 Gb/s over 2,104 km of installed fibre with a pluggable optic.**
    Maps to: mains. Lead:
    https://www.telecomtv.com/content/access-evolution/ciena-and-internet2-reach-industry-record-for-longest-terrestrial-800-gbit-s-coherent-pluggable-link-56704/
 
