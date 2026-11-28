@@ -72,6 +72,8 @@ Stage 2 pass. These lines are leads from the owner's research, not sources.
    Industry consolidation: Marvell agreed (Nov 2, 2026) to acquire Lumentum, closing expected H1 2028,
    NOT completed. No share prices or analyst views. Fold in Marvell's Supercomputing 2026 Photonic
    Fabric (primary): https://investor.marvell.com/news-events/press-releases/detail/1043/marvell-scales-connectivity-to-address-ai-infrastructures-next-bottleneck-at-supercomputing-2026
+   pr.tsmc.com refuses automated readers: cite TSMC's COUPE role through Tom's Hardware,
+   TrendForce or Taiwan News reporting instead.
    Maps to: pumping-station (primary), mains. Leads (owner's research PDF 'AI Hardware Supply Chain', Nov 28 2026; its sections 8–10 and all stock, ETF, analyst-target and earnings-guidance content are OFF-LIMITS): Marvell/Lumentum SEC Form 425; TSMC; Taiwan News
    (test and alignment tools); Tom's Hardware (glass roadmap); TrendForce; Creative Strategies.
 6. **Transformer shortage, and Tesla's solid-state alternative.** Generator step-up transformer
