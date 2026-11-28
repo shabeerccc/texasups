@@ -91,14 +91,18 @@ unearned superlatives ("revolutionary", "game-changing").
 
 ## Publishing a post
 
-1. Copy `briefs/_template.html`, or `deep-dives/_template.html` for a deep dive. Name the
-   file `YYYY-MM-DD-short-slug.html`.
-2. Add a card to: `briefs/index.html` (newest first), the "Today in the pipe" grid on
-   `index.html` (keep the 6 newest), and the hub page of every layer it maps to.
-3. On the home-page map (`index.html`, `#pipe`), update each tagged stage: the
-   "N stories" count on its node or band, and the "Latest story" link in its detail panel.
-4. Add an `<item>` to `feed.xml` and a `<url>` to `sitemap.xml`.
-5. Set the verification line (`Verified YYYY-MM-DD`) only after a clean Stage 2 pass.
+Use `tools/publish.py` (it only writes the static HTML; the site has no build step):
+
+1. Write the post as a spec: `content/briefs/YYYY-MM-DD-short-slug.json` (fields documented at
+   the top of `tools/publish.py`; copy an existing spec as a starting point).
+2. `python3 tools/publish.py draft content/briefs/<slug>.json` writes `briefs/<slug>.html`
+   marked "Verification pending" and linked from nowhere. Stage 2 verifies this page.
+   Never commit or push a draft.
+3. Fix issues in the spec and re-run `draft` until Stage 2 passes cleanly.
+4. `python3 tools/publish.py publish content/briefs/<slug>.json --verified YYYY-MM-DD`
+   sets the Verified line and rebuilds every list from the verified pages: home grid
+   (6 newest), briefs index, layer hubs, map story counts and "Latest story" links, RSS, sitemap.
+5. If a draft fails verification for good, delete `briefs/<slug>.html` and its spec; publish nothing.
 
 ## Videos (Deep dives)
 
