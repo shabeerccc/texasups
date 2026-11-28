@@ -63,6 +63,12 @@ Layers (slugs used in `layers/` and in `data-layer` attributes):
 `reservoir`, `pumping-station`, `mains`, `water-tower`, `treatment`, `tap`, plus the
 cross-cutting `regulation` and `financial-plumbing`.
 
+Reader-facing labels (tags, filters, map) use the plain names, with the water-pipe names
+as secondary labels only: Power & money (reservoir), Chips & factories (pumping-station),
+Grid, cables & satellites (mains), Data centers & clouds (water-tower), AI models
+(treatment), Apps, cars & robots (tap), Rules & regulators (regulation), Money flows
+(financial-plumbing).
+
 Voice: write like an engineer explaining something to a smart friend. Use specific
 numbers and plain verbs. No filler, no hedging on every line, no listicle clichés, no
 unearned superlatives ("revolutionary", "game-changing").

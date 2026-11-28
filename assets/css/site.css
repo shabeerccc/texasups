@@ -236,9 +236,9 @@ a.detail-story:hover { border-color: var(--cyan); color: var(--text); }
 .tags { display: flex; flex-wrap: wrap; gap: 6px; position: relative; z-index: 1; }
 .tag {
   display: inline-flex; align-items: center; gap: 6px;
-  font: 500 .72rem/1 var(--font-mono); letter-spacing: .05em; text-transform: uppercase;
+  font: 500 .78rem/1 var(--font-body); letter-spacing: 0;
   color: var(--cyan); background: var(--cyan-dim); border: 1px solid rgba(56,214,224,.25);
-  padding: 6px 9px; border-radius: 999px; text-decoration: none;
+  padding: 6px 10px; border-radius: 999px; text-decoration: none;
 }
 a.tag:hover { color: var(--text); border-color: var(--cyan); }
 .tag.reg { color: #ffd38a; background: var(--amber-dim); border-color: rgba(245,166,35,.3); }
