@@ -99,6 +99,17 @@ unearned superlatives ("revolutionary", "game-changing").
 4. Add an `<item>` to `feed.xml` and a `<url>` to `sitemap.xml`.
 5. Set the verification line (`Verified YYYY-MM-DD`) only after a clean Stage 2 pass.
 
+## Videos (Deep dives)
+
+- Episodes are YouTube embeds via `youtube-nocookie.com` (privacy-enhanced; no cookies until
+  a visitor presses play). The list lives between the `DEEPDIVES:START/END` markers in
+  `deep-dives/index.html` (newest first, the newest one full width).
+- The home page plays only the newest episode (`DEEPDIVES` markers in `index.html`).
+- To add an episode: put it first in `deep-dives/index.html`, mark it "Latest episode",
+  relabel the previous one "Earlier episode", and swap the video ID on the home page.
+- When an episode's companion page (script, sources, cut data) is published, replace its
+  "coming soon" note with a link to the page.
+
 ## Branches and Pages
 
 - Test window: work on `claude/dazzling-shannon-13zh11`. GitHub Pages points at that branch.

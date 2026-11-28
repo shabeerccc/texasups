@@ -377,3 +377,18 @@ tr:last-child td { border-bottom: 0; }
 
 /* secondary water-pipe label next to a plain name */
 em.meta { font-style: normal; font: 500 .68rem/1 var(--font-mono); text-transform: uppercase; letter-spacing: .08em; color: var(--text-3); margin-left: 6px; }
+
+/* ---------- Video episodes ---------- */
+.video { position: relative; aspect-ratio: 16 / 9; border-radius: var(--radius); overflow: hidden; background: #000; border: 1px solid var(--border); }
+.video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.home-episode { display: grid; grid-template-columns: 1.5fr 1fr; gap: 32px; align-items: center; }
+.home-episode-side h3 { font-size: 1.5rem; margin: 14px 0 10px; }
+.home-episode-side p { color: var(--text-2); }
+.episodes { display: grid; gap: 24px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr)); }
+.episode { background: var(--card); border: 1px solid var(--border); border-radius: calc(var(--radius) + 4px); padding: 14px; }
+.episode .video { border-radius: 10px; }
+.episode.latest { grid-column: 1 / -1; }
+.episode-meta { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 14px 4px 6px; font-size: .9rem; }
+.episode-meta a { text-decoration: none; font-weight: 600; }
+.episode-note { margin: 0 4px 4px; font-size: .88rem; color: var(--text-3); }
+@media (max-width: 900px) { .home-episode { grid-template-columns: 1fr; gap: 20px; } }
