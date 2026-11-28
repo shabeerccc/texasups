@@ -34,6 +34,36 @@
   });
   applyFilter('all');
 
+  // Home map: pick a stage or an interest to open its detail panel.
+  // Without JS, stage links simply go to the layer page.
+  var detail = document.getElementById('map-detail');
+  if (detail) {
+    var panels = detail.querySelectorAll('[data-panel]');
+    var stageLinks = document.querySelectorAll('#pipe a[data-select]');
+    var interestBtns = document.querySelectorAll('#pipe .interest');
+    var select = function (slug, fromInterest) {
+      panels.forEach(function (p) { p.hidden = p.getAttribute('data-panel') !== slug; });
+      stageLinks.forEach(function (a) {
+        if (a.getAttribute('data-select') === slug) a.setAttribute('aria-current', 'true');
+        else a.removeAttribute('aria-current');
+      });
+      interestBtns.forEach(function (b) {
+        b.setAttribute('aria-pressed', fromInterest && b.getAttribute('data-select') === slug ? 'true' : 'false');
+      });
+      var r = detail.getBoundingClientRect();
+      if (r.top < 64 || r.top > window.innerHeight - 160) {
+        detail.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+    };
+    stageLinks.forEach(function (a) {
+      a.addEventListener('click', function (e) { e.preventDefault(); select(a.getAttribute('data-select'), false); });
+    });
+    interestBtns.forEach(function (b) {
+      b.addEventListener('click', function () { select(b.getAttribute('data-select'), true); });
+    });
+    if (stageLinks.length) stageLinks[0].setAttribute('aria-current', 'true');
+  }
+
   // Reading progress on articles
   var bar = document.querySelector('.progress');
   var article = document.querySelector('article');

@@ -88,8 +88,10 @@ unearned superlatives ("revolutionary", "game-changing").
    file `YYYY-MM-DD-short-slug.html`.
 2. Add a card to: `briefs/index.html` (newest first), the "Today in the pipe" grid on
    `index.html` (keep the 6 newest), and the hub page of every layer it maps to.
-3. Add an `<item>` to `feed.xml` and a `<url>` to `sitemap.xml`.
-4. Set the verification line (`Verified YYYY-MM-DD`) only after a clean Stage 2 pass.
+3. On the home-page map (`index.html`, `#pipe`), update each tagged stage: the
+   "N stories" count on its node or band, and the "Latest story" link in its detail panel.
+4. Add an `<item>` to `feed.xml` and a `<url>` to `sitemap.xml`.
+5. Set the verification line (`Verified YYYY-MM-DD`) only after a clean Stage 2 pass.
 
 ## Branches and Pages
 
