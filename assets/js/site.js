@@ -10,6 +10,19 @@
     });
   }
 
+  // Theme toggle: follows the device by default; a click picks light/dark and remembers it.
+  var root = document.documentElement;
+  var themeBtn = document.querySelector('.theme-toggle');
+  if (themeBtn) {
+    themeBtn.addEventListener('click', function () {
+      var current = root.getAttribute('data-theme') ||
+        (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+      var next = current === 'light' ? 'dark' : 'light';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('theme', next); } catch (e) {}
+    });
+  }
+
   // Layer filter on the briefs index
   var grid = document.querySelector('[data-filterable]');
   var buttons = document.querySelectorAll('.filters button');
