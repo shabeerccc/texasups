@@ -392,3 +392,9 @@ em.meta { font-style: normal; font: 500 .68rem/1 var(--font-mono); text-transfor
 .episode-note { margin: 0; font-size: .86rem; line-height: 1.5; color: var(--text-2); }
 .episode-info .btn { margin-top: auto; min-height: 40px; font-size: .88rem; padding: 0 14px; }
 @media (max-width: 900px) { .home-episode { grid-template-columns: 1fr; gap: 20px; } }
+
+/* brand wordmark */
+.brand-name { display: inline-flex; align-items: baseline; gap: 7px; white-space: nowrap; }
+.brand-name small { font: 500 .66rem/1 var(--font-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--cyan); margin-left: 0; }
+.site-footer .social { margin-top: 10px; }
+@media (max-width: 420px) { .site-header .brand-name { font-size: .95rem; } .site-header .brand-name small { display: none; } }

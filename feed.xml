@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-  <title>AI Stack</title>
+  <title>Tech, Space &amp; Energy Journal</title>
   <link>https://shabeerccc.github.io/texasups/</link>
   <atom:link href="https://shabeerccc.github.io/texasups/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Daily briefs and video deep dives on AI infrastructure, SpaceX, Tesla and physical robotics.</description>
