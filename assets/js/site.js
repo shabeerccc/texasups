@@ -105,7 +105,40 @@
     status.textContent = 'The contact form is being set up and will be available shortly.';
     return;
   }
+  // Work-email check: valid format, no free/personal providers, no throwaway inboxes.
+  var emailInput = form.querySelector('#cf-email');
+  var emailError = form.querySelector('#cf-email-error');
+  var BLOCKED = ('gmail.com googlemail.com yahoo.com yahoo.co.uk ymail.com rocketmail.com hotmail.com hotmail.co.uk ' +
+    'outlook.com live.com msn.com icloud.com me.com mac.com aol.com proton.me protonmail.com pm.me gmx.com gmx.net ' +
+    'gmx.de mail.com email.com yandex.com yandex.ru zoho.com zohomail.com tutanota.com tuta.io fastmail.com hey.com ' +
+    'qq.com 163.com 126.com sina.com naver.com daum.net web.de t-online.de orange.fr free.fr laposte.net libero.it ' +
+    'rediffmail.com comcast.net verizon.net att.net sbcglobal.net cox.net charter.net bellsouth.net earthlink.net ' +
+    'mailinator.com guerrillamail.com guerrillamail.net sharklasers.com 10minutemail.com tempmail.com temp-mail.org ' +
+    'yopmail.com trashmail.com getnada.com dispostable.com maildrop.cc throwawaymail.com fakeinbox.com mintemail.com ' +
+    'moakt.com emailondeck.com mailnesia.com spamgourmet.com burnermail.io').split(' ');
+  function emailProblem(v) {
+    v = (v || '').trim().toLowerCase();
+    var m = /^[a-z0-9._%+-]+@([a-z0-9-]+(\.[a-z0-9-]+)*\.[a-z]{2,})$/.exec(v);
+    if (!m) return 'Please enter a valid email address.';
+    var domain = m[1];
+    for (var i = 0; i < BLOCKED.length; i++) {
+      if (domain === BLOCKED[i] || domain.slice(-(BLOCKED[i].length + 1)) === '.' + BLOCKED[i])
+        return 'Please use your work or organization email. Personal and temporary addresses (like Gmail or Outlook) aren\'t accepted.';
+    }
+    return '';
+  }
+  function showEmailProblem() {
+    var p = emailProblem(emailInput.value);
+    emailError.textContent = p;
+    emailInput.setCustomValidity(p);
+    emailInput.setAttribute('aria-invalid', p ? 'true' : 'false');
+    return !p;
+  }
+  emailInput.addEventListener('blur', function () { if (emailInput.value) showEmailProblem(); });
+  emailInput.addEventListener('input', function () { if (emailError.textContent) showEmailProblem(); });
+
   form.addEventListener('submit', function (e) {
+    if (!showEmailProblem()) { e.preventDefault(); emailInput.focus(); return; }
     if (!window.fetch) return;
     e.preventDefault();
     btn.disabled = true; status.className = 'form-status'; status.textContent = 'Sending…';

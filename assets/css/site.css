@@ -500,3 +500,6 @@ em.meta { font-style: normal; font: 500 .68rem/1 var(--font-mono); text-transfor
 .form-status { margin: 4px 0 0; font-size: .92rem; color: var(--text-2); min-height: 1.2em; }
 .form-status.ok { color: var(--ok); }
 .form-status.err { color: var(--amber-text); }
+.field-error { margin: 0; font-size: .86rem; color: var(--amber-text); min-height: 0; }
+.field-error:empty { display: none; }
+.contact-form input[aria-invalid="true"] { border-color: var(--amber-text); }
