@@ -398,3 +398,10 @@ em.meta { font-style: normal; font: 500 .68rem/1 var(--font-mono); text-transfor
 .brand-name small { font: 500 .66rem/1 var(--font-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--cyan); margin-left: 0; }
 .site-footer .social { margin-top: 10px; }
 @media (max-width: 420px) { .site-header .brand-name { font-size: .95rem; } .site-header .brand-name small { display: none; } }
+
+/* Follow on X */
+.nav .nav-x, .btn-x { display: inline-flex; align-items: center; gap: 8px; }
+.follow-box { display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap; margin: 40px 0 0; padding: 20px 22px; background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); }
+.follow-box strong { display: block; font-family: var(--font-head); font-size: 1.1rem; color: var(--text); margin-bottom: 4px; }
+.follow-box span { color: var(--text-2); font-size: .93rem; }
+@media (max-width: 760px) { .nav .nav-x { justify-content: center; } }

@@ -1,7 +1,7 @@
 # Tech, Space & Energy Journal: standing rules for Claude
 
 This repo is the **Tech, Space & Energy Journal** website (domain: txsejournal.com), home of the
-"AI Stack" YouTube series hosted by Techie Gal (AI infrastructure,
+"AI Stack" YouTube series from the Space Techie channel (AI infrastructure,
 SpaceX, Tesla, physical robotics). It is a static site for GitHub Pages: plain HTML/CSS
 plus a little vanilla JS, no framework and no build step. Every link is **relative**,
 because a project Pages site is served from `/texasups/`.
@@ -124,7 +124,9 @@ unearned superlatives ("revolutionary", "game-changing").
 
 - Site name: **Tech, Space & Energy Journal**, always written in full. Never use "TXSE" alone
   (it's also the Texas Stock Exchange's name). The domain txsejournal.com is only the address.
-- "AI Stack" is the video series; "Techie Gal" is the host; X: @green_energy.
+- "AI Stack" is the video series; "Space Techie" is the channel/host name.
+  X: https://x.com/shabeerdreams (linked as "Follow on X" in the header, footer and after each brief).
+- Custom domain (txsejournal.com) is on hold: do NOT add a CNAME file until the owner says so.
 - Never use or link texasUPS.com (UPS trademark).
 
 ## Visual system (keep consistent with the video slides)
