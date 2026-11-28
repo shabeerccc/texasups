@@ -24,7 +24,8 @@ Stage 2 pass. These lines are leads from the owner's research, not sources.
    labelled as unverified; market-share blends are our analysis; no stock talk.
    Leads (owner's research PDF, Nov 28 2026): IDC Q3 2026 preliminary results; Mercury Research
    via Tom's Hardware; Intel Q3 2026 earnings release; Apple Newsroom (M5 Max); AMD; Nvidia
-   newsroom (RTX Spark); Notebookcheck. Strong candidate for an AI Stack episode.
+   newsroom (RTX Spark). notebookcheck.net and my.idc.com refuse automated readers: use
+   www.idc.com press releases, Tom's Hardware, and Intel's own release on www.intc.com. Strong candidate for an AI Stack episode.
    Sites this story needs (owner adding to the allowlist): www.tomshardware.com, www.idc.com,
    my.idc.com, www.intc.com, www.businesswire.com, www.apple.com, www.amd.com,
    www.notebookcheck.net, 9to5mac.com, www.qualcomm.com (nvidianews.nvidia.com already allowed).
