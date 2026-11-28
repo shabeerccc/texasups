@@ -128,6 +128,9 @@ unearned superlatives ("revolutionary", "game-changing").
   X: https://x.com/shabeerdreams (linked as "Follow on X" in the header, footer and after each brief).
 - Custom domain (txsejournal.com) is on hold: do NOT add a CNAME file until the owner says so.
 - Never use or link texasUPS.com (UPS trademark).
+- Logo: ringed planet with amber spark (`assets/img/logo-color.svg` on dark, `logo-light-bg.svg`
+  on light, `logo-white.svg` one-colour, `favicon.svg` adapts to light/dark tabs). Lockup:
+  "Tech, Space & Energy Journal" with "by Space Techie" beneath, in Inter.
 
 ## Visual system (keep consistent with the video slides)
 
