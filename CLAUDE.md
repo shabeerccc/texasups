@@ -1,0 +1,89 @@
+# AI Stack website: standing rules for Claude
+
+This repo is the companion website for the "AI Stack" YouTube series (AI infrastructure,
+SpaceX, Tesla, physical robotics). It is a static site for GitHub Pages: plain HTML/CSS
+plus a little vanilla JS, no framework and no build step. Every link is **relative**,
+because a project Pages site is served from `/texasups/`.
+
+## Data sources: READ-ONLY, always
+
+Never write, update or delete anything in these. When you read their databases with
+`ArtifactData`, pass `as_level: "view"` so a write is impossible.
+
+| Source | URL | Use |
+| --- | --- | --- |
+| Daily Watch dashboard | https://claude.ai/artifact/FMDJEze8yWhYjKGvtNXJm8 | `ai_infra_briefings`, `spacex_updates`, `spacex_scenario/snapshot`. `ai_infra_stocks` is background context only |
+| Ecosystem Map whiteboard | https://claude.ai/artifact/6qxgSGcACVTwtyh4drqM13 | The 8-layer taxonomy and the format playbook |
+| Weekly Story Candidates doc | https://claude.ai/artifact/263WJ2NyYtQ97mA6HTb39A | Source list for Deep Dives |
+
+A separate weekly video-scan task reads the same Daily Watch on its own schedule. Leave
+it alone and don't touch its outputs.
+
+The Daily Watch is a **lead list, not a source**. It has been wrong before: on Nov 19, 2026
+it called Starship Flight 15 upcoming when the flight had launched on Nov 13. Every published
+claim cites the original reporting or the primary document, never the dashboard.
+
+Tesla and physical robotics have no Daily Watch collection, so use WebSearch for those.
+
+## Hard content rules
+
+- **No investment content anywhere on the site:** no tickers, share prices, price targets,
+  analyst ratings, market-cap or valuation talk, "buy/sell/hold", or portfolio framing.
+  Most Daily Watch items are about stocks. Strip that and keep the mechanism and the
+  market-size facts.
+- "The opportunity" means the revenue model or market size, reported as analysis.
+- Where you connect a mechanism fact to an opportunity fact yourself, wrap it in
+  `<aside class="analysis">` and say plainly that it is our analysis.
+
+## Editorial template (every post)
+
+1. **Hook**: what happened in 1–2 sentences, dated and sourced.
+2. **How it actually works**: the engineering, math or physics, with real numbers.
+3. **The opportunity**: the revenue model or market size, as analysis.
+4. **Maps to**: one or more of the layers below.
+5. **Sources**, split into "On the mechanism" and "On the opportunity". List the same link
+   in both if one source genuinely covers both.
+
+Layers (slugs used in `layers/` and in `data-layer` attributes):
+`reservoir`, `pumping-station`, `mains`, `water-tower`, `treatment`, `tap`, plus the
+cross-cutting `regulation` and `financial-plumbing`.
+
+Voice: write like an engineer explaining something to a smart friend. Use specific
+numbers and plain verbs. No filler, no hedging on every line, no listicle clichés, no
+unearned superlatives ("revolutionary", "game-changing").
+
+## Two-stage pipeline (required before anything publishes)
+
+1. **Stage 1 (draft):** research, open every source page (a search snippet is not a
+   source), and write the post using the template.
+2. **Stage 2 (verify):** a SEPARATE agent that did not write the draft and sees only the
+   finished HTML plus its cited URLs. It:
+   - re-fetches every source and confirms each number, quote and date appears there;
+   - checks that the right source is attached to the right claim;
+   - checks that mechanism-to-opportunity reasoning is labeled as analysis;
+   - flags AI-sounding filler, reflexive caveats, clichés and superlatives;
+   - checks the investment-content ban.
+3. On failure, fix the specific claims or lines it names and verify again.
+   **A clean Stage 2 pass is enough to publish.** No human sign-off is needed during the
+   test window (owner's decision, 2026-11-28).
+
+## Publishing a post
+
+1. Copy `briefs/_template.html`, or `deep-dives/_template.html` for a deep dive. Name the
+   file `YYYY-MM-DD-short-slug.html`.
+2. Add a card to: `briefs/index.html` (newest first), the "Today in the pipe" grid on
+   `index.html` (keep the 6 newest), and the hub page of every layer it maps to.
+3. Add an `<item>` to `feed.xml` and a `<url>` to `sitemap.xml`.
+4. Set the verification line (`Verified YYYY-MM-DD`) only after a clean Stage 2 pass.
+
+## Branches and Pages
+
+- Test window: work on `claude/dazzling-shannon-13zh11`. GitHub Pages points at that branch.
+- Don't push to `main` until the owner approves. After approval, merge to `main` and
+  switch Pages and the custom domain over.
+
+## Visual system (keep consistent with the video slides)
+
+Background `#0a0f1c`, text `#eef2ff`, cyan `#38d6e0`, amber key-node `#f5a623`,
+purple financial layer `#8b7cf6`, card `#121a2e`, border `#2a3550`.
+Headings in Space Grotesk, body in Inter. All tokens live in `assets/css/site.css`.
