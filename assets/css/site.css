@@ -464,3 +464,25 @@ em.meta { font-style: normal; font: 500 .68rem/1 var(--font-mono); text-transfor
   .pipe-node .node-key { margin-top: 10px; }
   .pipe-node .node-count { margin-top: 8px; }
 }
+
+/* How this connects */
+.connects { display: grid; gap: 12px; }
+.connect { display: grid; gap: 4px; text-decoration: none; background: var(--card); border: 1px solid var(--border); border-left: 3px solid var(--cyan); border-radius: var(--radius-sm); padding: 14px 16px; }
+.connect:hover { border-color: var(--cyan); }
+.connect-dir { font: 500 .72rem/1 var(--font-mono); text-transform: uppercase; letter-spacing: .1em; color: var(--cyan); }
+.connect strong { font-family: var(--font-head); color: var(--text); font-size: 1.02rem; line-height: 1.3; }
+.connect-why { color: var(--text-2); font-size: .92rem; line-height: 1.5; }
+.connect-analysis { justify-self: start; font-style: normal; font: 500 .68rem/1 var(--font-mono); text-transform: uppercase; letter-spacing: .08em; color: var(--tag-fin); background: var(--purple-dim); border-radius: 999px; padding: 4px 8px; margin-top: 4px; }
+
+/* Weekly: State of the pipe */
+.week-layers { display: grid; gap: 14px; }
+.week-layer { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 16px 18px; }
+.week-layer h3 { margin: 0 0 8px; font-size: 1.05rem; }
+.week-layer h3 a { color: var(--text); text-decoration: none; }
+.week-layer p:last-child { margin-bottom: 0; }
+.take { margin: 8px 0 28px; padding: 20px 22px; border-radius: var(--radius-sm); background: var(--amber-dim); border: 1px solid rgba(245,166,35,.35); }
+.take-by { display: block; font: 500 .72rem/1 var(--font-mono); text-transform: uppercase; letter-spacing: .12em; color: var(--amber-text); margin-bottom: 10px; }
+.take p:last-child { margin: 0; }
+.take.pending { border-style: dashed; }
+.week-briefs li { margin-bottom: .5em; }
+.weekly-card.card-feature { grid-template-columns: 1fr; }

@@ -62,6 +62,14 @@ takes from its top first, then moves each line to Done (with the slug) or Droppe
 4. **Maps to**: one or more of the layers below.
 5. **Sources**, split into "On the mechanism" and "On the opportunity". List the same link
    in both if one source genuinely covers both.
+6. **How this connects** (the site's main selling point is consolidation, so use this whenever a fair link exists):
+   the spec's `connects` field links 1–3 already-verified briefs as `upstream`, `downstream`,
+   `same` (same primary layer) or `related` (shared cross-cutting force). Upstream and downstream
+   follow pipe order: Power & money → Chips & factories → Grid, cables & satellites →
+   Data centers & clouds → AI models → Apps, cars & robots. One plain sentence per link says
+   *why* they connect, using only facts stated in the two briefs. Keep `analysis: true`
+   unless a source states the link itself. Reverse links are added automatically on reindex.
+   Stage 2 checks every connection sentence too.
 
 Layers (slugs used in `layers/` and in `data-layer` attributes):
 `reservoir`, `pumping-station`, `mains`, `water-tower`, `treatment`, `tap`, plus the
@@ -106,6 +114,17 @@ Use `tools/publish.py` (it only writes the static HTML; the site has no build st
    sets the Verified line and rebuilds every list from the verified pages: home grid
    (6 newest), briefs index, layer hubs, map story counts and "Latest story" links, RSS, sitemap.
 5. If a draft fails verification for good, delete `briefs/<slug>.html` and its spec; publish nothing.
+
+## Weekly: State of the pipe (owner's option A)
+
+- Every Sunday a scheduled run drafts `content/weekly/YYYY-MM-DD-state-of-the-pipe.json` from
+  that week's VERIFIED briefs only (no new claims): the thread tying the week together, then one
+  short section per stage that moved (pipe order), then links to the week's briefs.
+- `python3 tools/publish.py weekly-draft <spec>`, then a separate Stage 2 verifier checks every
+  summary against its brief and the thread for fairness.
+- **Space Techie's take is the owner's own words.** Never write it for them. The run ends by asking
+  the owner for it; `weekly-publish` refuses while `take_html` is empty. Publish (with
+  `--verified`) only after the owner's take is added and Stage 2 passed. Never commit a draft.
 
 ## Videos (Deep dives)
 

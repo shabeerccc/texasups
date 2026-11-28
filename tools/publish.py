@@ -25,7 +25,22 @@ SPEC.json fields:
              with any <aside class="analysis">), as HTML. Maps to, Sources, follow box and
              disclosure are added by this script.
   published  optional ISO timestamp used for ordering (defaults to now, UTC)
+  connects   optional list of links to OTHER verified briefs, shown as "How this connects":
+             [{"slug": "...", "dir": "upstream|downstream|same|related", "why": "one sentence",
+               "analysis": true}]   (analysis=true labels the link as our own inference;
+             reindex adds the reverse link to the other brief automatically)
+
+Weekly "State of the pipe" (option A: needs the owner's take before it can publish):
+
+  python3 tools/publish.py weekly-draft   WEEKLY_SPEC.json
+  python3 tools/publish.py weekly-publish WEEKLY_SPEC.json --verified YYYY-MM-DD
+
+WEEKLY_SPEC.json fields: slug ("YYYY-MM-DD-state-of-the-pipe"), date, title, dek, week_label,
+  thread_html (the paragraph tying the week together), sections [{"layer": slug, "html": ...}]
+  in pipe order, briefs [slugs of that week's verified briefs], take_html (the owner's own
+  words; weekly-publish refuses while it is empty).
 """
+from collections import defaultdict
 import datetime, email.utils, glob, html, json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -61,7 +76,25 @@ def srcs(lst):
     return "\n".join(f'        <li><a href="{html.escape(u)}">{t}</a>, {p} <span class="src-date">· {d}</span></li>' for t, u, p, d in lst)
 
 
-def build_page(spec, verified):
+REV = {"upstream": "downstream", "downstream": "upstream", "same": "same", "related": "related"}
+DIRLABEL = {"upstream": "⬆ Upstream", "downstream": "⬇ Downstream", "same": "↔ Same layer", "related": "↔ Related"}
+
+
+def connects_html(items, by_slug):
+    rows, seen = [], set()
+    for c in items:
+        t = by_slug.get(c["slug"])
+        if not t or c["slug"] in seen: continue
+        seen.add(c["slug"])
+        tag = '<em class="connect-analysis">Our analysis</em>' if c.get("analysis", True) else ""
+        rows.append(f'      <a class="connect" href="{t["slug"]}.html"><span class="connect-dir">{DIRLABEL[c["dir"]]}</span>'
+                    f'<strong>{t["title"]}</strong><span class="connect-why">{c["why"]}</span>{tag}</a>')
+    if not rows: return ""
+    return "\n    <h2>How this connects</h2>\n    <div class=\"connects\">\n" + "\n".join(rows) + "\n    </div>\n"
+
+
+def build_page(spec, verified, incoming=None, published=None, by_slug=None):
+    if by_slug is None: by_slug = {p["slug"]: p for p in load_posts()}
     T = read("briefs/_template.html")
     T = re.sub(r"<!-- TEMPLATE:.*?-->\n", "", T, flags=re.S)
     title_attr = html.escape(html.unescape(spec["title"]), quote=True)
@@ -73,7 +106,7 @@ def build_page(spec, verified):
     head, rest = T.split('<main id="main">', 1)
     _, tail = rest.split("</main>", 1)
     meta = {k: spec[k] for k in ("slug", "date", "title", "card", "mins", "layers")}
-    meta["published"] = spec.get("published") or datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    meta["published"] = published or spec.get("published") or datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     meta["verified"] = verified or ""
     l0 = spec["layers"][0]
     tags = "\n".join(f'        <a class="tag{tagcls(l)}" href="../layers/{l}.html">{PLAIN[l]}</a>' for l in spec["layers"])
@@ -105,7 +138,7 @@ def build_page(spec, verified):
     <div class="maps-to">
 {maps}
     </div>
-
+{connects_html(list(spec.get("connects", [])) + list(incoming or []), by_slug)}
     <h2>Sources</h2>
     <div class="sources">
       <section><h3>On the mechanism</h3><ol>
@@ -124,9 +157,9 @@ def build_page(spec, verified):
     return meta
 
 
-def load_posts():
+def load_posts(folder="briefs"):
     posts = []
-    for f in glob.glob(path("briefs", "*.html")):
+    for f in glob.glob(path(folder, "*.html")):
         name = os.path.basename(f)
         if name.startswith("_") or name == "index.html": continue
         m = re.search(r'<script type="application/json" id="post-meta">(.*?)</script>', open(f, encoding="utf-8").read(), re.S)
@@ -153,8 +186,51 @@ def between(s, start, end, inner):
     return s2
 
 
+def specs_by_slug(folder="content/briefs"):
+    out = {}
+    for f in glob.glob(path(folder, "*.json")):
+        sp = json.load(open(f, encoding="utf-8")); out[sp["slug"]] = sp
+    return out
+
+
+def rebuild_links(posts):
+    by_slug = {p["slug"]: p for p in posts}
+    specs = specs_by_slug()
+    incoming = defaultdict(list)
+    for sp in specs.values():
+        if sp["slug"] not in by_slug: continue
+        for c in sp.get("connects", []):
+            if c["slug"] in by_slug:
+                incoming[c["slug"]].append({"slug": sp["slug"], "dir": REV[c["dir"]], "why": c["why"], "analysis": c.get("analysis", True)})
+    for slug, p in by_slug.items():
+        if slug in specs:
+            build_page(specs[slug], p["verified"], incoming=incoming[slug], published=p["published"], by_slug=by_slug)
+
+
+def weekly_card(w, prefix, feature=False):
+    cls = "card card-feature weekly-card" if feature else "card weekly-card"
+    return f'''      <article class="{cls}">
+        <div><div class="tags"><span class="tag">State of the pipe</span><span class="tag type">{w.get("week_label", "")}</span></div>
+        <h3><a href="{prefix}weekly/{w["slug"]}.html">{w["title"]}</a></h3>
+        <p>{w["dek"]}</p>
+        <div class="card-meta"><time datetime="{w["date"]}">{date_h(w["date"])}</time><span>Weekly</span></div></div>
+      </article>'''
+
+
 def reindex():
     posts = load_posts()
+    rebuild_links(posts)
+    weeks = load_posts("weekly")
+    s = read("index.html")
+    inner = (weekly_card(weeks[0], "", True) if weeks else
+             '    <div class="empty"><h3>The first State of the pipe lands on a Sunday</h3><p>Once a week we walk the whole pipe, from power to robots, and connect that week\'s stories, with a take from Space Techie.</p></div>')
+    s = between(s, "WEEKLY:START", "WEEKLY:END", inner if not weeks else '    <div class="grid">\n' + inner + "\n    </div>")
+    write("index.html", s)
+    if os.path.exists(path("weekly", "index.html")):
+        w = read("weekly/index.html")
+        inner = ('    <div class="grid">\n' + "\n".join(weekly_card(x, "../") for x in weeks) + "\n    </div>") if weeks else (
+            '    <div class="empty"><h3>The first issue lands on a Sunday</h3><p>Each week walks the pipe stage by stage, links that week\'s verified briefs, and ends with Space Techie\'s take.</p></div>')
+        write("weekly/index.html", between(w, "WEEKLY:START", "WEEKLY:END", inner))
     # home: 6 newest
     s = read("index.html")
     if posts:
@@ -184,26 +260,108 @@ def reindex():
         write(f"layers/{l}.html", between(read(f"layers/{l}.html"), "POSTS:START", "POSTS:END", inner))
     # RSS
     items = ""
-    for p in posts:
+    allitems = sorted([dict(p, _dir="briefs") for p in posts] + [dict(w, _dir="weekly", card=w["dek"]) for w in weeks],
+                      key=lambda p: p["published"], reverse=True)
+    for p in allitems:
         dt = email.utils.format_datetime(datetime.datetime.fromisoformat(p["published"].replace("Z", "+00:00")))
         t = html.escape(html.unescape(p["title"])); d = html.escape(html.unescape(re.sub("<[^>]+>", "", p["card"])))
-        u = f'{BASE}briefs/{p["slug"]}.html'
+        u = f'{BASE}{p["_dir"]}/{p["slug"]}.html'
         items += f"  <item>\n    <title>{t}</title>\n    <link>{u}</link>\n    <guid>{u}</guid>\n    <pubDate>{dt}</pubDate>\n    <description>{d}</description>\n  </item>\n"
     s = read("feed.xml")
     s = re.sub(r"(  <!-- ITEMS: newest first -->\n).*?(</channel>)", lambda m: m.group(1) + items + m.group(2), s, flags=re.S)
     write("feed.xml", s)
     # sitemap
-    urls = ["index.html", "briefs/index.html", "deep-dives/index.html", "about.html"] + [f"layers/{l}.html" for l in LAYERS]
+    urls = ["index.html", "briefs/index.html", "weekly/index.html", "deep-dives/index.html", "about.html"] + [f"layers/{l}.html" for l in LAYERS]
     body = "".join(f"  <url><loc>{BASE}{u}</loc></url>\n" for u in urls)
     body += "".join(f'  <url><loc>{BASE}briefs/{p["slug"]}.html</loc><lastmod>{p["date"]}</lastmod></url>\n' for p in posts)
+    body += "".join(f'  <url><loc>{BASE}weekly/{w["slug"]}.html</loc><lastmod>{w["date"]}</lastmod></url>\n' for w in weeks)
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + "</urlset>\n")
-    print(f"reindexed {len(posts)} verified briefs")
+    print(f"reindexed {len(posts)} verified briefs, {len(weeks)} weekly issues")
+
+
+def build_weekly(spec, verified):
+    for k in ["slug", "date", "title", "dek", "week_label", "thread_html", "sections", "briefs"]:
+        if k not in spec: sys.exit(f"weekly spec missing: {k}")
+    by_slug = {p["slug"]: p for p in load_posts()}
+    T = read("briefs/_template.html")
+    T = re.sub(r"<!-- TEMPLATE:.*?-->\n", "", T, flags=re.S)
+    title_attr = html.escape(html.unescape(spec["title"]), quote=True)
+    dek_attr = html.escape(html.unescape(re.sub("<[^>]+>", "", spec["dek"])), quote=True)
+    T = T.replace("[HEADLINE] · ", f"{title_attr} · ").replace('content="[HEADLINE]', f'content="{title_attr}')
+    T = T.replace("[One-sentence description for search and social.]", dek_attr)
+    T = T.replace("briefs/[YYYY-MM-DD-slug].html", f'weekly/{spec["slug"]}.html')
+    T = T.replace('content="[YYYY-MM-DD]"', f'content="{spec["date"]}"')
+    T = T.replace('href="../briefs/index.html" aria-current="page"', 'href="../briefs/index.html"').replace('href="../weekly/index.html"', 'href="../weekly/index.html" aria-current="page"')
+    head, rest = T.split('<main id="main">', 1)
+    _, tail = rest.split("</main>", 1)
+    meta = {k: spec[k] for k in ("slug", "date", "title", "dek", "week_label")}
+    meta["kind"] = "weekly"
+    meta["published"] = spec.get("published") or datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    meta["verified"] = verified or ""
+    ver = f'<span class="verified">{CHECK}Verified {verified}</span>' if verified else "<span>Verification pending</span>"
+    secs = "\n".join(f'''      <div class="week-layer"><h3><a href="../layers/{x["layer"]}.html">{PLAIN[x["layer"]]}</a> <em class="meta">{PIPE[x["layer"]]}</em></h3>
+{x["html"]}
+      </div>''' for x in spec["sections"])
+    take = spec.get("take_html", "").strip()
+    take_block = (f'    <aside class="take"><span class="take-by">Space Techie\'s take</span>\n{take}\n    </aside>' if take else
+                  '    <aside class="take pending"><span class="take-by">Space Techie\'s take</span><p>Waiting for the owner\'s take. This issue cannot publish without it.</p></aside>')
+    blist = "\n".join(f'        <li><a href="../briefs/{b}.html">{by_slug[b]["title"]}</a></li>' for b in spec["briefs"] if b in by_slug)
+    main = f'''<main id="main">
+<script type="application/json" id="post-meta">{json.dumps(meta, ensure_ascii=False)}</script>
+<article>
+  <header class="article-head">
+    <div class="wrap">
+      <div class="crumbs"><a href="index.html">Weekly</a> / {spec["week_label"]}</div>
+      <div class="tags"><span class="tag">State of the pipe</span><span class="tag type">{spec["week_label"]}</span></div>
+      <h1>{spec["title"]}</h1>
+      <p class="dek">{spec["dek"]}</p>
+      <div class="byline">
+        <time datetime="{spec["date"]}">{date_h(spec["date"])}</time>
+        <span>Weekly</span>
+        {ver}
+      </div>
+    </div>
+  </header>
+  <div class="article-body">
+    <h2>The thread this week</h2>
+{spec["thread_html"].rstrip()}
+
+    <h2>Stage by stage</h2>
+    <div class="week-layers">
+{secs}
+    </div>
+
+    <h2>Space Techie's take</h2>
+{take_block}
+
+    <h2>This week's briefs</h2>
+    <ul class="week-briefs">
+{blist}
+    </ul>
+    <aside class="follow-box"><div><strong>Get next week's issue first</strong><span>Space Techie posts each issue and episode on X.</span></div><a class="btn btn-primary btn-x" href="{X_URL}" rel="noopener">{XICON}Follow on X</a></aside>
+    <p class="disclosure">Analysis and explanation only, not investment advice. Summaries are built from that week's verified briefs and checked by an independent verification pass before publishing.</p>
+  </div>
+</article>
+</main>'''
+    write(f'weekly/{spec["slug"]}.html', head + main + tail)
 
 
 def main():
     if len(sys.argv) < 2: sys.exit(__doc__)
     cmd = sys.argv[1]
     if cmd == "reindex": return reindex()
+    if cmd in ("weekly-draft", "weekly-publish"):
+        if len(sys.argv) < 3: sys.exit(__doc__)
+        spec = json.load(open(sys.argv[2], encoding="utf-8"))
+        verified = ""
+        if cmd == "weekly-publish":
+            if not spec.get("take_html", "").strip(): sys.exit("weekly-publish refused: take_html (the owner's take) is empty")
+            if "--verified" not in sys.argv: sys.exit("weekly-publish needs --verified YYYY-MM-DD (only after a clean Stage 2 pass)")
+            verified = sys.argv[sys.argv.index("--verified") + 1]; datetime.date.fromisoformat(verified)
+        build_weekly(spec, verified)
+        print(("published " if verified else "drafted ") + f'weekly/{spec["slug"]}.html')
+        if verified: reindex()
+        return
     if cmd in ("draft", "publish"):
         if len(sys.argv) < 3: sys.exit(__doc__)
         spec = json.load(open(sys.argv[2], encoding="utf-8")); check_spec(spec)
