@@ -154,7 +154,7 @@ p { margin: 0 0 1.1em; }
 .cross-band svg { width: 26px; height: 26px; flex: none; color: var(--cyan); }
 .cross-band.fin svg { color: var(--purple); }
 .cross-band strong { font-family: var(--font-head); display: block; font-size: 1rem; }
-.cross-band span { font-size: .85rem; color: var(--text-3); }
+.cross-band span { display: block; font-size: .85rem; line-height: 1.45; color: var(--text-3); margin-top: 3px; }
 .pipe-legend { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 18px; font-size: .8rem; color: var(--text-3); }
 .pipe-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
 
