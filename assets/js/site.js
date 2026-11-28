@@ -91,3 +91,31 @@
     onScroll();
   }
 })();
+
+// Contact form (Web3Forms): send without leaving the page; plain POST still works without JS.
+(function () {
+  var form = document.getElementById('contact-form');
+  if (!form) return;
+  var status = form.querySelector('.form-status');
+  var btn = form.querySelector('button[type="submit"]');
+  if (/[?&]sent=1/.test(location.search)) { status.textContent = 'Thanks, your message was sent.'; status.className = 'form-status ok'; }
+  var key = form.querySelector('[name="access_key"]').value;
+  if (!key || key.indexOf('WEB3FORMS') === 0) {
+    btn.disabled = true;
+    status.textContent = 'The contact form is being set up and will be available shortly.';
+    return;
+  }
+  form.addEventListener('submit', function (e) {
+    if (!window.fetch) return;
+    e.preventDefault();
+    btn.disabled = true; status.className = 'form-status'; status.textContent = 'Sending…';
+    fetch(form.action, { method: 'POST', headers: { 'Accept': 'application/json' }, body: new FormData(form) })
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (d && d.success) { form.reset(); status.textContent = 'Thanks, your message was sent.'; status.className = 'form-status ok'; }
+        else { status.textContent = 'Sorry, that didn\'t go through. Please try again in a minute.'; status.className = 'form-status err'; }
+      })
+      .catch(function () { status.textContent = 'Sorry, that didn\'t go through. Please try again in a minute.'; status.className = 'form-status err'; })
+      .then(function () { btn.disabled = false; });
+  });
+})();

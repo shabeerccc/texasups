@@ -23,7 +23,7 @@
 <link rel="alternate" type="application/rss+xml" title="Tech, Space &amp; Energy Journal" href="feed.xml">
 <script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/site.css?v=12">
+<link rel="stylesheet" href="assets/css/site.css?v=13">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -79,7 +79,20 @@
     <p>Briefs are researched and drafted with AI assistance, then checked against every cited source by a separate, independent verification pass before anything is published. A brief that fails that check doesn't run. Sources are linked on every post so you can check them yourself.</p>
 
     <h2 id="contact">Corrections and contact</h2>
-    <p>Found an error, or a source you think we've got wrong? Email <a href="mailto:shabeer@mercid.com">shabeer@mercid.com</a>. We fix mistakes quickly and note the correction on the post. The same address works for questions, story tips, and any concern about how a source is cited or quoted.</p>
+    <p>Found an error, or a source you think we've got wrong? Send us a note below. We fix mistakes quickly and note the correction on the post. The same form works for questions, story tips, and any concern about how a source is cited or quoted.</p>
+    <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="WEB3FORMS_ACCESS_KEY">
+      <input type="hidden" name="subject" value="Tech, Space &amp; Energy Journal: new message">
+      <input type="hidden" name="from_name" value="txsejournal.com contact form">
+      <input type="hidden" name="redirect" value="https://txsejournal.com/about.html?sent=1#contact">
+      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label for="cf-email">Your email <span>(so we can reply)</span></label>
+      <input id="cf-email" type="email" name="email" required autocomplete="email" placeholder="you@example.com">
+      <label for="cf-message">Message</label>
+      <textarea id="cf-message" name="message" required rows="5" placeholder="Which post, and what should we look at?"></textarea>
+      <button class="btn btn-primary" type="submit">Send message</button>
+      <p class="form-status" role="status" aria-live="polite"></p>
+    </form>
   </div>
 </section>
 </main>
@@ -113,6 +126,6 @@
     </div>
   </div>
 </footer>
-<script src="assets/js/site.js?v=12" defer></script>
+<script src="assets/js/site.js?v=13" defer></script>
 </body>
 </html>

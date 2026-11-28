@@ -486,3 +486,17 @@ em.meta { font-style: normal; font: 500 .68rem/1 var(--font-mono); text-transfor
 .take.pending { border-style: dashed; }
 .week-briefs li { margin-bottom: .5em; }
 .weekly-card.card-feature { grid-template-columns: 1fr; }
+
+/* Contact form */
+.contact-form { display: grid; gap: 8px; margin-top: 20px; max-width: 560px; background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px; }
+.contact-form label { font-weight: 600; font-size: .92rem; color: var(--text); margin-top: 6px; }
+.contact-form label span { font-weight: 400; color: var(--text-3); }
+.contact-form input[type="email"], .contact-form textarea { font: inherit; font-size: .98rem; color: var(--text); background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; width: 100%; }
+.contact-form input:focus, .contact-form textarea:focus { outline: 2px solid var(--cyan); outline-offset: 1px; border-color: var(--cyan); }
+.contact-form textarea { resize: vertical; min-height: 120px; }
+.contact-form .btn { justify-self: start; margin-top: 10px; border: 0; cursor: pointer; }
+.contact-form .btn[disabled] { opacity: .6; cursor: default; }
+.contact-form .hp { position: absolute; left: -9999px; }
+.form-status { margin: 4px 0 0; font-size: .92rem; color: var(--text-2); min-height: 1.2em; }
+.form-status.ok { color: var(--ok); }
+.form-status.err { color: var(--amber-text); }

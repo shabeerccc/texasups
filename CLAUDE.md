@@ -175,8 +175,10 @@ Use `tools/publish.py` (it only writes the static HTML; the site has no build st
 - "AI Stack" is the video series; "Space Techie" is the channel/host name.
   X: https://x.com/shabeerdreams (linked as "Follow on X" in the header, footer and after each brief).
 - Never use or link texasUPS.com (UPS trademark).
-- Public corrections/contact address (owner-provided, shown on the About page and footer):
-  shabeer@mercid.com. Never put it in outbound fetch requests or User-Agent strings.
+- Contact: the About page's form (#contact) posts to Web3Forms, which forwards to the owner's inbox.
+  The owner's email is NOT shown anywhere on the site; never add it to pages, and never put it in
+  outbound fetch requests or User-Agent strings. The Web3Forms access key in about.html is public
+  by design (it only allows sending to the owner's inbox).
 - Logo: ringed planet with amber spark (`assets/img/logo-color.svg` on dark, `logo-light-bg.svg`
   on light, `logo-white.svg` one-colour, `favicon.svg` adapts to light/dark tabs). Lockup:
   "Tech, Space & Energy Journal" with "by Space Techie" beneath, in Inter.
