@@ -51,6 +51,10 @@ takes from its top first, then moves each line to Done (with the slug) or Droppe
   analyst ratings, market-cap or valuation talk, "buy/sell/hold", or portfolio framing.
   Most Daily Watch items are about stocks. Strip that and keep the mechanism and the
   market-size facts.
+- **Never publish unverified allegations about a named person** (rumours, lawsuits, affairs,
+  personal conduct), however big the headline. Skip the story instead.
+- Quote sources briefly (a few words or a sentence, credited and linked). Never copy whole
+  passages, tables or images from another site; write in our own words.
 - "The opportunity" means the revenue model or market size, reported as analysis.
 - Where you connect a mechanism fact to an opportunity fact yourself, wrap it in
   `<aside class="analysis">` and say plainly that it is our analysis.
@@ -171,6 +175,8 @@ Use `tools/publish.py` (it only writes the static HTML; the site has no build st
 - "AI Stack" is the video series; "Space Techie" is the channel/host name.
   X: https://x.com/shabeerdreams (linked as "Follow on X" in the header, footer and after each brief).
 - Never use or link texasUPS.com (UPS trademark).
+- Public corrections/contact address (owner-provided, shown on the About page and footer):
+  shabeer@mercid.com. Never put it in outbound fetch requests or User-Agent strings.
 - Logo: ringed planet with amber spark (`assets/img/logo-color.svg` on dark, `logo-light-bg.svg`
   on light, `logo-white.svg` one-colour, `favicon.svg` adapts to light/dark tabs). Lockup:
   "Tech, Space & Energy Journal" with "by Space Techie" beneath, in Inter.

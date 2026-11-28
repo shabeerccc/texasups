@@ -162,7 +162,7 @@ def build_page(spec, verified, incoming=None, published=None, by_slug=None):
       </ol></section>
     </div>
     <aside class="follow-box"><div><strong>Get the next brief first</strong><span>Space Techie posts each new brief and episode on X.</span></div><a class="btn btn-primary btn-x" href="{X_URL}" rel="noopener">{XICON}Follow on X</a></aside>
-    <p class="disclosure">Analysis and explanation only, not investment advice. Checked against every cited source by an independent verification pass before publishing. Spot an error? It gets corrected and noted here.</p>
+    <p class="disclosure">Analysis and explanation only, not investment advice. Checked against every cited source by an independent verification pass before publishing. Spot an error? <a href="../about.html#contact">Tell us</a> and it gets corrected and noted here.</p>
   </div>
 </article>
 </main>'''
