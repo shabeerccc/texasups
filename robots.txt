@@ -2,4 +2,7 @@ User-agent: *
 Allow: /
 Disallow: /briefs/_template.html
 Disallow: /deep-dives/_template.html
+Disallow: /CLAUDE.md
+Disallow: /content/
+Disallow: /tools/
 Sitemap: https://txsejournal.com/sitemap.xml

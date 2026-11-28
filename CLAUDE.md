@@ -153,6 +153,17 @@ Use `tools/publish.py` (it only writes the static HTML; the site has no build st
 - `main` is optional: update it only by a pull request the owner approves. Never push to it directly.
 - Never delete or change the `CNAME` file without the owner's say-so.
 
+## Search and social
+
+- Every page carries `og:image` (`assets/img/og-default.png`, 1200×630), `summary_large_image`,
+  and `robots: max-image-preview:large` (needed for Google Discover). Briefs and weekly issues get
+  `NewsArticle` JSON-LD from `tools/publish.py`; the home page has `WebSite` +
+  `NewsMediaOrganization` JSON-LD. Author and publisher are the Journal (an organization),
+  never Space Techie as a person, because the owner doesn't write the briefs.
+- Headlines stay accurate: number + consequence, no clickbait. That's both the house style and
+  what Google rewards for news.
+- robots.txt keeps /CLAUDE.md, /content/ and /tools/ out of search.
+
 ## Brand
 
 - Site name: **Tech, Space & Energy Journal**, always written in full. Never use "TXSE" alone

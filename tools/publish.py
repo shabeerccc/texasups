@@ -73,6 +73,18 @@ def check_spec(spec):
     if bad: sys.exit(f"unknown layers: {bad}")
 
 
+def article_ld(headline, description, url, published, kind="NewsArticle"):
+    org = {"@type": "NewsMediaOrganization", "name": "Tech, Space & Energy Journal", "url": BASE,
+           "logo": {"@type": "ImageObject", "url": BASE + "assets/img/logo-512.png", "width": 512, "height": 512}}
+    ld = {"@context": "https://schema.org", "@type": kind,
+          "headline": html.unescape(re.sub("<[^>]+>", "", headline))[:110],
+          "description": html.unescape(re.sub("<[^>]+>", "", description)),
+          "datePublished": published, "dateModified": published,
+          "author": org, "publisher": org, "mainEntityOfPage": url,
+          "image": [BASE + "assets/img/og-default.png"], "isAccessibleForFree": True}
+    return '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>\n'
+
+
 def srcs(lst):
     return "\n".join(f'        <li><a href="{html.escape(u)}">{t}</a>, {p} <span class="src-date">· {d}</span></li>' for t, u, p, d in lst)
 
@@ -154,6 +166,7 @@ def build_page(spec, verified, incoming=None, published=None, by_slug=None):
   </div>
 </article>
 </main>'''
+    head = head.replace("</head>", article_ld(spec["title"], spec["dek"], f'{BASE}briefs/{spec["slug"]}.html', meta["published"]) + "</head>", 1)
     write(f'briefs/{spec["slug"]}.html', head + main + tail)
     return meta
 
@@ -341,6 +354,7 @@ def build_weekly(spec, verified):
   </div>
 </article>
 </main>'''
+    head = head.replace("</head>", article_ld(spec["title"], spec["dek"], f'{BASE}weekly/{spec["slug"]}.html', meta["published"]) + "</head>", 1)
     write(f'weekly/{spec["slug"]}.html', head + main + tail)
 
 
