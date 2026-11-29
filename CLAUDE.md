@@ -76,6 +76,39 @@ takes from its top first, then moves each line to Done (with the slug) or Droppe
    unless a source states the link itself. Reverse links are added automatically on reindex.
    Stage 2 checks every connection sentence too.
 
+### Writing standards (owner-approved 2026-11-29, from an independent editorial review)
+
+1. **Like-for-like comparisons.** Every comparison, ratio or "X while Y" uses matching periods and
+   units: year-over-year with year-over-year, quarterly with quarterly, annual with annual or
+   annualized. State the period next to every percentage ("up 369% year over year"). Never set a
+   one-time or annual figure against a single quarter without annualizing it.
+2. **The mechanism shows a worked "why".** "How it actually works" includes at least one worked
+   calculation or physical quantity that explains why the news happened: a capacity limit, a cost
+   per unit, a bandwidth, a lead time, a signal loss, a price per GPU. Market shares, contract
+   terms and policy clauses are context, not mechanism. If the headline or dek invokes physics or
+   engineering, the body shows the number. If no source gives it, do the arithmetic in an analysis
+   box, or cut the claim from the dek.
+3. **Analysis boxes hold inference only.** Every fact used in a box already appears, cited, in the
+   body. Your own explanations ("a beam is a shared pipe") go in the box. Open with "Our analysis:"
+   once; don't end with a disclaimer sentence ("not something X has said"), since the label already
+   does that. End on the conclusion, not a restated fact.
+4. **Connections show a flow.** Link two briefs only when one's output is the other's input, they
+   share a constraint with a number, or one causes the other. "Both involve a regulator", "both run
+   through Starlink" or "both are SpaceX" don't qualify. Each connection sentence is 30 words or
+   fewer and names the shared quantity. One strong link beats three weak ones.
+5. **Sources, freshness, jargon.** No single outlet supports more than half of a brief's cited
+   claims. Link the primary document when it exists (regulator order, company release, EPA or FCC
+   filing, results release); use second-hand reports only for what they add. Never write "figures
+   cited by X" without linking X; otherwise drop the figure. If the core news is more than 14 days
+   old, the hook gives a dated reason to run it now. Define every acronym in 8 words or fewer on first
+   use, and round specs to the precision the argument needs.
+6. **Style tics.** The contrast formula ("not X, it's Y" / "X, not Y") at most once per piece. The
+   weekly headline follows the number-plus-consequence rule, and no fact appears more than twice in
+   one weekly issue.
+7. **Corrections.** When a published piece is changed beyond a typo, end it with a dated
+   `<p class="correction-note"><em>Updated Mon D, YYYY: what changed.</em></p>` and re-verify the
+   changed lines through Stage 2 before pushing.
+
 Layers (slugs used in `layers/` and in `data-layer` attributes):
 `reservoir`, `pumping-station`, `mains`, `water-tower`, `treatment`, `tap`, plus the
 cross-cutting `regulation` and `financial-plumbing`.
@@ -100,7 +133,11 @@ unearned superlatives ("revolutionary", "game-changing").
    - checks that the right source is attached to the right claim;
    - checks that mechanism-to-opportunity reasoning is labeled as analysis;
    - flags AI-sounding filler, reflexive caveats, clichés and superlatives;
-   - checks the investment-content ban.
+   - checks the investment-content ban;
+   - **scores the writing** 1–5 on: mechanism (a worked "why"), like-for-like comparisons,
+     analysis-box hygiene, connections, sourcing spread and freshness, headline, voice, clarity
+     (the "Writing standards" above). Any score below 4 on mechanism, comparisons or analysis boxes,
+     or below 3 on anything else, is a FAIL with the exact line and a suggested fix.
 3. On failure, fix the specific claims or lines it names and verify again.
    **A clean Stage 2 pass is enough to publish.** No human sign-off is needed (owner's
    decision, 2026-11-28).
