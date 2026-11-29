@@ -40,59 +40,7 @@ Stage 2 pass. These lines are leads from the owner's research, not sources.
    queue" note). Leads: https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/
    ; https://www.aljazeera.com/news/2026/2/3/musk-merges-spacex-and-xai-firms-plans-for-space-based-ai-data-centres
    ; find SpaceX's or xAI's own pages and other primary reporting for the cloud deals.
-3. **Gas turbine bottleneck: three makers, a 2031 delivery date.** Only GE Vernova, Siemens Energy
-   and Mitsubishi build large gas turbines; global capacity ~60–70 GW/yr vs ~110 GW of orders. A
-   heavy-duty turbine ordered today arrives ~2031. US heavy-duty demand rose from 6.1 GW (2020) to
-   ~40 GW (2025, McCoy data via Mitsubishi). Wood Mackenzie: ~63 GW of US gas additions 2026–2030,
-   prices ~$600/kW by end-2027; one large turbine >$250M, up ~300% in three years. GE Vernova
-   backlog + slot reservations 122 GW (64 firm, 58 reserved); data centers ~20% of its gas customers.
-   Side box: buying existing plants (~$730–743/kW, e.g. Vistra's Cogentrix and Lotus deals) vs a new
-   combined-cycle plant at $2,000–2,500/kW. Maps to: reservoir (primary), financial-plumbing.
-   Leads (owner's research PDF 'AI Hardware Supply Chain', Nov 28 2026; its sections 8–10 and all stock, ETF, analyst-target and earnings-guidance content are OFF-LIMITS): GE Vernova Q3 2026 release; Power Engineering (Mitsubishi demand); Public Power / Wood
-   Mackenzie turbine report; POWER magazine (backlogs); Turbomachinery; Latitude Media (turbine prices).
-4. **Texas becomes the data center state.** Baxtel: Texas has 32% of US data center capacity under
-   construction vs 10% for Virginia; Bloomberg projects Texas >40 GW by 2028 (~30% of US demand).
-   ERCOT saw ~474 GW of large-load requests (~90% data centers), more than five times its record peak;
-   ERCOT load growth 4–6%/yr also comes from reshoring, electrification and population. Reported:
-   Gov. Abbott effectively paused new data center projects pending a statewide grid audit (source was
-   Fox: needs ERCOT, the Governor's office, the PUC or Texas Tribune before it can run). Mechanism:
-   Texas's separate grid lets buyers deal directly with generators; most requested connections won't
-   be built. Ties to SpaceX's Starbase campus and the turbine story. Maps to: reservoir, regulation,
-   water-tower. No company stock angles. Leads (owner's research PDF 'AI Hardware Supply Chain', Nov 28 2026; its sections 8–10 and all stock, ETF, analyst-target and earnings-guidance content are OFF-LIMITS): Baxtel; ERCOT; Houston Public Media (legislature
-   hearing); Bloomberg (via other reporting).
-5. **Light moves inside the chip package (co-packaged optics), plus Marvell's Photonic Fabric.**
-   The stages: copper (still viable inside the rack through 2028 per Broadcom's CEO) → pluggable
-   optics (shipping today) → co-packaged optics → glass substrates with fully integrated optics
-   (nothing in volume; Intel's own glass deployment ~2030, Samsung Electro-Mechanics after 2027).
-   TSMC COUPE hybrid-bonds a 6nm electronic chip to a 65nm photonic chip; Nvidia Spectrum-X and
-   Broadcom Tomahawk 6-Davisson use it. Lasers need indium phosphide (silicon can't emit light
-   efficiently), which makes laser makers a chokepoint. CPO still costs ≥10% more than pluggables.
-   Industry consolidation: Marvell agreed (Nov 2, 2026) to acquire Lumentum, closing expected H1 2028,
-   NOT completed. No share prices or analyst views. Fold in Marvell's Supercomputing 2026 Photonic
-   Fabric (primary): https://investor.marvell.com/news-events/press-releases/detail/1043/marvell-scales-connectivity-to-address-ai-infrastructures-next-bottleneck-at-supercomputing-2026
-   pr.tsmc.com refuses automated readers: cite TSMC's COUPE role through Tom's Hardware,
-   TrendForce or Taiwan News reporting instead.
-   Maps to: pumping-station (primary), mains. Leads (owner's research PDF 'AI Hardware Supply Chain', Nov 28 2026; its sections 8–10 and all stock, ETF, analyst-target and earnings-guidance content are OFF-LIMITS): Marvell/Lumentum SEC Form 425; TSMC; Taiwan News
-   (test and alignment tools); Tom's Hardware (glass roadmap); TrendForce; Creative Strategies.
-6. **Transformer shortage, and Tesla's solid-state alternative.** Generator step-up transformer
-   demand +274% (2019–2025), substation power transformers +116%; Wood Mackenzie sees a 15% shortage
-   of power transformers and 8% of substations in 2026; GSU lead times passed 160 weeks by Q1 2026;
-   US data center capacity ~24 GW now → 110 GW by 2030 (Wood Mackenzie). Executive Order 14420 on
-   Chinese equipment could widen deficits (>$22B of imports exposed). Then Tesla Powercore (RE+,
-   Nov 17): transformer + breaker + inverter in one unit, grid power straight to 800V DC.
-   pv-tech.org refuses automated readers: use Tesla's own page or Electrek for Powercore.
-   Maps to: mains (primary), reservoir. Leads (owner's research PDF 'AI Hardware Supply Chain', Nov 28 2026; its sections 8–10 and all stock, ETF, analyst-target and earnings-guidance content are OFF-LIMITS): Reuters via Kitco (transformer demand); Wood Mackenzie;
-   GreenTech Lead; Utility Dive.
-7. **SpaceX's $74B+ AI compute campuses: Starbase, TX (>$24B, self-generated power) and Cochise
-   County, AZ (~$50B).** Gigawatts, on-site power, jobs. Maps to: reservoir, water-tower.
-   Lead was a stock-news site: find SpaceX's own announcement, Reuters, or other primary reporting.
-8. **SK hynix MARS: several AI servers share one pool of conversation (KV-cache) memory
-   (Supercomputing 2026, Nov 20).** Maps to: pumping-station, treatment.
-   Lead: https://news.skhynix.com/en/sc26-ai-hpc-exhibition/
-9. **Ciena + Internet2: 800 Gb/s over 2,104 km of installed fibre with a pluggable optic.**
-   Maps to: mains. Lead:
-   https://www.telecomtv.com/content/access-evolution/ciena-and-internet2-reach-industry-record-for-longest-terrestrial-800-gbit-s-coherent-pluggable-link-56704/
-10. **Explainer: are AI data centers raising your electric bill?** Evergreen question page, not a news
+3. **Explainer: are AI data centers raising your electric bill?** Evergreen question page, not a news
    brief (very high search demand: USAFacts reports "electricity prices" searches hit a record in March
    2026, more than 3x the earlier peak, with over 1 in 10 also mentioning AI). Current answers contradict
    each other (Goldman Sachs via Fortune: power costs +6% over 2026-27; ITIF: data centers aren't even a
@@ -106,7 +54,7 @@ Stage 2 pass. These lines are leads from the owner's research, not sources.
    ; https://itif.org/publications/five-concerns-about-ai-data-centers-and-what-to-do-about-them.md
    ; https://www.publicpower.org/periodical/article/myths-and-facts-about-ai-and-electricity-usage
    ; PJM, ERCOT, EIA and state utility commission pages for the primary numbers.
-11. **Explainer: why is RAM so expensive?** Evergreen question page (mass consumer search, "RAMageddon").
+4. **Explainer: why is RAM so expensive?** Evergreen question page (mass consumer search, "RAMageddon").
    Current answers are buying advice; the cause is mostly on unverified blogs. Explain the mechanism:
    memory makers shifting wafers to HBM for AI servers (HBM takes roughly 3x the wafer capacity per bit
    of DDR5; find a primary or reputable source for that ratio), why new fabs take years, Micron leaving
@@ -117,6 +65,58 @@ Stage 2 pass. These lines are leads from the owner's research, not sources.
    ; https://www.theregister.com/2025/12/20/memory_prices_dram/ ; https://news.northeastern.edu/2026/02/26/ram-shortage-cause
    ; https://www.pcworld.com/article/3116546/investigation-are-ram-prices-dropping-or-is-it-all-illusion.html
    ; TrendForce or Counterpoint for contract prices; Micron's own announcement for the consumer exit.
+5. **Gas turbine bottleneck: three makers, a 2031 delivery date.** Only GE Vernova, Siemens Energy
+   and Mitsubishi build large gas turbines; global capacity ~60–70 GW/yr vs ~110 GW of orders. A
+   heavy-duty turbine ordered today arrives ~2031. US heavy-duty demand rose from 6.1 GW (2020) to
+   ~40 GW (2025, McCoy data via Mitsubishi). Wood Mackenzie: ~63 GW of US gas additions 2026–2030,
+   prices ~$600/kW by end-2027; one large turbine >$250M, up ~300% in three years. GE Vernova
+   backlog + slot reservations 122 GW (64 firm, 58 reserved); data centers ~20% of its gas customers.
+   Side box: buying existing plants (~$730–743/kW, e.g. Vistra's Cogentrix and Lotus deals) vs a new
+   combined-cycle plant at $2,000–2,500/kW. Maps to: reservoir (primary), financial-plumbing.
+   Leads (owner's research PDF 'AI Hardware Supply Chain', Nov 28 2026; its sections 8–10 and all stock, ETF, analyst-target and earnings-guidance content are OFF-LIMITS): GE Vernova Q3 2026 release; Power Engineering (Mitsubishi demand); Public Power / Wood
+   Mackenzie turbine report; POWER magazine (backlogs); Turbomachinery; Latitude Media (turbine prices).
+6. **Texas becomes the data center state.** Baxtel: Texas has 32% of US data center capacity under
+   construction vs 10% for Virginia; Bloomberg projects Texas >40 GW by 2028 (~30% of US demand).
+   ERCOT saw ~474 GW of large-load requests (~90% data centers), more than five times its record peak;
+   ERCOT load growth 4–6%/yr also comes from reshoring, electrification and population. Reported:
+   Gov. Abbott effectively paused new data center projects pending a statewide grid audit (source was
+   Fox: needs ERCOT, the Governor's office, the PUC or Texas Tribune before it can run). Mechanism:
+   Texas's separate grid lets buyers deal directly with generators; most requested connections won't
+   be built. Ties to SpaceX's Starbase campus and the turbine story. Maps to: reservoir, regulation,
+   water-tower. No company stock angles. Leads (owner's research PDF 'AI Hardware Supply Chain', Nov 28 2026; its sections 8–10 and all stock, ETF, analyst-target and earnings-guidance content are OFF-LIMITS): Baxtel; ERCOT; Houston Public Media (legislature
+   hearing); Bloomberg (via other reporting).
+7. **Light moves inside the chip package (co-packaged optics), plus Marvell's Photonic Fabric.**
+   The stages: copper (still viable inside the rack through 2028 per Broadcom's CEO) → pluggable
+   optics (shipping today) → co-packaged optics → glass substrates with fully integrated optics
+   (nothing in volume; Intel's own glass deployment ~2030, Samsung Electro-Mechanics after 2027).
+   TSMC COUPE hybrid-bonds a 6nm electronic chip to a 65nm photonic chip; Nvidia Spectrum-X and
+   Broadcom Tomahawk 6-Davisson use it. Lasers need indium phosphide (silicon can't emit light
+   efficiently), which makes laser makers a chokepoint. CPO still costs ≥10% more than pluggables.
+   Industry consolidation: Marvell agreed (Nov 2, 2026) to acquire Lumentum, closing expected H1 2028,
+   NOT completed. No share prices or analyst views. Fold in Marvell's Supercomputing 2026 Photonic
+   Fabric (primary): https://investor.marvell.com/news-events/press-releases/detail/1043/marvell-scales-connectivity-to-address-ai-infrastructures-next-bottleneck-at-supercomputing-2026
+   pr.tsmc.com refuses automated readers: cite TSMC's COUPE role through Tom's Hardware,
+   TrendForce or Taiwan News reporting instead.
+   Maps to: pumping-station (primary), mains. Leads (owner's research PDF 'AI Hardware Supply Chain', Nov 28 2026; its sections 8–10 and all stock, ETF, analyst-target and earnings-guidance content are OFF-LIMITS): Marvell/Lumentum SEC Form 425; TSMC; Taiwan News
+   (test and alignment tools); Tom's Hardware (glass roadmap); TrendForce; Creative Strategies.
+8. **Transformer shortage, and Tesla's solid-state alternative.** Generator step-up transformer
+   demand +274% (2019–2025), substation power transformers +116%; Wood Mackenzie sees a 15% shortage
+   of power transformers and 8% of substations in 2026; GSU lead times passed 160 weeks by Q1 2026;
+   US data center capacity ~24 GW now → 110 GW by 2030 (Wood Mackenzie). Executive Order 14420 on
+   Chinese equipment could widen deficits (>$22B of imports exposed). Then Tesla Powercore (RE+,
+   Nov 17): transformer + breaker + inverter in one unit, grid power straight to 800V DC.
+   pv-tech.org refuses automated readers: use Tesla's own page or Electrek for Powercore.
+   Maps to: mains (primary), reservoir. Leads (owner's research PDF 'AI Hardware Supply Chain', Nov 28 2026; its sections 8–10 and all stock, ETF, analyst-target and earnings-guidance content are OFF-LIMITS): Reuters via Kitco (transformer demand); Wood Mackenzie;
+   GreenTech Lead; Utility Dive.
+9. **SpaceX's $74B+ AI compute campuses: Starbase, TX (>$24B, self-generated power) and Cochise
+   County, AZ (~$50B).** Gigawatts, on-site power, jobs. Maps to: reservoir, water-tower.
+   Lead was a stock-news site: find SpaceX's own announcement, Reuters, or other primary reporting.
+10. **SK hynix MARS: several AI servers share one pool of conversation (KV-cache) memory
+    (Supercomputing 2026, Nov 20).** Maps to: pumping-station, treatment.
+    Lead: https://news.skhynix.com/en/sc26-ai-hpc-exhibition/
+11. **Ciena + Internet2: 800 Gb/s over 2,104 km of installed fibre with a pluggable optic.**
+    Maps to: mains. Lead:
+    https://www.telecomtv.com/content/access-evolution/ciena-and-internet2-reach-industry-record-for-longest-terrestrial-800-gbit-s-coherent-pluggable-link-56704/
 
 ## Maybe (only with a stronger source)
 
