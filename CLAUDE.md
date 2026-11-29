@@ -124,8 +124,8 @@ Use `tools/publish.py` (it only writes the static HTML; the site has no build st
    analogy for trending), rebuilt on every reindex from verified stories of the last 14 days, newer ones
    weighted higher. On the home map: stages and "What are you into?" chips with new stories get an amber
    flowing dot (no counts, so it stays quiet), and each stage's panel lists up to 3 topics flowing
-   through it, linking to `briefs/index.html?topic=<slug>`. The briefs index keeps a "Trending now"
-   topic row as its filter. It reflects our own coverage, never invented popularity.
+   through it, linking to `briefs/index.html?topic=<slug>`. The briefs index shows one quiet "Flowing now" line
+   (top 5 topics as text links, no counts) above a single row of stage filters. It reflects our own coverage, never invented popularity.
 6. If a draft fails verification for good, delete `briefs/<slug>.html` and its spec; publish nothing.
 
 ## Weekly: State of the pipe (fully automatic during the test window)

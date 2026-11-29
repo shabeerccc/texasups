@@ -532,3 +532,16 @@ em.meta { font-style: normal; font: 500 .68rem/1 var(--font-mono); text-transfor
 .detail-flow a:hover { color: var(--cyan); }
 @media (prefers-reduced-motion: no-preference) { .pipe-node.flowing .node-dot::after { animation: flowpulse 2.4s ease-in-out infinite; } }
 @keyframes flowpulse { 50% { box-shadow: 0 0 0 3px var(--card), 0 0 0 7px var(--amber-dim); } }
+/* Briefs index: one quiet "Flowing now" line above the stage filters */
+.flow-line { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin: 0 0 16px; font-size: .92rem; color: var(--text-2); }
+.flow-label { display: inline-flex; align-items: center; gap: 8px; font: 500 .72rem/1 var(--font-mono); text-transform: uppercase; letter-spacing: .1em; color: var(--amber); margin-right: 4px; }
+.flow-label i { width: 7px; height: 7px; border-radius: 50%; background: var(--amber); box-shadow: 0 0 0 3px var(--amber-dim); }
+.flow-line .trend { all: unset; cursor: pointer; color: var(--text); text-decoration: underline; text-decoration-color: var(--border); text-underline-offset: 4px; }
+.flow-line .trend:hover { color: var(--cyan); text-decoration-color: var(--cyan); }
+.flow-line .trend[aria-current="true"] { color: var(--cyan); font-weight: 600; text-decoration-color: var(--cyan); }
+.flow-sep { color: var(--text-3); }
+@media (max-width: 760px) { .flow-line { flex-wrap: nowrap; overflow-x: auto; white-space: nowrap; margin-right: -16px; padding-right: 16px; scrollbar-width: none; } .flow-line::-webkit-scrollbar { display: none; } }
+/* Compact stage filters so they sit on one row on desktop; swipe on phones */
+.filters { gap: 5px; }
+.filters button { font-size: .82rem; padding: 0 9px; min-height: 34px; }
+@media (max-width: 760px) { .filters { flex-wrap: nowrap; overflow-x: auto; margin-right: -16px; padding-right: 16px; scrollbar-width: none; } .filters::-webkit-scrollbar { display: none; } .filters button { flex: none; } }

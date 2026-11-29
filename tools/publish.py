@@ -270,11 +270,11 @@ def trending_html(posts, prefix):
         if age > TREND_DAYS: continue
         for t in p.get("topics", []):
             if t in TOPICS: score[t] += 1 / (1 + age / 7); count[t] += 1
-    top = sorted(score, key=lambda t: (-score[t], -count[t], TOPICS[t]))[:TREND_MAX]
-    if not top: return '    <div class="trending" hidden></div>'
-    chips = "".join(f'<a class="trend" href="{prefix}briefs/index.html?topic={t}" data-topic="{t}" title="{count[t]} {'story' if count[t] == 1 else 'stories'} in the last two weeks">{TOPICS[t]}<span class="trend-n">{count[t]}</span></a>' for t in top)
-    return (f'    <div class="trending" aria-label="Trending topics"><span class="trending-label"><span class="trend-dot" aria-hidden="true"></span>Trending now</span>'
-            f'{chips}</div>')
+    top = sorted(score, key=lambda t: (-score[t], -count[t], TOPICS[t]))[:5]
+    if not top: return '    <p class="flow-line" hidden></p>'
+    links = '<span class="flow-sep" aria-hidden="true">·</span>'.join(
+        f'<a class="trend" href="{prefix}briefs/index.html?topic={t}" data-topic="{t}" title="{count[t]} {"story" if count[t] == 1 else "stories"} in the last two weeks">{TOPICS[t]}</a>' for t in top)
+    return f'    <p class="flow-line"><span class="flow-label"><i aria-hidden="true"></i>Flowing now</span>{links}</p>'
 
 
 def reindex():
