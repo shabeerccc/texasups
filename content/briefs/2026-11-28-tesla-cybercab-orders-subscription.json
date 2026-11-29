@@ -1,72 +1,76 @@
 {
- "slug": "2026-11-28-tesla-cybercab-orders-subscription",
- "date": "2026-11-28",
- "title": "Tesla's $29,990 Cybercab Won't Move Without a $299-a-Month Subscription",
- "dek": "Tesla built the car around a low cost per mile. To use it, an owner has to keep paying for the software that drives it.",
- "card": "Invite-only orders opened Nov 13. A 47.6 kWh pack, 165 Wh/mi, and a mandatory subscription, while NHTSA weighs whether a car with no brake pedal meets the safety rules.",
- "mins": 4,
- "layers": [
-  "tap",
-  "regulation"
- ],
- "maps": [
-  [
-   "tap",
-   "Physical AI meeting a consumer purchase"
+  "slug": "2026-11-28-tesla-cybercab-orders-subscription",
+  "date": "2026-11-28",
+  "title": "Tesla's $29,990 Cybercab Won't Move Without a $299-a-Month Subscription",
+  "dek": "Tesla built the car around a low cost per mile. To use it, an owner has to keep paying for the software that drives it.",
+  "card": "Invite-only orders opened Nov 13. A 47.6 kWh pack, 165 Wh/mi, and a mandatory subscription, while NHTSA weighs whether a car with no brake pedal meets the safety rules.",
+  "mins": 4,
+  "layers": [
+    "tap",
+    "regulation"
   ],
-  [
-   "regulation",
-   "Self-certification without manual controls, pending an NHTSA ruling"
+  "maps": [
+    [
+      "tap",
+      "Physical AI meeting a consumer purchase"
+    ],
+    [
+      "regulation",
+      "Self-certification without manual controls, pending an NHTSA ruling"
+    ]
+  ],
+  "mech": [
+    [
+      "Tesla Cybercab orders open at $29,990 + $299/mo, only in Robotaxi zones",
+      "https://electrek.co/2026/11/13/tesla-cybercab-personal-use-orders-299-subscription-geofence/",
+      "Electrek",
+      "Nov 13, 2026"
+    ],
+    [
+      "Tesla Cybercab full specs revealed: 3,113 lbs, 219 HP, 48 kWh",
+      "https://electrek.co/2026/06/15/tesla-cybercab-epa-specs-curb-weight-battery-motor-power/",
+      "Electrek",
+      "Jun 15, 2026"
+    ],
+    [
+      "Tesla Cybercab: hate it or love it, it is the most efficient EV ever",
+      "https://electrek.co/2026/05/22/tesla-cybercab-most-efficient-ev-ever-165-wh-mi/",
+      "Electrek",
+      "May 22, 2026"
+    ],
+    [
+      "Tesla confirms Cybercab production has started despite delays in unsupervised driving",
+      "https://electrek.co/2026/04/23/tesla-cybercab-production-starts-no-nhtsa-2500-vehicle-cap/",
+      "Electrek",
+      "Apr 23, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "Robotaxis Are Forecast to Become a $400 Billion Market in 2035",
+      "https://www.goldmansachs.com/insights/articles/robotaxis-to-become-a-400-billion-dollar-market-in-2035",
+      "Goldman Sachs Research",
+      "Apr 30, 2026"
+    ],
+    [
+      "Tesla Cybercab orders open at $29,990 + $299/mo, only in Robotaxi zones",
+      "https://electrek.co/2026/11/13/tesla-cybercab-personal-use-orders-299-subscription-geofence/",
+      "Electrek",
+      "Nov 13, 2026"
+    ]
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">On Friday, Nov 13, 2026, Tesla's Robotaxi account on X began inviting \"select customers\" to order a Cybercab for personal use. The price is $29,990 before taxes, with a $1,000 non-refundable deposit and estimated delivery in December 2026 in Austin. The car only operates with a $299-a-month \"Autonomy Subscription,\" and only inside Tesla's Robotaxi service areas in Texas and Florida (<a href=\"https://electrek.co/2026/11/13/tesla-cybercab-personal-use-orders-299-subscription-geofence/\">Electrek</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p>The Cybercab is a two-seater with no steering wheel or pedals (<a href=\"https://electrek.co/2026/11/13/tesla-cybercab-personal-use-orders-299-subscription-geofence/\">Electrek</a>). The EPA certification filing shows what's underneath. It has a 3,113 lb curb weight, a single 163 kW (219 hp) front motor, and a 47.6 kWh pack at a listed 154 Wh/kg. The unadjusted combined range is 418.2 miles, which works out to about 293 miles after the usual real-world correction. A full charge draws 53.365 kWh from the wall, about 12% above the battery's usable capacity, and its primary charging method is wireless induction (<a href=\"https://electrek.co/2026/06/15/tesla-cybercab-epa-specs-curb-weight-battery-motor-power/\">Electrek</a>).</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>165 Wh/mi</b><span>certified efficiency, vs 230 Wh/mi for the Lucid Air Pure</span></div>\n      <div class=\"stat\"><b>47.6 kWh</b><span>battery pack, about 293 mi adjusted range</span></div>\n      <div class=\"stat\"><b>~$0.026</b><span>energy cost per mile at $0.16/kWh</span></div>\n      <div class=\"stat\"><b>$299/mo</b><span>subscription required to operate</span></div>\n    </div>\n    <p><strong>Efficiency is the cost lever.</strong> The Cybercab is certified at 165 Wh/mi. The next most efficient EV on sale in Electrek's comparison, the Lucid Air Pure, is listed at 230 Wh/mi, about 39% more energy per mile by our division. At roughly $0.16 per kWh, that's about $0.026 per mile in electricity, compared with about $0.038 for a Model 3 (<a href=\"https://electrek.co/2026/05/22/tesla-cybercab-most-efficient-ev-ever-165-wh-mi/\">Electrek</a>). The car gets there with only two seats, no steering column or pedal assembly, and a body that narrows sharply at the rear for aerodynamics.</p>\n    <p><strong>The regulatory route is self-certification.</strong> Tesla self-certified the Cybercab as compliant with all Federal Motor Vehicle Safety Standards rather than seeking an exemption. Exemptions are capped at 2,500 vehicles a year, and a Tesla VP said that cap doesn't apply (<a href=\"https://electrek.co/2026/04/23/tesla-cybercab-production-starts-no-nhtsa-2500-vehicle-cap/\">Electrek</a>). NHTSA has since ordered Tesla to prove under oath that a car with no brake pedal meets federal safety standards that require one. Tesla answered on Oct 30 and asked for the whole response to be kept confidential, and NHTSA hasn't ruled (<a href=\"https://electrek.co/2026/11/13/tesla-cybercab-personal-use-orders-299-subscription-geofence/\">Electrek</a>).</p>\n    <p><strong>The geofence is smaller than advertised.</strong> Tesla runs Robotaxi in eight cities: Austin, Dallas, Houston, Fort Worth and San Antonio in Texas, and Miami, Orlando and Tampa in Florida. An independent tracker tested thousands of addresses in six of them and found that Tesla actually serves 59% to 78% of the advertised geofence, about 59% in Austin (<a href=\"https://electrek.co/2026/11/13/tesla-cybercab-personal-use-orders-299-subscription-geofence/\">Electrek</a>).</p>\n\n    <h2>The opportunity</h2>\n    <p>Goldman Sachs Research projects the U.S. robotaxi market at $19 billion in 2030 and $48 billion in 2035, and the global market at roughly $415 billion in 2035. It forecasts the global commercial robotaxi fleet growing from about 7,000 vehicles to about 1 million in 2030 and 6 million in 2035 (<a href=\"https://www.goldmansachs.com/insights/articles/robotaxis-to-become-a-400-billion-dollar-market-in-2035\">Goldman Sachs</a>).</p>\n    <p>The same report also notes the economics of ownership. Personal-vehicle ownership costs $0.77–1.00 per mile in the U.S., against more than $2 per mile for rideshare today. If autonomous cars let passengers sleep while they travel, Goldman suggests many people may prefer to own one, \"possibly with a monthly subscription for remote driving assistance.\" It puts the consumer software opportunity for Level 3 to Level 5 vehicles above $50 billion by 2035 (<a href=\"https://www.goldmansachs.com/insights/articles/robotaxis-to-become-a-400-billion-dollar-market-in-2035\">Goldman Sachs</a>).</p>\n    <aside class=\"analysis\">\n      <p>The personal Cybercab fits Goldman's ownership-plus-subscription scenario loosely. Here's our own arithmetic, assuming 12,000 miles a year over five years. The $29,990 price works out to about $0.50 a mile. The $3,588-a-year subscription adds about $0.30, and energy about $0.026. That totals roughly $0.83 a mile before insurance and maintenance, which Goldman's $0.77–1.00 \"owning and operating\" figure would cover. It's well under the $2-plus a mile of rideshare, with one limit: the car only works where the geofence does.</p>\n      <p>In this model the hardware is designed for the lowest cost per mile, and the subscription is the recurring revenue. That's our reading of the pricing, not a Tesla statement. Two things decide whether the model works: whether NHTSA accepts the self-certification, and how fast the service areas grow.</p>\n    </aside>",
+  "published": "2026-11-28T14:00:00Z",
+  "connects": [
+    {
+      "slug": "2026-11-28-fcc-starmind-million-orbital-data-centers",
+      "dir": "related",
+      "why": "Both carry an open regulatory condition: the FCC won't let Starmind satellites fly above 600 km until SpaceX files a final debris plan, and NHTSA hasn't ruled on whether a car with no brake pedal meets the safety standards.",
+      "analysis": true
+    }
+  ],
+  "topics": [
+    "tesla",
+    "robots"
   ]
- ],
- "mech": [
-  [
-   "Tesla Cybercab orders open at $29,990 + $299/mo, only in Robotaxi zones",
-   "https://electrek.co/2026/11/13/tesla-cybercab-personal-use-orders-299-subscription-geofence/",
-   "Electrek",
-   "Nov 13, 2026"
-  ],
-  [
-   "Tesla Cybercab full specs revealed: 3,113 lbs, 219 HP, 48 kWh",
-   "https://electrek.co/2026/06/15/tesla-cybercab-epa-specs-curb-weight-battery-motor-power/",
-   "Electrek",
-   "Jun 15, 2026"
-  ],
-  [
-   "Tesla Cybercab: hate it or love it, it is the most efficient EV ever",
-   "https://electrek.co/2026/05/22/tesla-cybercab-most-efficient-ev-ever-165-wh-mi/",
-   "Electrek",
-   "May 22, 2026"
-  ],
-  [
-   "Tesla confirms Cybercab production has started despite delays in unsupervised driving",
-   "https://electrek.co/2026/04/23/tesla-cybercab-production-starts-no-nhtsa-2500-vehicle-cap/",
-   "Electrek",
-   "Apr 23, 2026"
-  ]
- ],
- "opp": [
-  [
-   "Robotaxis Are Forecast to Become a $400 Billion Market in 2035",
-   "https://www.goldmansachs.com/insights/articles/robotaxis-to-become-a-400-billion-dollar-market-in-2035",
-   "Goldman Sachs Research",
-   "Apr 30, 2026"
-  ],
-  [
-   "Tesla Cybercab orders open at $29,990 + $299/mo, only in Robotaxi zones",
-   "https://electrek.co/2026/11/13/tesla-cybercab-personal-use-orders-299-subscription-geofence/",
-   "Electrek",
-   "Nov 13, 2026"
-  ]
- ],
- "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">On Friday, Nov 13, 2026, Tesla's Robotaxi account on X began inviting \"select customers\" to order a Cybercab for personal use. The price is $29,990 before taxes, with a $1,000 non-refundable deposit and estimated delivery in December 2026 in Austin. The car only operates with a $299-a-month \"Autonomy Subscription,\" and only inside Tesla's Robotaxi service areas in Texas and Florida (<a href=\"https://electrek.co/2026/11/13/tesla-cybercab-personal-use-orders-299-subscription-geofence/\">Electrek</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p>The Cybercab is a two-seater with no steering wheel or pedals (<a href=\"https://electrek.co/2026/11/13/tesla-cybercab-personal-use-orders-299-subscription-geofence/\">Electrek</a>). The EPA certification filing shows what's underneath. It has a 3,113 lb curb weight, a single 163 kW (219 hp) front motor, and a 47.6 kWh pack at a listed 154 Wh/kg. The unadjusted combined range is 418.2 miles, which works out to about 293 miles after the usual real-world correction. A full charge draws 53.365 kWh from the wall, about 12% above the battery's usable capacity, and its primary charging method is wireless induction (<a href=\"https://electrek.co/2026/06/15/tesla-cybercab-epa-specs-curb-weight-battery-motor-power/\">Electrek</a>).</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>165 Wh/mi</b><span>certified efficiency, vs 230 Wh/mi for the Lucid Air Pure</span></div>\n      <div class=\"stat\"><b>47.6 kWh</b><span>battery pack, about 293 mi adjusted range</span></div>\n      <div class=\"stat\"><b>~$0.026</b><span>energy cost per mile at $0.16/kWh</span></div>\n      <div class=\"stat\"><b>$299/mo</b><span>subscription required to operate</span></div>\n    </div>\n    <p><strong>Efficiency is the cost lever.</strong> The Cybercab is certified at 165 Wh/mi. The next most efficient EV on sale in Electrek's comparison, the Lucid Air Pure, is listed at 230 Wh/mi, about 39% more energy per mile by our division. At roughly $0.16 per kWh, that's about $0.026 per mile in electricity, compared with about $0.038 for a Model 3 (<a href=\"https://electrek.co/2026/05/22/tesla-cybercab-most-efficient-ev-ever-165-wh-mi/\">Electrek</a>). The car gets there with only two seats, no steering column or pedal assembly, and a body that narrows sharply at the rear for aerodynamics.</p>\n    <p><strong>The regulatory route is self-certification.</strong> Tesla self-certified the Cybercab as compliant with all Federal Motor Vehicle Safety Standards rather than seeking an exemption. Exemptions are capped at 2,500 vehicles a year, and a Tesla VP said that cap doesn't apply (<a href=\"https://electrek.co/2026/04/23/tesla-cybercab-production-starts-no-nhtsa-2500-vehicle-cap/\">Electrek</a>). NHTSA has since ordered Tesla to prove under oath that a car with no brake pedal meets federal safety standards that require one. Tesla answered on Oct 30 and asked for the whole response to be kept confidential, and NHTSA hasn't ruled (<a href=\"https://electrek.co/2026/11/13/tesla-cybercab-personal-use-orders-299-subscription-geofence/\">Electrek</a>).</p>\n    <p><strong>The geofence is smaller than advertised.</strong> Tesla runs Robotaxi in eight cities: Austin, Dallas, Houston, Fort Worth and San Antonio in Texas, and Miami, Orlando and Tampa in Florida. An independent tracker tested thousands of addresses in six of them and found that Tesla actually serves 59% to 78% of the advertised geofence, about 59% in Austin (<a href=\"https://electrek.co/2026/11/13/tesla-cybercab-personal-use-orders-299-subscription-geofence/\">Electrek</a>).</p>\n\n    <h2>The opportunity</h2>\n    <p>Goldman Sachs Research projects the U.S. robotaxi market at $19 billion in 2030 and $48 billion in 2035, and the global market at roughly $415 billion in 2035. It forecasts the global commercial robotaxi fleet growing from about 7,000 vehicles to about 1 million in 2030 and 6 million in 2035 (<a href=\"https://www.goldmansachs.com/insights/articles/robotaxis-to-become-a-400-billion-dollar-market-in-2035\">Goldman Sachs</a>).</p>\n    <p>The same report also notes the economics of ownership. Personal-vehicle ownership costs $0.77–1.00 per mile in the U.S., against more than $2 per mile for rideshare today. If autonomous cars let passengers sleep while they travel, Goldman suggests many people may prefer to own one, \"possibly with a monthly subscription for remote driving assistance.\" It puts the consumer software opportunity for Level 3 to Level 5 vehicles above $50 billion by 2035 (<a href=\"https://www.goldmansachs.com/insights/articles/robotaxis-to-become-a-400-billion-dollar-market-in-2035\">Goldman Sachs</a>).</p>\n    <aside class=\"analysis\">\n      <p>The personal Cybercab fits Goldman's ownership-plus-subscription scenario loosely. Here's our own arithmetic, assuming 12,000 miles a year over five years. The $29,990 price works out to about $0.50 a mile. The $3,588-a-year subscription adds about $0.30, and energy about $0.026. That totals roughly $0.83 a mile before insurance and maintenance, which Goldman's $0.77–1.00 \"owning and operating\" figure would cover. It's well under the $2-plus a mile of rideshare, with one limit: the car only works where the geofence does.</p>\n      <p>In this model the hardware is designed for the lowest cost per mile, and the subscription is the recurring revenue. That's our reading of the pricing, not a Tesla statement. Two things decide whether the model works: whether NHTSA accepts the self-certification, and how fast the service areas grow.</p>\n    </aside>",
- "published": "2026-11-28T14:00:00Z",
- "connects": [
-  {
-   "slug": "2026-11-28-fcc-starmind-million-orbital-data-centers",
-   "dir": "related",
-   "why": "Both carry an open regulatory condition: the FCC won't let Starmind satellites fly above 600 km until SpaceX files a final debris plan, and NHTSA hasn't ruled on whether a car with no brake pedal meets the safety standards.",
-   "analysis": true
-  }
- ]
 }

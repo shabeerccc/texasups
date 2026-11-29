@@ -509,3 +509,13 @@ em.meta { font-style: normal; font: 500 .68rem/1 var(--font-mono); text-transfor
 .card.coming { border-style: dashed; }
 .nav a { white-space: nowrap; }
 @media (min-width: 761px) and (max-width: 1100px) { .nav { gap: 0; } .nav a { padding: 8px 8px; font-size: .88rem; } }
+/* Trending now: topic chips (home hero + briefs index) */
+.trending { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 28px; }
+.trending-label { display: inline-flex; align-items: center; gap: 8px; font: 600 .78rem/1 var(--font-mono, var(--font-body)); letter-spacing: .08em; text-transform: uppercase; color: var(--text-2); margin-right: 4px; }
+.trend-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--amber); box-shadow: 0 0 0 4px color-mix(in srgb, var(--amber) 22%, transparent); }
+.trend { display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 0 6px 0 14px; border-radius: 999px; border: 1px solid var(--border); background: var(--card); color: var(--text); text-decoration: none; font: 500 .88rem/1 var(--font-body); }
+.trend:hover, .trend[aria-current="true"] { border-color: var(--cyan); color: var(--cyan); }
+.trend-n { display: inline-grid; place-items: center; min-width: 24px; height: 24px; padding: 0 6px; border-radius: 999px; background: var(--cyan-dim); color: var(--cyan); font-size: .76rem; font-weight: 600; }
+.page-head + .section .trending, .section .trending:first-child { margin: 0 0 16px; }
+.topic-active { margin: 0 0 14px; color: var(--text-2); }
+@media (max-width: 760px) { .trending { flex-wrap: nowrap; overflow-x: auto; margin-right: -16px; padding-right: 16px; scrollbar-width: none; } .trending::-webkit-scrollbar { display: none; } .trend, .trending-label { flex: none; } }

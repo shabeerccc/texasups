@@ -26,12 +26,26 @@
   var grid = document.querySelector('[data-filterable]');
   var buttons = document.querySelectorAll('.filters button');
   var empty = document.querySelector('[data-empty]');
+  // ?topic=slug (from the "Trending now" chips) narrows the list to one topic.
+  var topicMatch = /[?&]topic=([a-z0-9-]+)/.exec(location.search);
+  var topic = topicMatch ? topicMatch[1] : '';
+  var topicNote = document.querySelector('.topic-active');
+  if (topic && grid) {
+    var chip = document.querySelector('.trend[data-topic="' + topic + '"]');
+    if (chip) chip.setAttribute('aria-current', 'true');
+    if (topicNote) {
+      var label = chip ? chip.firstChild.textContent : topic.replace(/-/g, ' ');
+      topicNote.querySelector('strong').textContent = label;
+      topicNote.hidden = false;
+    }
+  }
   function applyFilter(f) {
     if (!grid) return;
     var shown = 0;
     grid.querySelectorAll('.card').forEach(function (c) {
       var layers = (c.getAttribute('data-layers') || '').split(' ');
-      var ok = f === 'all' || layers.indexOf(f) !== -1;
+      var topics = (c.getAttribute('data-topics') || '').split(' ');
+      var ok = (f === 'all' || layers.indexOf(f) !== -1) && (!topic || topics.indexOf(topic) !== -1);
       c.hidden = !ok;
       if (ok) shown++;
     });

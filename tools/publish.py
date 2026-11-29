@@ -25,6 +25,8 @@ SPEC.json fields:
              with any <aside class="analysis">), as HTML. Maps to, Sources, follow box and
              disclosure are added by this script.
   published  optional ISO timestamp used for ordering (defaults to now, UTC)
+  topics     optional list of topic slugs from TOPICS below (feeds "Trending now"; add a new
+             topic to TOPICS when no existing one fits)
   connects   optional list of links to OTHER verified briefs, shown as "How this connects":
              [{"slug": "...", "dir": "upstream|downstream|same|related", "why": "one sentence",
                "analysis": true}]   (analysis=true labels the link as our own inference;
@@ -52,6 +54,13 @@ PLAIN = {"reservoir": "Power &amp; money", "pumping-station": "Chips &amp; facto
          "regulation": "Rules &amp; regulators", "financial-plumbing": "Money flows"}
 PIPE = {"reservoir": "Reservoir", "pumping-station": "Pumping Station", "mains": "Mains", "water-tower": "Water Tower",
         "treatment": "Treatment", "tap": "Tap", "regulation": "Regulation", "financial-plumbing": "Financial Plumbing"}
+# Reader topics for "Trending now" (home hero + briefs index). Slug -> label. Trending = the topics
+# with the most verified stories in the last TREND_DAYS, newer stories weighted higher.
+TOPICS = {"ai-power": "AI &amp; electricity", "memory": "Memory &amp; RAM prices", "space-data-centers": "Data centers in space",
+          "satellite-phones": "Phones via satellite", "spacex": "SpaceX", "starlink": "Starlink &amp; broadband",
+          "tesla": "Tesla", "robots": "Robots", "pc-chips": "PC chips", "chips": "AI chips", "optics": "Light &amp; networking",
+          "gas-turbines": "Gas turbines", "texas": "Texas", "transformers": "Grid equipment"}
+TREND_DAYS, TREND_MAX = 14, 8
 X_URL = "https://x.com/shabeerdreams"
 XICON = '<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23 22h-6.2l-4.8-6.3L6.4 22H3.3l7.3-8.3L1 2h6.3l4.4 5.8L18.9 2zm-1.1 18h1.7L6.3 3.9H4.5L17.8 20z"/></svg>'
 CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>'
@@ -71,6 +80,8 @@ def check_spec(spec):
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}-[a-z0-9-]+", spec["slug"]): sys.exit("slug must be YYYY-MM-DD-short-slug")
     bad = [l for l in spec["layers"] if l not in LAYERS]
     if bad: sys.exit(f"unknown layers: {bad}")
+    bad = [t for t in spec.get("topics", []) if t not in TOPICS]
+    if bad: sys.exit(f"unknown topics (add them to TOPICS first): {bad}")
 
 
 def article_ld(headline, description, url, published, kind="NewsArticle"):
@@ -119,6 +130,7 @@ def build_page(spec, verified, incoming=None, published=None, by_slug=None):
     head, rest = T.split('<main id="main">', 1)
     _, tail = rest.split("</main>", 1)
     meta = {k: spec[k] for k in ("slug", "date", "title", "card", "mins", "layers")}
+    meta["topics"] = list(spec.get("topics", []))
     meta["published"] = published or spec.get("published") or datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     meta["verified"] = verified or ""
     l0 = spec["layers"][0]
@@ -185,7 +197,7 @@ def load_posts(folder="briefs"):
 
 def card(p, prefix):
     tags = "".join(f'<a class="tag{tagcls(l)}" href="{prefix}layers/{l}.html">{PLAIN[l]}</a>' for l in p["layers"])
-    return f'''      <article class="card" data-layers="{" ".join(p["layers"])}">
+    return f'''      <article class="card" data-layers="{" ".join(p["layers"])}" data-topics="{" ".join(p.get("topics", []))}">
         <div class="tags">{tags}</div>
         <h3><a href="{prefix}briefs/{p["slug"]}.html">{p["title"]}</a></h3>
         <p>{p["card"]}</p>
@@ -231,9 +243,25 @@ def weekly_card(w, prefix, feature=False):
       </article>'''
 
 
+def trending_html(posts, prefix):
+    today = max([datetime.date.today()] + [datetime.date.fromisoformat(p["date"]) for p in posts])
+    score, count = defaultdict(float), defaultdict(int)
+    for p in posts:
+        age = (today - datetime.date.fromisoformat(p["date"])).days
+        if age > TREND_DAYS: continue
+        for t in p.get("topics", []):
+            if t in TOPICS: score[t] += 1 / (1 + age / 7); count[t] += 1
+    top = sorted(score, key=lambda t: (-score[t], -count[t], TOPICS[t]))[:TREND_MAX]
+    if not top: return '    <div class="trending" hidden></div>'
+    chips = "".join(f'<a class="trend" href="{prefix}briefs/index.html?topic={t}" data-topic="{t}" title="{count[t]} {'story' if count[t] == 1 else 'stories'} in the last two weeks">{TOPICS[t]}<span class="trend-n">{count[t]}</span></a>' for t in top)
+    return (f'    <div class="trending" aria-label="Trending topics"><span class="trending-label"><span class="trend-dot" aria-hidden="true"></span>Trending now</span>'
+            f'{chips}</div>')
+
+
 def reindex():
     posts = load_posts()
     rebuild_links(posts)
+    posts = load_posts()  # re-read: rebuilt pages carry the latest meta (e.g. topics)
     weeks = load_posts("weekly")
     s = read("index.html")
     inner = (weekly_card(weeks[0], "", True) if weeks else
@@ -259,9 +287,11 @@ def reindex():
                   else '<div class="detail-story none"><span>Latest story</span>No verified brief yet. The first one is on the way.</div>')
         s = re.sub(rf'(<div class="map-detail-panel" data-panel="{l}"[^>]*>.*?)(<a class="detail-story"[^>]*>.*?</a>|<div class="detail-story none">.*?</div>)',
                    lambda m: m.group(1) + latest, s, count=1, flags=re.S)
+    s = between(s, "TRENDING:START", "TRENDING:END", trending_html(posts, ""))
     write("index.html", s)
     # briefs index: all, newest first
     s = read("briefs/index.html")
+    s = between(s, "TRENDING:START", "TRENDING:END", trending_html(posts, "../"))
     s = between(s, "BRIEFS:START", "BRIEFS:END", '    <div class="grid" data-filterable>\n' + "\n".join(card(p, "../") for p in posts) +
                 '\n    </div>\n    <div class="empty" data-empty' + (" hidden" if posts else "") +
                 '><h3>Nothing in this layer yet</h3><p>Try another layer, or check back tomorrow.</p></div>')

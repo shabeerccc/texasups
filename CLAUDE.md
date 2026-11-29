@@ -118,7 +118,13 @@ Use `tools/publish.py` (it only writes the static HTML; the site has no build st
 4. `python3 tools/publish.py publish content/briefs/<slug>.json --verified YYYY-MM-DD`
    sets the Verified line and rebuilds every list from the verified pages: home grid
    (6 newest), briefs index, layer hubs, map story counts and "Latest story" links, RSS, sitemap.
-5. If a draft fails verification for good, delete `briefs/<slug>.html` and its spec; publish nothing.
+5. Every spec carries `topics`: 1–3 reader topics from `TOPICS` in `tools/publish.py` (e.g. `ai-power` for
+   anything about electricity, power plants or bills; `memory` for DRAM/RAM). If none fits, add a new
+   topic to `TOPICS` (plain label, slug in lowercase-hyphen). Topics feed the **Trending now** chips on the
+   home page and briefs index: the topics with the most verified stories in the last 14 days, newer stories
+   weighted higher, rebuilt on every reindex. Chips link to `briefs/index.html?topic=<slug>`. Trending
+   reflects our own coverage, never invented popularity.
+6. If a draft fails verification for good, delete `briefs/<slug>.html` and its spec; publish nothing.
 
 ## Weekly: State of the pipe (fully automatic during the test window)
 

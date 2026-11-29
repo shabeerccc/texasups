@@ -1,81 +1,85 @@
 {
- "slug": "2026-11-28-spacex-declines-bead-subsidies",
- "date": "2026-11-28",
- "title": "SpaceX Turns Down Up to $738M in BEAD Grants and Keeps the Rural Locations",
- "dek": "Turning down the money removed the audits and penalties, and kept rival federal subsidies out of those locations.",
- "card": "Under NTIA's new zero-outlay agreement, Starlink still has to deliver 100/20 Mbps and hand out free dishes. In exchange, states lose financial audits and default penalties.",
- "mins": 4,
- "layers": [
-  "mains",
-  "regulation",
-  "financial-plumbing"
- ],
- "maps": [
-  [
-   "mains",
-   "Satellite broadband is last-mile transport"
+  "slug": "2026-11-28-spacex-declines-bead-subsidies",
+  "date": "2026-11-28",
+  "title": "SpaceX Turns Down Up to $738M in BEAD Grants and Keeps the Rural Locations",
+  "dek": "Turning down the money removed the audits and penalties, and kept rival federal subsidies out of those locations.",
+  "card": "Under NTIA's new zero-outlay agreement, Starlink still has to deliver 100/20 Mbps and hand out free dishes. In exchange, states lose financial audits and default penalties.",
+  "mins": 4,
+  "layers": [
+    "mains",
+    "regulation",
+    "financial-plumbing"
   ],
-  [
-   "regulation",
-   "A federal program's rules rewritten for one technology"
+  "maps": [
+    [
+      "mains",
+      "Satellite broadband is last-mile transport"
+    ],
+    [
+      "regulation",
+      "A federal program's rules rewritten for one technology"
+    ],
+    [
+      "financial-plumbing",
+      "Subsidy traded for exclusivity and lighter oversight"
+    ]
   ],
-  [
-   "financial-plumbing",
-   "Subsidy traded for exclusivity and lighter oversight"
+  "mech": [
+    [
+      "BEAD Restructuring Policy Notice",
+      "https://www.ntia.gov/other-publication/2025/bead-restructuring-policy-notice",
+      "NTIA",
+      "Jun 2025"
+    ],
+    [
+      "SpaceX forfeiting BEAD subsidies in favor of deal limiting oversight to performance testing",
+      "https://www.sdxcentral.com/news/spacex-forfeiting-bead-subsidies-in-favor-of-deal-limiting-oversight-to-performance-testing/",
+      "SDxCentral",
+      "Nov 25, 2026"
+    ],
+    [
+      "SpaceX rejects $738M fed subsidy, betting on Starlink alone",
+      "https://www.teslarati.com/spacex-starlink-rejects-fed-subsidy/",
+      "Teslarati",
+      "Nov 25, 2026"
+    ],
+    [
+      "NTIA, SpaceX agreement 'undermines' goal of BEAD – FBA",
+      "https://www.lightreading.com/broadband/ntia-spacex-agreement-undermines-goal-of-bead-fba",
+      "Light Reading",
+      "Nov 24, 2026"
+    ],
+    [
+      "Starlink Reaches 13.6 Million Subscribers Globally as SpaceX Revenue Jumps 161%",
+      "https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/",
+      "Broadband Breakfast",
+      "Oct 20, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "Starlink Reaches 13.6 Million Subscribers Globally as SpaceX Revenue Jumps 161%",
+      "https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/",
+      "Broadband Breakfast",
+      "Oct 20, 2026"
+    ],
+    [
+      "SpaceX rejects $738M fed subsidy, betting on Starlink alone",
+      "https://www.teslarati.com/spacex-starlink-rejects-fed-subsidy/",
+      "Teslarati",
+      "Nov 25, 2026"
+    ],
+    [
+      "NTIA, SpaceX agreement 'undermines' goal of BEAD – FBA",
+      "https://www.lightreading.com/broadband/ntia-spacex-agreement-undermines-goal-of-bead-fba",
+      "Light Reading",
+      "Nov 24, 2026"
+    ]
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">On Nov 23, 2026, NTIA published a model agreement that lets a low-Earth-orbit provider serve its BEAD locations while declining the subsidy. SpaceX has agreed to use it, which NTIA says means turning down \"over $700 million in grants\" (<a href=\"https://www.lightreading.com/broadband/ntia-spacex-agreement-undermines-goal-of-bead-fba\">Light Reading</a>). Teslarati puts the figure at roughly $738 million and notes that Telecompetitor, citing administration officials, reported about $636 million (<a href=\"https://www.teslarati.com/spacex-starlink-rejects-fed-subsidy/\">Teslarati</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p>BEAD provides $42.45 billion to achieve high-speed broadband access throughout the United States (<a href=\"https://www.ntia.gov/other-publication/2025/bead-restructuring-policy-notice\">NTIA</a>). NTIA's 2025 \"Benefit of the Bargain\" overhaul dropped the program's preference for fiber and opened awards to low-Earth-orbit satellite providers. That's how Starlink won locations like Arizona's 10,749 (for $17.1 million) and Virginia's 5,579 (for $3.3 million) (<a href=\"https://www.teslarati.com/spacex-starlink-rejects-fed-subsidy/\">Teslarati</a>).</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>$42.45B</b><span>total BEAD program funding</span></div>\n      <div class=\"stat\"><b>100 / 20 Mbps</b><span>minimum down / up speeds still required</span></div>\n      <div class=\"stat\"><b>≤ 100 ms</b><span>latency ceiling in the zero-outlay agreement</span></div>\n      <div class=\"stat\"><b>$636–738M</b><span>reported value of the declined grants</span></div>\n    </div>\n    <p><strong>What SpaceX still has to do.</strong> Under the zero-outlay agreement it must deliver at least 100 Mbps down and 20 Mbps up with latency at or below 100 milliseconds (<a href=\"https://www.sdxcentral.com/news/spacex-forfeiting-bead-subsidies-in-favor-of-deal-limiting-oversight-to-performance-testing/\">SDxCentral</a>). It must also pass BEAD's performance testing, report every six months, give new subscribers the dish and router at no cost, and offer a low-cost plan. The monthly subscription is not waived (<a href=\"https://www.teslarati.com/spacex-starlink-rejects-fed-subsidy/\">Teslarati</a>).</p>\n    <p><strong>What drops away.</strong> The agreement removes BEAD's financial audit, procurement and reporting provisions, and states can't levy penalties if SpaceX falls short. Their only remedy is to return the locations to the program for a new award (<a href=\"https://www.teslarati.com/spacex-starlink-rejects-fed-subsidy/\">Teslarati</a>). Records requests are limited to one per 12 months, with 30 days to respond (<a href=\"https://www.sdxcentral.com/news/spacex-forfeiting-bead-subsidies-in-favor-of-deal-limiting-oversight-to-performance-testing/\">SDxCentral</a>). The model agreement also doesn't mention a requirement to reserve network capacity for BEAD subscribers. SpaceX had called that rule \"untenable\" for LEO providers when it sought riders earlier in the year (<a href=\"https://www.lightreading.com/broadband/ntia-spacex-agreement-undermines-goal-of-bead-fba\">Light Reading</a>).</p>\n    <p>Our explanation of why reservation matters: a satellite beam is a shared pipe, and every subscriber in a cell splits the same downlink. Separately, SpaceX says each Starship launch of its V3 satellites is expected to deliver more than 20 times the downlink capacity of a current Falcon 9 launch (<a href=\"https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/\">Broadband Breakfast</a>).</p>\n    <p><strong>What states can do.</strong> They can sign the model agreement, or rebid the SpaceX locations at a cost in line with their already-approved plans (<a href=\"https://www.teslarati.com/spacex-starlink-rejects-fed-subsidy/\">Teslarati</a>). The Fiber Broadband Association calls that an \"impractical choice.\" Its CEO says the deal \"risks up to 14 years of dependence on a single provider\" (<a href=\"https://www.lightreading.com/broadband/ntia-spacex-agreement-undermines-goal-of-bead-fba\">Light Reading</a>).</p>\n\n    <h2>The opportunity</h2>\n    <p>Starlink had 13.6 million consumer subscribers worldwide at the end of the third quarter of 2026, after adding 1.6 million in the quarter. The connectivity business brought in $5.2 billion that quarter, up 69% year over year. Musk said the company sees \"a clear path to several hundred billion dollars a year in connectivity revenue\" (<a href=\"https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/\">Broadband Breakfast</a>).</p>\n    <p>SpaceX still gains something by holding its BEAD locations with a $0 award. According to an NTIA official, it keeps other federal broadband money from flowing to competitors in those areas (<a href=\"https://www.teslarati.com/spacex-starlink-rejects-fed-subsidy/\">Teslarati</a>). Light Reading reads the agreement as also restricting future subsidies for those locations, including the Universal Service Fund (<a href=\"https://www.lightreading.com/broadband/ntia-spacex-agreement-undermines-goal-of-bead-fba\">Light Reading</a>).</p>\n    <aside class=\"analysis\">\n      <p>At the high estimate, $738 million is about 14% of a single quarter's connectivity revenue. The awards also varied a lot per location: about $1,590 each in Arizona and about $590 in Virginia, by our division of the reported totals. For a network that already covers those areas, each extra home mostly costs a dish, which SpaceX now hands out free, plus a share of beam capacity.</p>\n      <p>Our read is that SpaceX gave up a one-time grant to get two lasting things: no audits or penalties, and locations that rival federal money can't easily reach. Every location that converts still pays a monthly subscription, at the regular price or on the required low-cost plan. That's our analysis of the reported terms, not something NTIA or SpaceX has said.</p>\n    </aside>",
+  "published": "2026-11-28T14:01:00Z",
+  "topics": [
+    "starlink",
+    "spacex"
   ]
- ],
- "mech": [
-  [
-   "BEAD Restructuring Policy Notice",
-   "https://www.ntia.gov/other-publication/2025/bead-restructuring-policy-notice",
-   "NTIA",
-   "Jun 2025"
-  ],
-  [
-   "SpaceX forfeiting BEAD subsidies in favor of deal limiting oversight to performance testing",
-   "https://www.sdxcentral.com/news/spacex-forfeiting-bead-subsidies-in-favor-of-deal-limiting-oversight-to-performance-testing/",
-   "SDxCentral",
-   "Nov 25, 2026"
-  ],
-  [
-   "SpaceX rejects $738M fed subsidy, betting on Starlink alone",
-   "https://www.teslarati.com/spacex-starlink-rejects-fed-subsidy/",
-   "Teslarati",
-   "Nov 25, 2026"
-  ],
-  [
-   "NTIA, SpaceX agreement 'undermines' goal of BEAD – FBA",
-   "https://www.lightreading.com/broadband/ntia-spacex-agreement-undermines-goal-of-bead-fba",
-   "Light Reading",
-   "Nov 24, 2026"
-  ],
-  [
-   "Starlink Reaches 13.6 Million Subscribers Globally as SpaceX Revenue Jumps 161%",
-   "https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/",
-   "Broadband Breakfast",
-   "Oct 20, 2026"
-  ]
- ],
- "opp": [
-  [
-   "Starlink Reaches 13.6 Million Subscribers Globally as SpaceX Revenue Jumps 161%",
-   "https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/",
-   "Broadband Breakfast",
-   "Oct 20, 2026"
-  ],
-  [
-   "SpaceX rejects $738M fed subsidy, betting on Starlink alone",
-   "https://www.teslarati.com/spacex-starlink-rejects-fed-subsidy/",
-   "Teslarati",
-   "Nov 25, 2026"
-  ],
-  [
-   "NTIA, SpaceX agreement 'undermines' goal of BEAD – FBA",
-   "https://www.lightreading.com/broadband/ntia-spacex-agreement-undermines-goal-of-bead-fba",
-   "Light Reading",
-   "Nov 24, 2026"
-  ]
- ],
- "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">On Nov 23, 2026, NTIA published a model agreement that lets a low-Earth-orbit provider serve its BEAD locations while declining the subsidy. SpaceX has agreed to use it, which NTIA says means turning down \"over $700 million in grants\" (<a href=\"https://www.lightreading.com/broadband/ntia-spacex-agreement-undermines-goal-of-bead-fba\">Light Reading</a>). Teslarati puts the figure at roughly $738 million and notes that Telecompetitor, citing administration officials, reported about $636 million (<a href=\"https://www.teslarati.com/spacex-starlink-rejects-fed-subsidy/\">Teslarati</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p>BEAD provides $42.45 billion to achieve high-speed broadband access throughout the United States (<a href=\"https://www.ntia.gov/other-publication/2025/bead-restructuring-policy-notice\">NTIA</a>). NTIA's 2025 \"Benefit of the Bargain\" overhaul dropped the program's preference for fiber and opened awards to low-Earth-orbit satellite providers. That's how Starlink won locations like Arizona's 10,749 (for $17.1 million) and Virginia's 5,579 (for $3.3 million) (<a href=\"https://www.teslarati.com/spacex-starlink-rejects-fed-subsidy/\">Teslarati</a>).</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>$42.45B</b><span>total BEAD program funding</span></div>\n      <div class=\"stat\"><b>100 / 20 Mbps</b><span>minimum down / up speeds still required</span></div>\n      <div class=\"stat\"><b>≤ 100 ms</b><span>latency ceiling in the zero-outlay agreement</span></div>\n      <div class=\"stat\"><b>$636–738M</b><span>reported value of the declined grants</span></div>\n    </div>\n    <p><strong>What SpaceX still has to do.</strong> Under the zero-outlay agreement it must deliver at least 100 Mbps down and 20 Mbps up with latency at or below 100 milliseconds (<a href=\"https://www.sdxcentral.com/news/spacex-forfeiting-bead-subsidies-in-favor-of-deal-limiting-oversight-to-performance-testing/\">SDxCentral</a>). It must also pass BEAD's performance testing, report every six months, give new subscribers the dish and router at no cost, and offer a low-cost plan. The monthly subscription is not waived (<a href=\"https://www.teslarati.com/spacex-starlink-rejects-fed-subsidy/\">Teslarati</a>).</p>\n    <p><strong>What drops away.</strong> The agreement removes BEAD's financial audit, procurement and reporting provisions, and states can't levy penalties if SpaceX falls short. Their only remedy is to return the locations to the program for a new award (<a href=\"https://www.teslarati.com/spacex-starlink-rejects-fed-subsidy/\">Teslarati</a>). Records requests are limited to one per 12 months, with 30 days to respond (<a href=\"https://www.sdxcentral.com/news/spacex-forfeiting-bead-subsidies-in-favor-of-deal-limiting-oversight-to-performance-testing/\">SDxCentral</a>). The model agreement also doesn't mention a requirement to reserve network capacity for BEAD subscribers. SpaceX had called that rule \"untenable\" for LEO providers when it sought riders earlier in the year (<a href=\"https://www.lightreading.com/broadband/ntia-spacex-agreement-undermines-goal-of-bead-fba\">Light Reading</a>).</p>\n    <p>Our explanation of why reservation matters: a satellite beam is a shared pipe, and every subscriber in a cell splits the same downlink. Separately, SpaceX says each Starship launch of its V3 satellites is expected to deliver more than 20 times the downlink capacity of a current Falcon 9 launch (<a href=\"https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/\">Broadband Breakfast</a>).</p>\n    <p><strong>What states can do.</strong> They can sign the model agreement, or rebid the SpaceX locations at a cost in line with their already-approved plans (<a href=\"https://www.teslarati.com/spacex-starlink-rejects-fed-subsidy/\">Teslarati</a>). The Fiber Broadband Association calls that an \"impractical choice.\" Its CEO says the deal \"risks up to 14 years of dependence on a single provider\" (<a href=\"https://www.lightreading.com/broadband/ntia-spacex-agreement-undermines-goal-of-bead-fba\">Light Reading</a>).</p>\n\n    <h2>The opportunity</h2>\n    <p>Starlink had 13.6 million consumer subscribers worldwide at the end of the third quarter of 2026, after adding 1.6 million in the quarter. The connectivity business brought in $5.2 billion that quarter, up 69% year over year. Musk said the company sees \"a clear path to several hundred billion dollars a year in connectivity revenue\" (<a href=\"https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/\">Broadband Breakfast</a>).</p>\n    <p>SpaceX still gains something by holding its BEAD locations with a $0 award. According to an NTIA official, it keeps other federal broadband money from flowing to competitors in those areas (<a href=\"https://www.teslarati.com/spacex-starlink-rejects-fed-subsidy/\">Teslarati</a>). Light Reading reads the agreement as also restricting future subsidies for those locations, including the Universal Service Fund (<a href=\"https://www.lightreading.com/broadband/ntia-spacex-agreement-undermines-goal-of-bead-fba\">Light Reading</a>).</p>\n    <aside class=\"analysis\">\n      <p>At the high estimate, $738 million is about 14% of a single quarter's connectivity revenue. The awards also varied a lot per location: about $1,590 each in Arizona and about $590 in Virginia, by our division of the reported totals. For a network that already covers those areas, each extra home mostly costs a dish, which SpaceX now hands out free, plus a share of beam capacity.</p>\n      <p>Our read is that SpaceX gave up a one-time grant to get two lasting things: no audits or penalties, and locations that rival federal money can't easily reach. Every location that converts still pays a monthly subscription, at the regular price or on the required low-cost plan. That's our analysis of the reported terms, not something NTIA or SpaceX has said.</p>\n    </aside>",
- "published": "2026-11-28T14:01:00Z"
 }

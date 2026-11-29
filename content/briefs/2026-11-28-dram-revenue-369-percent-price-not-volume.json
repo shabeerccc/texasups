@@ -1,46 +1,50 @@
 {
- "slug": "2026-11-28-dram-revenue-369-percent-price-not-volume",
- "date": "2026-11-28",
- "title": "DRAM Revenue Jumped 369% While Shipments Grew About 4%",
- "dek": "AI buyers are bidding for the same memory that goes into phones and laptops, so the gain is almost all price, and devices are paying it.",
- "card": "Q3 DRAM revenue hit nearly $200 billion on about 4% more bits. A 16Gb DDR5 chip went from $8.70 to $48 in a year, and phone and PC shipments fell about 20%.",
- "mins": 4,
- "layers": [
-  "pumping-station",
-  "water-tower"
- ],
- "maps": [
-  [
-   "pumping-station",
-   "Memory fabs are the constrained factory step, and price is rationing their output"
+  "slug": "2026-11-28-dram-revenue-369-percent-price-not-volume",
+  "date": "2026-11-28",
+  "title": "DRAM Revenue Jumped 369% While Shipments Grew About 4%",
+  "dek": "AI buyers are bidding for the same memory that goes into phones and laptops, so the gain is almost all price, and devices are paying it.",
+  "card": "Q3 DRAM revenue hit nearly $200 billion on about 4% more bits. A 16Gb DDR5 chip went from $8.70 to $48 in a year, and phone and PC shipments fell about 20%.",
+  "mins": 4,
+  "layers": [
+    "pumping-station",
+    "water-tower"
   ],
-  [
-   "water-tower",
-   "Data center servers, including CPU servers for agentic AI, are the buyers bidding prices up"
-  ]
- ],
- "mech": [
-  [
-   "Memory price skyrockets as demand for AI data centers drives 369% year-over-year surge",
-   "https://www.techradar.com/pro/memory-price-skyrockets-as-demand-for-ai-data-centers-drives-369-percent-year-over-year-surge",
-   "TechRadar Pro",
-   "Nov 11, 2026"
+  "maps": [
+    [
+      "pumping-station",
+      "Memory fabs are the constrained factory step, and price is rationing their output"
+    ],
+    [
+      "water-tower",
+      "Data center servers, including CPU servers for agentic AI, are the buyers bidding prices up"
+    ]
   ],
-  [
-   "PC Market Woes Continue: Shipments Fall 20.1% in Q3 2026",
-   "https://www.idc.com/resource-center/press-releases/idc-pc-tracker-3q26/",
-   "IDC",
-   "Oct 8, 2026"
+  "mech": [
+    [
+      "Memory price skyrockets as demand for AI data centers drives 369% year-over-year surge",
+      "https://www.techradar.com/pro/memory-price-skyrockets-as-demand-for-ai-data-centers-drives-369-percent-year-over-year-surge",
+      "TechRadar Pro",
+      "Nov 11, 2026"
+    ],
+    [
+      "PC Market Woes Continue: Shipments Fall 20.1% in Q3 2026",
+      "https://www.idc.com/resource-center/press-releases/idc-pc-tracker-3q26/",
+      "IDC",
+      "Oct 8, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "Memory price skyrockets as demand for AI data centers drives 369% year-over-year surge",
+      "https://www.techradar.com/pro/memory-price-skyrockets-as-demand-for-ai-data-centers-drives-369-percent-year-over-year-surge",
+      "TechRadar Pro",
+      "Nov 11, 2026"
+    ]
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">Global DRAM revenue rose 369% year over year in the third quarter of 2026 to just under $200 billion, Counterpoint Research reported, while bit shipments grew only about 4% in the quarter. TechRadar Pro covered the report on Nov 11 (<a href=\"https://www.techradar.com/pro/memory-price-skyrockets-as-demand-for-ai-data-centers-drives-369-percent-year-over-year-surge\">TechRadar Pro</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>It's price, not volume.</strong> Counterpoint's blended DRAM price reached $1.90 per gigabit. Counterpoint research director MS Hwang said prices that once sat at 20 to 30 cents per gigabit have climbed to about $2, with HBM4 heading toward $4 per gigabit. At the chip level, the contract price of one 16Gb DDR5 chip went from $8.70 in October 2025 to $48 by September 2026, figures cited by Fortune. Q1 DRAM revenue was $97 billion, so the market roughly doubled again in six months. Counterpoint analyst Jeongku Choi: \"AI has turned memory from a commodity into a valuable scarce resource\" (<a href=\"https://www.techradar.com/pro/memory-price-skyrockets-as-demand-for-ai-data-centers-drives-369-percent-year-over-year-surge\">TechRadar Pro</a>).</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>~$200B</b><span>DRAM revenue in Q3 2026, up 369% year over year</span></div>\n      <div class=\"stat\"><b>~4%</b><span>growth in bits shipped in the quarter</span></div>\n      <div class=\"stat\"><b>$1.90/Gb</b><span>blended DRAM price</span></div>\n      <div class=\"stat\"><b>$8.70 → $48</b><span>one 16Gb DDR5 chip, Oct 2025 to Sep 2026</span></div>\n    </div>\n    <p><strong>The squeeze moved from HBM to ordinary memory.</strong> HBM revenue nearly doubled, yet HBM's share of DRAM revenue fell, because conventional DDR and LPDDR grew faster. Counterpoint's Brady Wang: \"The rise of agentic AI is driving unprecedented demand for conventional DRAM.\" Agentic workloads lean on general-purpose CPU servers with standard DDR5, which puts PC and phone makers in direct competition with hyperscalers for the same fab capacity (<a href=\"https://www.techradar.com/pro/memory-price-skyrockets-as-demand-for-ai-data-centers-drives-369-percent-year-over-year-surge\">TechRadar Pro</a>).</p>\n    <p><strong>The cost lands on devices.</strong> Global smartphone shipments fell 20% year over year in Q3, and Counterpoint says retail phone prices are up around 20% this year. TrendForce estimates the CPU, RAM and SSD now make up 68% of the bill of materials in a typical $900 notebook. Samsung's own mobile and network division reported an operating loss of about 600 billion won for the quarter, attributed to rising memory costs (<a href=\"https://www.techradar.com/pro/memory-price-skyrockets-as-demand-for-ai-data-centers-drives-369-percent-year-over-year-surge\">TechRadar Pro</a>). IDC counted 62.7 million PCs shipped in Q3, down 20.1%, after vendors and channels stocked up \"ahead of memory-driven price hikes\" (<a href=\"https://www.idc.com/resource-center/press-releases/idc-pc-tracker-3q26/\">IDC</a>).</p>\n    <p><strong>New supply is years out.</strong> SK hynix headed a section of its results release \"Memory supply shortage to persist through 2030.\" Micron's first new Idaho fab won't produce wafers until mid-2027. Micron has also signed 26 multi-year take-or-pay agreements that it estimates will cover more than 35% of its revenue through 2030, backed by $32 billion in customer commitments (<a href=\"https://www.techradar.com/pro/memory-price-skyrockets-as-demand-for-ai-data-centers-drives-369-percent-year-over-year-surge\">TechRadar Pro</a>).</p>\n\n    <h2>The opportunity</h2>\n    <p>DRAM is now a market of nearly $200 billion a quarter, up from $97 billion in Q1, and roughly 90% of global supply sits with a few large makers. Samsung holds 38% of DRAM revenue. TrendForce expects conventional DRAM contract prices to rise another 10% to 15% quarter over quarter in Q4 (<a href=\"https://www.techradar.com/pro/memory-price-skyrockets-as-demand-for-ai-data-centers-drives-369-percent-year-over-year-surge\">TechRadar Pro</a>).</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: with bits up about 4% in the quarter, nearly all of this revenue growth is a transfer from memory buyers to memory makers. A phone or laptop maker can't swap DRAM for something else, so it pays the price or ships fewer units, and the Q3 phone and PC numbers show both. The take-or-pay contracts matter most for what comes next. Memory booms have historically ended when new fabs arrive, and Harvard's Willy Shih, cited in the same report, expects that in late 2027 or 2028. If a growing share of future output is already committed to AI buyers under multi-year contracts, new supply may reach PC and phone makers later and more slowly than in past cycles.</p>\n    </aside>",
+  "published": "2026-11-28T15:30:00Z",
+  "topics": [
+    "memory",
+    "pc-chips"
   ]
- ],
- "opp": [
-  [
-   "Memory price skyrockets as demand for AI data centers drives 369% year-over-year surge",
-   "https://www.techradar.com/pro/memory-price-skyrockets-as-demand-for-ai-data-centers-drives-369-percent-year-over-year-surge",
-   "TechRadar Pro",
-   "Nov 11, 2026"
-  ]
- ],
- "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">Global DRAM revenue rose 369% year over year in the third quarter of 2026 to just under $200 billion, Counterpoint Research reported, while bit shipments grew only about 4% in the quarter. TechRadar Pro covered the report on Nov 11 (<a href=\"https://www.techradar.com/pro/memory-price-skyrockets-as-demand-for-ai-data-centers-drives-369-percent-year-over-year-surge\">TechRadar Pro</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>It's price, not volume.</strong> Counterpoint's blended DRAM price reached $1.90 per gigabit. Counterpoint research director MS Hwang said prices that once sat at 20 to 30 cents per gigabit have climbed to about $2, with HBM4 heading toward $4 per gigabit. At the chip level, the contract price of one 16Gb DDR5 chip went from $8.70 in October 2025 to $48 by September 2026, figures cited by Fortune. Q1 DRAM revenue was $97 billion, so the market roughly doubled again in six months. Counterpoint analyst Jeongku Choi: \"AI has turned memory from a commodity into a valuable scarce resource\" (<a href=\"https://www.techradar.com/pro/memory-price-skyrockets-as-demand-for-ai-data-centers-drives-369-percent-year-over-year-surge\">TechRadar Pro</a>).</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>~$200B</b><span>DRAM revenue in Q3 2026, up 369% year over year</span></div>\n      <div class=\"stat\"><b>~4%</b><span>growth in bits shipped in the quarter</span></div>\n      <div class=\"stat\"><b>$1.90/Gb</b><span>blended DRAM price</span></div>\n      <div class=\"stat\"><b>$8.70 → $48</b><span>one 16Gb DDR5 chip, Oct 2025 to Sep 2026</span></div>\n    </div>\n    <p><strong>The squeeze moved from HBM to ordinary memory.</strong> HBM revenue nearly doubled, yet HBM's share of DRAM revenue fell, because conventional DDR and LPDDR grew faster. Counterpoint's Brady Wang: \"The rise of agentic AI is driving unprecedented demand for conventional DRAM.\" Agentic workloads lean on general-purpose CPU servers with standard DDR5, which puts PC and phone makers in direct competition with hyperscalers for the same fab capacity (<a href=\"https://www.techradar.com/pro/memory-price-skyrockets-as-demand-for-ai-data-centers-drives-369-percent-year-over-year-surge\">TechRadar Pro</a>).</p>\n    <p><strong>The cost lands on devices.</strong> Global smartphone shipments fell 20% year over year in Q3, and Counterpoint says retail phone prices are up around 20% this year. TrendForce estimates the CPU, RAM and SSD now make up 68% of the bill of materials in a typical $900 notebook. Samsung's own mobile and network division reported an operating loss of about 600 billion won for the quarter, attributed to rising memory costs (<a href=\"https://www.techradar.com/pro/memory-price-skyrockets-as-demand-for-ai-data-centers-drives-369-percent-year-over-year-surge\">TechRadar Pro</a>). IDC counted 62.7 million PCs shipped in Q3, down 20.1%, after vendors and channels stocked up \"ahead of memory-driven price hikes\" (<a href=\"https://www.idc.com/resource-center/press-releases/idc-pc-tracker-3q26/\">IDC</a>).</p>\n    <p><strong>New supply is years out.</strong> SK hynix headed a section of its results release \"Memory supply shortage to persist through 2030.\" Micron's first new Idaho fab won't produce wafers until mid-2027. Micron has also signed 26 multi-year take-or-pay agreements that it estimates will cover more than 35% of its revenue through 2030, backed by $32 billion in customer commitments (<a href=\"https://www.techradar.com/pro/memory-price-skyrockets-as-demand-for-ai-data-centers-drives-369-percent-year-over-year-surge\">TechRadar Pro</a>).</p>\n\n    <h2>The opportunity</h2>\n    <p>DRAM is now a market of nearly $200 billion a quarter, up from $97 billion in Q1, and roughly 90% of global supply sits with a few large makers. Samsung holds 38% of DRAM revenue. TrendForce expects conventional DRAM contract prices to rise another 10% to 15% quarter over quarter in Q4 (<a href=\"https://www.techradar.com/pro/memory-price-skyrockets-as-demand-for-ai-data-centers-drives-369-percent-year-over-year-surge\">TechRadar Pro</a>).</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: with bits up about 4% in the quarter, nearly all of this revenue growth is a transfer from memory buyers to memory makers. A phone or laptop maker can't swap DRAM for something else, so it pays the price or ships fewer units, and the Q3 phone and PC numbers show both. The take-or-pay contracts matter most for what comes next. Memory booms have historically ended when new fabs arrive, and Harvard's Willy Shih, cited in the same report, expects that in late 2027 or 2028. If a growing share of future output is already committed to AI buyers under multi-year contracts, new supply may reach PC and phone makers later and more slowly than in past cycles.</p>\n    </aside>",
- "published": "2026-11-28T15:30:00Z"
 }
