@@ -1,0 +1,48 @@
+{
+  "slug": "2026-11-29-state-of-the-pipe",
+  "date": "2026-11-29",
+  "title": "State of the pipe: week of Nov 23",
+  "week_label": "Week of Nov 23",
+  "dek": "AI buyers set the terms: memory prices soared on data-center demand and Intel put Xeon supply first, while SpaceX's AI segment outearned Starlink and regulators weighed its next steps.",
+  "thread_html": "    <p>Three of this week's briefs are about who gets memory and compute as AI demand climbs. Q3 DRAM revenue rose 369% to just under $200 billion on only about 4% more bits, and TechRadar Pro's report on Counterpoint's data says PC and phone makers now compete with hyperscalers for the same fab capacity. PC shipments fell 20.1% while Intel's data center group grew 78% and its CEO named more Xeon supply as the immediate priority. At SpaceX, the AI segment brought in $7.6 billion in Q3, more than the $5.2 billion from Starlink connectivity, and its biggest customers rent whole blocks of compute.</p>\n    <p>Several other stories turn on regulators. The FCC cleared up to 1,000,000 Starmind satellites but won't let any fly above 600 km until SpaceX files a final debris plan. NTIA's zero-outlay BEAD agreement removes financial audit provisions and state penalties for Starlink. SpaceX's Grain spectrum deal awaits FCC approval, and NHTSA hasn't ruled on whether a Cybercab with no brake pedal meets the safety standards.</p>\n    <aside class=\"analysis\"><strong>Our analysis:</strong> this connection is our reading, not something the sources state. Demand for AI compute is deciding where supply goes this week: device makers are paying more for memory or shipping fewer units, and Intel is sending supply to servers first. SpaceX sits on the selling side of that same demand. Its orbital data centers can't use four of six shells until it files a final debris plan, and its Grain spectrum purchase still needs FCC approval.</aside>",
+  "sections": [
+    {
+      "layer": "pumping-station",
+      "html": "        <p>DRAM revenue hit just under $200 billion in Q3, up 369%, while bits grew about 4%; the contract price of one 16Gb DDR5 chip went from $8.70 in October 2025 to $48 by September 2026, and SK hynix expects the shortage to last through 2030 (<a href=\"../briefs/2026-11-28-dram-revenue-369-percent-price-not-volume.html\">DRAM brief</a>). Intel's data center revenue rose 78% to $7.3 billion and its CEO put Xeon supply first, while Apple's M5 Max and Nvidia's RTX Spark laptops are pitched on up to 128GB of unified memory (<a href=\"../briefs/2026-11-28-pc-chip-war-q3-2026.html\">PC chip brief</a>).</p>"
+    },
+    {
+      "layer": "mains",
+      "html": "        <p>Three SpaceX network stories. The FCC authorized up to 1,000,000 Starmind data-center satellites, and SpaceX told the FCC their primary traffic will run over laser links to Starlink (<a href=\"../briefs/2026-11-28-fcc-starmind-million-orbital-data-centers.html\">Starmind brief</a>). SpaceX declined a reported $636–738 million in BEAD grants but must still deliver 100/20 Mbps to those locations (<a href=\"../briefs/2026-11-28-spacex-declines-bead-subsidies.html\">BEAD brief</a>). And it agreed to buy Grain's 800 MHz low-band spectrum, which can reach phones indoors; SpaceX told the FCC it will run standards-based radios on towers and rooftops, after its CFO said in September it hadn't decided how to build a ground network (<a href=\"../briefs/2026-11-29-spacex-direct-to-cell-vs-carriers.html\">direct-to-cell brief</a>).</p>"
+    },
+    {
+      "layer": "water-tower",
+      "html": "        <p>SpaceX rents compute by the block: $1.25 billion a month from Anthropic for all of Colossus 1, $920 million a month from Google for about 110,000 Nvidia GPUs, and $150 million a month from Reflection AI. It had 1.7 GW of capacity at the end of September and expects 2.5–3 GW by year-end (<a href=\"../briefs/2026-11-29-spacex-ai-segment-7-6-billion-cloud.html\">SpaceX AI brief</a>).</p>"
+    },
+    {
+      "layer": "treatment",
+      "html": "        <p>SpaceX's AI segment also sells the Grok chatbot and the Cursor coding tool, but by the brief's own reading of the contract rates, renting compute to other labs is the larger part today (<a href=\"../briefs/2026-11-29-spacex-ai-segment-7-6-billion-cloud.html\">SpaceX AI brief</a>).</p>"
+    },
+    {
+      "layer": "tap",
+      "html": "        <p>PC shipments fell 20.1% to 62.7 million in Q3, after vendors stocked up ahead of memory-driven price hikes, IDC says (<a href=\"../briefs/2026-11-28-pc-chip-war-q3-2026.html\">PC chip brief</a>). Tesla opened invite-only Cybercab orders at $29,990, but the car only runs with a $299-a-month subscription and only inside its Texas and Florida service areas (<a href=\"../briefs/2026-11-28-tesla-cybercab-orders-subscription.html\">Cybercab brief</a>).</p>"
+    },
+    {
+      "layer": "regulation",
+      "html": "        <p>The FCC's Starmind grant sets deadlines from 2033 to 2040 and holds four of six shells until a final debris plan (<a href=\"../briefs/2026-11-28-fcc-starmind-million-orbital-data-centers.html\">Starmind</a>). NTIA's zero-outlay agreement removes BEAD's financial audit provisions and state penalties (<a href=\"../briefs/2026-11-28-spacex-declines-bead-subsidies.html\">BEAD</a>). The Grain deal needs FCC approval (<a href=\"../briefs/2026-11-29-spacex-direct-to-cell-vs-carriers.html\">direct-to-cell</a>). NHTSA hasn't ruled on Tesla's self-certification of a car with no brake pedal (<a href=\"../briefs/2026-11-28-tesla-cybercab-orders-subscription.html\">Cybercab</a>).</p>"
+    },
+    {
+      "layer": "financial-plumbing",
+      "html": "        <p>SpaceX spent $19.6 billion on capital projects in Q3 and expects $35–40 billion in Q4 (<a href=\"../briefs/2026-11-29-spacex-ai-segment-7-6-billion-cloud.html\">SpaceX AI</a>). Micron has 26 multi-year take-or-pay agreements backed by $32 billion in customer commitments (<a href=\"../briefs/2026-11-28-dram-revenue-369-percent-price-not-volume.html\">DRAM</a>). By keeping its BEAD locations with a $0 award, SpaceX keeps other federal broadband money from flowing to competitors in those areas, according to an NTIA official (<a href=\"../briefs/2026-11-28-spacex-declines-bead-subsidies.html\">BEAD</a>).</p>"
+    }
+  ],
+  "briefs": [
+    "2026-11-29-spacex-ai-segment-7-6-billion-cloud",
+    "2026-11-29-spacex-direct-to-cell-vs-carriers",
+    "2026-11-28-pc-chip-war-q3-2026",
+    "2026-11-28-dram-revenue-369-percent-price-not-volume",
+    "2026-11-28-fcc-starmind-million-orbital-data-centers",
+    "2026-11-28-spacex-declines-bead-subsidies",
+    "2026-11-28-tesla-cybercab-orders-subscription"
+  ],
+  "take_html": ""
+}
