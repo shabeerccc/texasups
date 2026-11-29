@@ -243,6 +243,25 @@ def weekly_card(w, prefix, feature=False):
       </article>'''
 
 
+def recent(posts):
+    today = max([datetime.date.today()] + [datetime.date.fromisoformat(p["date"]) for p in posts])
+    return [(p, (today - datetime.date.fromisoformat(p["date"])).days) for p in posts
+            if (today - datetime.date.fromisoformat(p["date"])).days <= TREND_DAYS]
+
+
+def flow_html(posts, layer):
+    """Topics 'flowing' through one stage: topics of recent stories on that stage (map panel)."""
+    score, count = defaultdict(float), defaultdict(int)
+    for p, age in recent(posts):
+        if layer not in p["layers"]: continue
+        for t in p.get("topics", []):
+            if t in TOPICS: score[t] += 1 / (1 + age / 7); count[t] += 1
+    top = sorted(score, key=lambda t: (-score[t], TOPICS[t]))[:3]
+    if not top: return ""
+    links = " · ".join(f'<a href="briefs/index.html?topic={t}" title="{count[t]} {"story" if count[t] == 1 else "stories"} in the last two weeks">{TOPICS[t]}</a>' for t in top)
+    return f'<p class="detail-flow"><span>Flowing now</span>{links}</p>'
+
+
 def trending_html(posts, prefix):
     today = max([datetime.date.today()] + [datetime.date.fromisoformat(p["date"]) for p in posts])
     score, count = defaultdict(float), defaultdict(int)
@@ -283,11 +302,17 @@ def reindex():
         badge = (f'<span class="node-count">{len(mine)} {"story" if len(mine) == 1 else "stories"}</span>' if mine
                  else '<span class="node-count none">Coming soon</span>')
         s = re.sub(rf'(<a [^>]*data-select="{l}"[^>]*>.*?)<span class="node-count[^"]*">[^<]*</span>', lambda m: m.group(1) + badge, s, count=1, flags=re.S)
+        n = sum(1 for p, _ in recent(posts) if l in p["layers"])
+        tip = f' title="{n} new {"story" if n == 1 else "stories"} in the last two weeks"' if n else ""
+        s = re.sub(rf'<li class="pipe-node(?: flowing)?"><a href="layers/{l}.html"', f'<li class="pipe-node{" flowing" if n else ""}"><a href="layers/{l}.html"', s, count=1)
+        s = re.sub(rf'<button type="button" class="interest(?: flowing)?" data-select="{l}"(?: title="[^"]*")?>',
+                   f'<button type="button" class="interest{" flowing" if n else ""}" data-select="{l}"{tip}>', s)
+        flow = flow_html(posts, l)
         latest = (f'<a class="detail-story" href="briefs/{mine[0]["slug"]}.html"><span>Latest story</span>{mine[0]["title"]}</a>' if mine
                   else '<div class="detail-story none"><span>Latest story</span>No verified brief yet. The first one is on the way.</div>')
-        s = re.sub(rf'(<div class="map-detail-panel" data-panel="{l}"[^>]*>.*?)(<a class="detail-story"[^>]*>.*?</a>|<div class="detail-story none">.*?</div>)',
-                   lambda m: m.group(1) + latest, s, count=1, flags=re.S)
-    s = between(s, "TRENDING:START", "TRENDING:END", trending_html(posts, ""))
+        s = re.sub(rf'(<div class="map-detail-panel" data-panel="{l}"[^>]*>.*?)(?:<p class="detail-flow">.*?</p>\s*)?(<a class="detail-story"[^>]*>.*?</a>|<div class="detail-story none">.*?</div>)',
+                   lambda m: m.group(1) + (flow + "\n          " if flow else "") + latest, s, count=1, flags=re.S)
+    if "TRENDING:START" in s: s = between(s, "TRENDING:START", "TRENDING:END", trending_html(posts, ""))
     write("index.html", s)
     # briefs index: all, newest first
     s = read("briefs/index.html")

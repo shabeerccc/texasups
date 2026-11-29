@@ -519,3 +519,16 @@ em.meta { font-style: normal; font: 500 .68rem/1 var(--font-mono); text-transfor
 .page-head + .section .trending, .section .trending:first-child { margin: 0 0 16px; }
 .topic-active { margin: 0 0 14px; color: var(--text-2); }
 @media (max-width: 760px) { .trending { flex-wrap: nowrap; overflow-x: auto; margin-right: -16px; padding-right: 16px; scrollbar-width: none; } .trending::-webkit-scrollbar { display: none; } .trend, .trending-label { flex: none; } }
+/* "Flowing now": stages with new stories in the last two weeks (map chips, nodes, panel) */
+.interest.flowing { display: inline-flex; align-items: center; gap: 8px; }
+.interest.flowing::before, .flow-legend i { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--amber); box-shadow: 0 0 0 3px var(--amber-dim); flex: none; }
+.interest.flowing[aria-pressed="true"]::before { box-shadow: 0 0 0 3px rgba(255,255,255,.35); }
+.flow-legend { display: inline-flex; align-items: center; gap: 8px; font-size: .8rem; color: var(--text-3); margin-left: 6px; }
+.pipe-node.flowing .node-dot::after { content: ""; position: absolute; top: -2px; right: -2px; width: 10px; height: 10px; border-radius: 50%; background: var(--amber); box-shadow: 0 0 0 3px var(--card); }
+.node-dot { position: relative; }
+.detail-flow { margin: 0; font-size: .9rem; line-height: 1.6; color: var(--text-2); }
+.detail-flow span { display: block; font: 500 .7rem/1 var(--font-mono); text-transform: uppercase; letter-spacing: .1em; color: var(--amber); margin-bottom: 8px; }
+.detail-flow a { color: var(--text); text-decoration-color: var(--border); text-underline-offset: 3px; }
+.detail-flow a:hover { color: var(--cyan); }
+@media (prefers-reduced-motion: no-preference) { .pipe-node.flowing .node-dot::after { animation: flowpulse 2.4s ease-in-out infinite; } }
+@keyframes flowpulse { 50% { box-shadow: 0 0 0 3px var(--card), 0 0 0 7px var(--amber-dim); } }
