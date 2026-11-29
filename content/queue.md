@@ -92,6 +92,31 @@ Stage 2 pass. These lines are leads from the owner's research, not sources.
 9. **Ciena + Internet2: 800 Gb/s over 2,104 km of installed fibre with a pluggable optic.**
    Maps to: mains. Lead:
    https://www.telecomtv.com/content/access-evolution/ciena-and-internet2-reach-industry-record-for-longest-terrestrial-800-gbit-s-coherent-pluggable-link-56704/
+10. **Explainer: are AI data centers raising your electric bill?** Evergreen question page, not a news
+   brief (very high search demand: USAFacts reports "electricity prices" searches hit a record in March
+   2026, more than 3x the earlier peak, with over 1 in 10 also mentioning AI). Current answers contradict
+   each other (Goldman Sachs via Fortune: power costs +6% over 2026-27; ITIF: data centers aren't even a
+   top-three driver). Explain HOW a data center's demand reaches a household bill: wholesale prices,
+   capacity charges (PJM's capacity market), who pays for new transmission lines and substations, special
+   large-load tariffs, and why Texas/ERCOT works differently. Reconcile the two camps with numbers; say
+   plainly where it depends on the state. Hook: date it on the newest sourced figure. Maps to: reservoir
+   (primary), regulation, water-tower. Connect to the gas turbine, Texas data center and transformer briefs
+   once verified. No utility stock or investment framing. Leads: https://usafacts.org/articles/are-ai-data-centers-driving-up-your-electric-bill/
+   ; https://fortune.com/2026/07/26/data-centers-electricity-costs-cheaper-7billion-buildout-ai-demand/
+   ; https://itif.org/publications/five-concerns-about-ai-data-centers-and-what-to-do-about-them.md
+   ; https://www.publicpower.org/periodical/article/myths-and-facts-about-ai-and-electricity-usage
+   ; PJM, ERCOT, EIA and state utility commission pages for the primary numbers.
+11. **Explainer: why is RAM so expensive?** Evergreen question page (mass consumer search, "RAMageddon").
+   Current answers are buying advice; the cause is mostly on unverified blogs. Explain the mechanism:
+   memory makers shifting wafers to HBM for AI servers (HBM takes roughly 3x the wafer capacity per bit
+   of DDR5; find a primary or reputable source for that ratio), why new fabs take years, Micron leaving
+   consumer memory, and what it means for PCs, phones and consoles. Consumer RAM prices and contract-price
+   moves are fine (they are product prices); NO memory-maker share prices or investment framing. Hook:
+   date it on the newest sourced price figure. Maps to: pumping-station (primary), tap. Connect to the DRAM
+   +369% brief and the PC chip war brief. Leads: https://www.tomsguide.com/computing/ram-price-crisis-2026-everything-you-need-to-know
+   ; https://www.theregister.com/2025/12/20/memory_prices_dram/ ; https://news.northeastern.edu/2026/02/26/ram-shortage-cause
+   ; https://www.pcworld.com/article/3116546/investigation-are-ram-prices-dropping-or-is-it-all-illusion.html
+   ; TrendForce or Counterpoint for contract prices; Micron's own announcement for the consumer exit.
 
 ## Maybe (only with a stronger source)
 
