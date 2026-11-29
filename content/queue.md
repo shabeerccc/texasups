@@ -117,6 +117,22 @@ Stage 2 pass. These lines are leads from the owner's research, not sources.
 11. **Ciena + Internet2: 800 Gb/s over 2,104 km of installed fibre with a pluggable optic.**
     Maps to: mains. Lead:
     https://www.telecomtv.com/content/access-evolution/ciena-and-internet2-reach-industry-record-for-longest-terrestrial-800-gbit-s-coherent-pluggable-link-56704/
+12. **Nvidia vs AMD vs Intel vs Qualcomm: who supplies which part of the AI pipe.** A comparison
+    brief (or two, if one gets too long), category by category: (1) training accelerators, (2) inference
+    accelerators, (3) data-center CPUs, (4) networking/interconnect (NVLink, InfiniBand/Spectrum-X Ethernet,
+    AMD's UALink/Pensando, Intel Gaudi Ethernet), (5) on-device/edge AI (PC and phone NPUs: Snapdragon X,
+    Ryzen AI, Core Ultra). For EACH company and category: the most widely deployed chip (by installed base or
+    shipments, with a dated source), the most advanced chip (process node, memory type/capacity, bandwidth,
+    FLOPS at a stated precision, power draw), and where the company has no competitive chip (a gap). Also
+    name the important chips missing from a four-company view, briefly: Google TPU, AWS Trainium/Inferentia,
+    Microsoft Maia, Meta MTIA, Broadcom/Marvell custom accelerators (ASICs), Apple silicon, and
+    Cerebras/Groq. A simple comparison table in our own words and numbers (no copied tables). Market share
+    in units or revenue is fine as a market fact; NO share prices, valuations, earnings framing or "who wins"
+    investment talk. Spec numbers from company product pages or datasheets; deployment and share from
+    reputable analysts or reporting. Maps to: pumping-station (primary), water-tower, tap. Topics: chips,
+    pc-chips. Connect to the PC chip war brief and the co-packaged optics brief.
+    Leads: nvidia.com, amd.com, intel.com, qualcomm.com product pages; cloud providers' own TPU/Trainium/
+    Maia pages; Tom's Hardware, The Next Platform, SemiAnalysis (free posts only), TrendForce, IEEE Spectrum.
 
 ## Maybe (only with a stronger source)
 
