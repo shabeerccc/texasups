@@ -195,7 +195,7 @@ Use `tools/publish.py` (it only writes the static HTML; the site has no build st
   by design (it only allows sending to the owner's inbox).
 - The form only accepts work/organization emails (owner's choice, 2026-11-28): site.js blocks
   invalid formats, free personal providers (Gmail, Outlook, Yahoo, iCloud…) and throwaway inboxes.
-- Logo: ringed planet with amber spark (`assets/img/logo-color.svg` on dark, `logo-light-bg.svg`
+- Logo: ringed Earth-like planet (blue ocean, green land, cyan atmosphere glow on the horizon) with amber spark (`assets/img/logo-color.svg` on dark, `logo-light-bg.svg`
   on light, `logo-white.svg` one-colour, `favicon.svg` adapts to light/dark tabs). Lockup:
   "Tech, Space & Energy Journal" with "by Space Techie" beneath, in Inter.
 

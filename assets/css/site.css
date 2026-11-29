@@ -429,11 +429,11 @@ em.meta { font-style: normal; font: 500 .68rem/1 var(--font-mono); text-transfor
 @media (max-width: 900px) { .home-episode { grid-template-columns: 1fr; gap: 20px; } }
 
 /* brand wordmark */
-.brand-mark { width: 34px; height: 34px; }
+.brand-mark { width: 46px; height: 46px; }
 .brand-name { display: flex; flex-direction: column; gap: 3px; font: 600 1.02rem/1.05 var(--font-body); letter-spacing: -.02em; white-space: nowrap; }
 .brand-name small { font: 500 .74rem/1 var(--font-body); letter-spacing: 0; color: var(--text-3); margin: 0; text-transform: none; }
 .site-footer .social { margin-top: 10px; }
-@media (max-width: 420px) { .site-header .brand-name { font-size: .9rem; } .site-header .brand-name small { display: none; } .site-header .brand-mark { width: 30px; height: 30px; } }
+@media (max-width: 420px) { .site-header .brand-name { font-size: .9rem; } .site-header .brand-name small { display: none; } .site-header .brand-mark { width: 38px; height: 38px; } }
 
 /* Follow on X */
 .nav .nav-x, .btn-x { display: inline-flex; align-items: center; gap: 8px; }
