@@ -1,0 +1,99 @@
+{
+  "slug": "2026-11-29-spacex-ai-segment-7-6-billion-cloud",
+  "date": "2026-11-29",
+  "title": "SpaceX's AI Segment Earned $7.6B in Q3, Driven Mainly by Cloud Computing Deals",
+  "dek": "Behind the number are monthly compute rentals: all of Colossus 1 to Anthropic, about 110,000 Nvidia GPUs to Google, and GB300 chips to Reflection AI.",
+  "card": "SpaceX's Super Intelligence segment outearned Starlink in Q3. Behind it: monthly compute rentals of $1.25B (Anthropic), $920M (Google) and $150M (Reflection AI), plus 1.7 GW of capacity.",
+  "mins": 5,
+  "layers": [
+    "treatment",
+    "water-tower",
+    "financial-plumbing"
+  ],
+  "maps": [
+    [
+      "treatment",
+      "xAI's Grok and the Cursor coding tool sit in this segment"
+    ],
+    [
+      "water-tower",
+      "SpaceX credits the growth mainly to cloud computing agreements that rent out data center compute"
+    ],
+    [
+      "financial-plumbing",
+      "Multi-year monthly payments from other AI companies, alongside $19.6B of quarterly capex"
+    ]
+  ],
+  "mech": [
+    [
+      "Google will pay SpaceX $920M per month for compute",
+      "https://techcrunch.com/2026/06/05/google-will-pay-spacex-920m-per-month-for-compute/",
+      "TechCrunch",
+      "Jun 5, 2026"
+    ],
+    [
+      "SpaceX confirms third massive compute deal at Colossus data center",
+      "https://www.teslarati.com/spacex-confirms-third-massive-compute-deal-colossus-memphis/",
+      "Teslarati",
+      "Jun 22, 2026"
+    ],
+    [
+      "SpaceX's AI business is beating expectations",
+      "https://techcrunch.com/2026/10/20/spacexs-ai-business-is-beating-expectations/",
+      "TechCrunch",
+      "Oct 20, 2026"
+    ],
+    [
+      "Musk merges SpaceX and xAI firms, plans for space-based AI data centres",
+      "https://www.aljazeera.com/news/2026/2/3/musk-merges-spacex-and-xai-firms-plans-for-space-based-ai-data-centres",
+      "Al Jazeera",
+      "Feb 3, 2026"
+    ],
+    [
+      "Starlink Reaches 13.6 Million Subscribers Globally as SpaceX Revenue Jumps 161%",
+      "https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/",
+      "Broadband Breakfast",
+      "Oct 20, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "Starlink Reaches 13.6 Million Subscribers Globally as SpaceX Revenue Jumps 161%",
+      "https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/",
+      "Broadband Breakfast",
+      "Oct 20, 2026"
+    ],
+    [
+      "Google will pay SpaceX $920M per month for compute",
+      "https://techcrunch.com/2026/06/05/google-will-pay-spacex-920m-per-month-for-compute/",
+      "TechCrunch",
+      "Jun 5, 2026"
+    ],
+    [
+      "SpaceX confirms third massive compute deal at Colossus data center",
+      "https://www.teslarati.com/spacex-confirms-third-massive-compute-deal-colossus-memphis/",
+      "Teslarati",
+      "Jun 22, 2026"
+    ]
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">On Oct 20, 2026, SpaceX reported that its AI segment, which it calls Super Intelligence, brought in $7.6 billion in the third quarter, up $6.7 billion from a year earlier and its largest source of revenue. The company credited cloud computing agreements and the expansion of AI products (<a href=\"https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/\">Broadband Breakfast</a>). TechCrunch reports the segment's revenue as $7.5 billion (<a href=\"https://techcrunch.com/2026/10/20/spacexs-ai-business-is-beating-expectations/\">TechCrunch</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>Where the AI business came from.</strong> SpaceX acquired xAI, the maker of the Grok chatbot, in February 2026, as part of a plan to build data centers in space (<a href=\"https://www.aljazeera.com/news/2026/2/3/musk-merges-spacex-and-xai-firms-plans-for-space-based-ai-data-centres\">Al Jazeera</a>). The segment now sells three things: the recently acquired Cursor coding tool, Grok, and what TechCrunch calls \"most importantly\" a \"neocloud business\" that rents out data center compute (<a href=\"https://techcrunch.com/2026/10/20/spacexs-ai-business-is-beating-expectations/\">TechCrunch</a>).</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>$1.25B/mo</b><span>Anthropic, for all of Colossus 1's compute, through May 2029</span></div>\n      <div class=\"stat\"><b>$920M/mo</b><span>Google, for ~110,000 Nvidia GPUs, Oct 2026 to Jun 2029</span></div>\n      <div class=\"stat\"><b>$150M/mo</b><span>Reflection AI, Nvidia GB300s at Colossus 2, from Jul 1</span></div>\n      <div class=\"stat\"><b>1.7 GW</b><span>SpaceX computing capacity at the end of September</span></div>\n    </div>\n    <p><strong>What a cloud deal buys.</strong> These are rentals of whole blocks of hardware. Anthropic agreed to pay $1.25 billion a month through 2029 to rent all the available compute at Colossus 1, the data center near Memphis that xAI originally built for its own AI work. Google agreed to pay $920 million a month from October 2026 through June 2029 for \"approximately 110,000 NVIDIA GPUs, CPUs, memory, and other related components,\" with access ramping \"through September at a reduced fee.\" TechCrunch estimates Google is paying for roughly half the compute Anthropic gets at Colossus 1. Either SpaceX or Google can end Google's deal on 90 days' notice after Dec 31, 2026; Anthropic's deal also includes a cancellation clause. Google described its deal as \"bridge capacity\" for demand for Gemini Enterprise (<a href=\"https://techcrunch.com/2026/06/05/google-will-pay-spacex-920m-per-month-for-compute/\">TechCrunch</a>).</p>\n    <p>A third customer, Reflection AI, pays $150 million a month from July 1 for Nvidia GB300 chips at Colossus 2, about $6.3 billion if the contract runs to 2029. Colossus 1 exceeds 300 megawatts and holds over 220,000 Nvidia GPUs (<a href=\"https://www.teslarati.com/spacex-confirms-third-massive-compute-deal-colossus-memphis/\">Teslarati</a>).</p>\n    <p><strong>How much compute stands behind it.</strong> SpaceX ended September with 1.7 gigawatts of computing capacity and expects 2.5 to 3 gigawatts by the end of 2026. It spent $19.6 billion on capital projects in the quarter, mainly AI computing, Starship and satellites, and expects $35 billion to $40 billion in the fourth quarter. CFO Bret Johnsen said: \"At current pricing, new compute deployments are generating a payback of less than a year\" (<a href=\"https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/\">Broadband Breakfast</a>). Elon Musk argues the limit on building more is \"more in power and cooling and infrastructure than it is in chips.\" He said SpaceX is using the metal-casting capabilities it developed to make turbine blades and vanes, because turbine makers face 12- to 18-month delays getting the metals (<a href=\"https://techcrunch.com/2026/10/20/spacexs-ai-business-is-beating-expectations/\">TechCrunch</a>).</p>\n    <p><strong>The orbital link.</strong> Musk's case for the merger was that AI needs \"immense amounts of power and cooling,\" and he predicted that within \"2 to 3 years, the lowest cost way to generate AI compute will be in space\" (<a href=\"https://www.aljazeera.com/news/2026/2/3/musk-merges-spacex-and-xai-firms-plans-for-space-based-ai-data-centres\">Al Jazeera</a>). The capital spending also funds Starship, which SpaceX sees as vital to developing orbital data centers (<a href=\"https://techcrunch.com/2026/10/20/spacexs-ai-business-is-beating-expectations/\">TechCrunch</a>).</p>\n\n    <h2>The opportunity</h2>\n    <p>The AI segment supplied $7.6 billion of SpaceX's $14.6 billion in third-quarter revenue, ahead of the $5.2 billion from its Starlink connectivity business (<a href=\"https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/\">Broadband Breakfast</a>).</p>\n    <aside class=\"analysis\">\n      <p>Our arithmetic from the reported contract rates: a full quarter of Anthropic ($1.25 billion × 3) plus Reflection ($150 million × 3) comes to $4.2 billion, about 55% of the segment's $7.6 billion. Google's $920 million a month starts in October, which would add about $2.8 billion a quarter at the full rate. Together the three contracts run at about $2.3 billion a month, or roughly $28 billion a year.</p>\n      <p>Anthropic's deal also gives a rough price per megawatt: $15 billion a year for a data center of more than 300 megawatts is under $50 million per megawatt per year. So in our reading, the segment today is mostly a landlord for other labs' models, while Grok and Cursor are the smaller part. The cancellation clauses mean that revenue is less locked in than the end dates suggest. This is our analysis of the reported terms, not something SpaceX has stated.</p>\n    </aside>",
+  "topics": [
+    "spacex",
+    "ai-cloud",
+    "space-data-centers"
+  ],
+  "connects": [
+    {
+      "slug": "2026-11-28-fcc-starmind-million-orbital-data-centers",
+      "dir": "upstream",
+      "why": "Starmind is the orbital half of the plan Musk gave for buying xAI: the FCC has cleared up to 1,000,000 satellites that would operate as data centers in space, their economics turn on the launch cost Starship is meant to drive down, and this segment's quarterly capital spending also funds Starship.",
+      "analysis": true
+    },
+    {
+      "slug": "2026-11-29-spacex-direct-to-cell-vs-carriers",
+      "dir": "related",
+      "why": "In Q3 2026 the AI segment's $7.6 billion already topped the $5.2 billion from Starlink's connectivity business, which Starlink Mobile aims to extend into phone service, a carrier market BNP Paribas sizes at about $220 billion a year.",
+      "analysis": true
+    }
+  ]
+}

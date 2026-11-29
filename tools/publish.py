@@ -59,7 +59,7 @@ PIPE = {"reservoir": "Reservoir", "pumping-station": "Pumping Station", "mains":
 TOPICS = {"ai-power": "AI &amp; electricity", "memory": "Memory &amp; RAM prices", "space-data-centers": "Data centers in space",
           "satellite-phones": "Phones via satellite", "spacex": "SpaceX", "starlink": "Starlink &amp; broadband",
           "tesla": "Tesla", "robots": "Robots", "pc-chips": "PC chips", "chips": "AI chips", "optics": "Light &amp; networking",
-          "gas-turbines": "Gas turbines", "texas": "Texas", "transformers": "Grid equipment"}
+          "gas-turbines": "Gas turbines", "texas": "Texas", "transformers": "Grid equipment", "ai-cloud": "AI cloud &amp; compute"}
 TREND_DAYS, TREND_MAX = 14, 8
 X_URL = "https://x.com/shabeerdreams"
 XICON = '<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23 22h-6.2l-4.8-6.3L6.4 22H3.3l7.3-8.3L1 2h6.3l4.4 5.8L18.9 2zm-1.1 18h1.7L6.3 3.9H4.5L17.8 20z"/></svg>'
