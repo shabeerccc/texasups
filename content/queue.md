@@ -23,17 +23,6 @@ Stage 2 pass. These lines are leads from the owner's research, not sources.
    ; https://itif.org/publications/five-concerns-about-ai-data-centers-and-what-to-do-about-them.md
    ; https://www.publicpower.org/periodical/article/myths-and-facts-about-ai-and-electricity-usage
    ; PJM, ERCOT, EIA and state utility commission pages for the primary numbers.
-2. **Explainer: why is RAM so expensive?** Evergreen question page (mass consumer search, "RAMageddon").
-   Current answers are buying advice; the cause is mostly on unverified blogs. Explain the mechanism:
-   memory makers shifting wafers to HBM for AI servers (HBM takes roughly 3x the wafer capacity per bit
-   of DDR5; find a primary or reputable source for that ratio), why new fabs take years, Micron leaving
-   consumer memory, and what it means for PCs, phones and consoles. Consumer RAM prices and contract-price
-   moves are fine (they are product prices); NO memory-maker share prices or investment framing. Hook:
-   date it on the newest sourced price figure. Maps to: pumping-station (primary), tap. Connect to the DRAM
-   +369% brief and the PC chip war brief. Leads: https://www.tomsguide.com/computing/ram-price-crisis-2026-everything-you-need-to-know
-   ; https://www.theregister.com/2025/12/20/memory_prices_dram/ ; https://news.northeastern.edu/2026/02/26/ram-shortage-cause
-   ; https://www.pcworld.com/article/3116546/investigation-are-ram-prices-dropping-or-is-it-all-illusion.html
-   ; TrendForce or Counterpoint for contract prices; Micron's own announcement for the consumer exit.
 3. **Gas turbine bottleneck: three makers, a 2031 delivery date.** Only GE Vernova, Siemens Energy
    and Mitsubishi build large gas turbines; global capacity ~60–70 GW/yr vs ~110 GW of orders. A
    heavy-duty turbine ordered today arrives ~2031. US heavy-duty demand rose from 6.1 GW (2020) to
@@ -121,6 +110,7 @@ Stage 2 pass. These lines are leads from the owner's research, not sources.
 - 2026-11-28-dram-revenue-369-percent-price-not-volume (queue #2: memory revenue +369%)
 - 2026-11-29-spacex-direct-to-cell-vs-carriers (queue #1: SpaceX direct-to-cell vs carriers)
 - 2026-11-29-spacex-ai-segment-7-6-billion-cloud (queue #2: SpaceX AI business $7.6B in Q3)
+- 2026-11-30-why-ram-is-so-expensive-hbm-wafers (queue #2: explainer, why is RAM so expensive?)
 
 ## Dropped
 
