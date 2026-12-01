@@ -1,0 +1,82 @@
+{
+  "slug": "2026-12-01-gas-turbines-sold-out-through-2030",
+  "date": "2026-12-01",
+  "title": "Gas Turbines Are Mostly Sold Out Through 2030: GE Vernova Holds 122 GW Against 20 GW a Year of Output",
+  "dek": "The two largest gas turbine makers hold 3 to 4 years of output in firm orders, and GE Vernova about 6 years counting reservations, so a big turbine ordered today arrives around 2031 or 2032.",
+  "card": "GE Vernova has 122 GW of gas turbines in backlog or reserved against 20 GW a year of output, and is taking reservations for 2032. Blade and forging capacity is the limit, and turbine prices are heading for $600/kW.",
+  "mins": 5,
+  "layers": [
+    "reservoir",
+    "financial-plumbing"
+  ],
+  "maps": [
+    [
+      "reservoir",
+      "Gas turbines are the main new source of dispatchable power for data centers and utilities"
+    ],
+    [
+      "financial-plumbing",
+      "Slot reservations and customer down payments fund GE Vernova's factory expansion"
+    ]
+  ],
+  "mech": [
+    [
+      "GE Vernova Reports Strong Third Quarter 2026 Financial Performance (press release PDF)",
+      "https://www.gevernova.com/sites/default/files/gev_webcast_pressrelease_10282026.pdf",
+      "GE Vernova",
+      "Oct 28, 2026"
+    ],
+    [
+      "Gas Turbine Boom Tests Supply Chains as OEMs Race to Expand",
+      "https://www.powermag.com/ansaldo-us-gas-turbine-market-equipment-crunch/",
+      "POWER",
+      "Sep 1, 2026"
+    ],
+    [
+      "Gas turbine supply crunch set to raise prices 195% by 2027: WoodMac",
+      "https://www.utilitydive.com/news/gas-turbine-supply-crunch-set-to-raise-prices-195-by-2027-woodmac/816904/",
+      "Utility Dive",
+      "Apr 9, 2026"
+    ],
+    [
+      "GE Vernova in $9B deal to buy high-voltage manufacturer as gas turbine orders slow",
+      "https://www.utilitydive.com/news/ge-vernova-in-9b-deal-to-buy-high-voltage-manufacturer-as-gas-turbine-orde/873223/",
+      "Utility Dive",
+      "Oct 29, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "GE Vernova Reports Strong Third Quarter 2026 Financial Performance (press release PDF)",
+      "https://www.gevernova.com/sites/default/files/gev_webcast_pressrelease_10282026.pdf",
+      "GE Vernova",
+      "Oct 28, 2026"
+    ],
+    [
+      "Gas Turbine Boom Tests Supply Chains as OEMs Race to Expand",
+      "https://www.powermag.com/ansaldo-us-gas-turbine-market-equipment-crunch/",
+      "POWER",
+      "Sep 1, 2026"
+    ],
+    [
+      "Elevated demand for gas turbines could persist through 2035: Siemens Energy",
+      "https://www.utilitydive.com/news/elevated-demand-for-gas-turbines-could-persist-through-2035-siemens-energy/874839/",
+      "Utility Dive",
+      "Nov 17, 2026"
+    ]
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">On a Nov 11 earnings call, Siemens Energy CEO Christian Bruch said orders for gas turbines should continue at roughly their current pace through 2030, and possibly through 2035 (<a href=\"https://www.utilitydive.com/news/elevated-demand-for-gas-turbines-could-persist-through-2035-siemens-energy/874839/\">Utility Dive</a>). Two weeks earlier, GE Vernova reported 122 gigawatts (GW, a billion watts) of gas turbine equipment in firm backlog or held under slot reservation agreements at the end of September, up from 116 GW three months before, and said it expects at least 130 GW by the end of 2026, a target that falls due this month (<a href=\"https://www.gevernova.com/sites/default/files/gev_webcast_pressrelease_10282026.pdf\">GE Vernova</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>Three makers build the big machines.</strong> GE Vernova, Siemens Energy and Mitsubishi Heavy Industries (MHI, parent of Mitsubishi Power) are the three largest gas turbine manufacturers, and all three are adding production (<a href=\"https://www.powermag.com/ansaldo-us-gas-turbine-market-equipment-crunch/\">POWER</a>). A slot reservation agreement holds a place in a maker's production line before a firm order is signed. In the third quarter of 2026, GE Vernova signed 11 GW of new contracts (8 GW of reservations, 3 GW of orders), converted 13 GW of reservations into orders and shipped 5 GW, leaving 64 GW in firm backlog and 58 GW in reservations (<a href=\"https://www.gevernova.com/sites/default/files/gev_webcast_pressrelease_10282026.pdf\">GE Vernova</a>).</p>\n    <p><strong>The queue, in years of output.</strong> GE Vernova reached an annualized production rate of 20 GW in mid-2026 and plans 24 GW in 2028 and 30 GW in 2030 (<a href=\"https://www.powermag.com/ansaldo-us-gas-turbine-market-equipment-crunch/\">POWER</a>). By our arithmetic, its 64 GW of firm backlog is 64 ÷ 20 = 3.2 years of output at today's rate, and the full 122 GW is about 6 years, or about 5 years even at the 2028 rate. That matches the company's own position, reported in July: mostly sold out through 2030 (<a href=\"https://www.powermag.com/ansaldo-us-gas-turbine-market-equipment-crunch/\">POWER</a>). GE Vernova is now taking reservations for delivery in 2032 (<a href=\"https://www.utilitydive.com/news/ge-vernova-in-9b-deal-to-buy-high-voltage-manufacturer-as-gas-turbine-orde/873223/\">Utility Dive</a>). Siemens Energy expected to ship 15 to 16 GW of gas turbines in its 2026 fiscal year (<a href=\"https://www.powermag.com/ansaldo-us-gas-turbine-market-equipment-crunch/\">POWER</a>) and ended that year, on Sept 30, with a 65 GW gas turbine order backlog (<a href=\"https://www.utilitydive.com/news/elevated-demand-for-gas-turbines-could-persist-through-2035-siemens-energy/874839/\">Utility Dive</a>). By our arithmetic, 65 ÷ 15.5 ≈ 4.2 years of shipments in firm orders alone, against 3.2 years at GE Vernova. MHI's large-frame backlog stood at 35 GW (80 units), and projects now under discussion there would typically be delivered in 2030 or 2031 (<a href=\"https://www.powermag.com/ansaldo-us-gas-turbine-market-equipment-crunch/\">POWER</a>).</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>122 GW</b><span>GE Vernova gas backlog plus reservations, end of Q3 2026</span></div>\n      <div class=\"stat\"><b>20 GW/yr</b><span>GE Vernova annualized output, mid-2026</span></div>\n      <div class=\"stat\"><b>96 GW</b><span>worldwide gas turbine orders in 2025 (MHI estimate)</span></div>\n      <div class=\"stat\"><b>$600/kW</b><span>projected turbine price by end-2027, up 195% from 2019</span></div>\n    </div>\n    <p><strong>Orders outran the factories.</strong> MHI estimates that power-generation gas turbine orders worldwide reached 96 GW in 2025 and expects about 70 GW a year on average over the next five years (<a href=\"https://www.powermag.com/ansaldo-us-gas-turbine-market-equipment-crunch/\">POWER</a>). The queue still grows faster than it drains: in the third quarter, GE Vernova signed 11 GW of new contracts and shipped 5 GW (<a href=\"https://www.gevernova.com/sites/default/files/gev_webcast_pressrelease_10282026.pdf\">GE Vernova</a>). Bookings have slowed from earlier in the year, though. GE Vernova's 6 GW quarterly gain in contracted gigawatts compares with double-digit increases in the first half of 2026 (<a href=\"https://www.utilitydive.com/news/ge-vernova-in-9b-deal-to-buy-high-voltage-manufacturer-as-gas-turbine-orde/873223/\">Utility Dive</a>), and Siemens Energy's gas turbine orders moderated somewhat in its fiscal fourth quarter, which its finance chief put down to project phasing (<a href=\"https://www.utilitydive.com/news/elevated-demand-for-gas-turbines-could-persist-through-2035-siemens-energy/874839/\">Utility Dive</a>).</p>\n    <p><strong>The bottleneck is the hot section.</strong> Wood Mackenzie names hot-section parts, especially single-crystal turbine blades, as the industry's critical bottleneck, because only a handful of suppliers worldwide can make them at scale. The Electric Power Research Institute (EPRI) adds that very few places can forge the largest components. That is why a large turbine ordered now would take about five years to deliver, against 18 to 36 months for a small one (<a href=\"https://www.utilitydive.com/news/gas-turbine-supply-crunch-set-to-raise-prices-195-by-2027-woodmac/816904/\">Utility Dive</a>). Buyers have shifted down in size: 70% of gas turbine units ordered in 2025 were under 100 megawatts, according to EPRI (<a href=\"https://www.utilitydive.com/news/gas-turbine-supply-crunch-set-to-raise-prices-195-by-2027-woodmac/816904/\">Utility Dive</a>).</p>\n    <p><strong>Price follows the queue.</strong> Wood Mackenzie projects turbine prices of $600 per kilowatt (kW) by the end of 2027, 195% above 2019 (<a href=\"https://www.utilitydive.com/news/gas-turbine-supply-crunch-set-to-raise-prices-195-by-2027-woodmac/816904/\">Utility Dive</a>). By our arithmetic, that puts the 2019 price near $600 ÷ 2.95 ≈ $200/kW, so the turbines for 1 GW of capacity would cost about $600 million in late 2027 against about $200 million in 2019. That figure covers the turbine only. GE Vernova said its full-year 2026 order pricing was on track to rise 50% compared with 2025, partly from a richer product mix with more aeroderivative (jet-engine-derived) turbines, and it expects per-kilowatt pricing to dip in the fourth quarter as that mix shifts (<a href=\"https://www.utilitydive.com/news/ge-vernova-in-9b-deal-to-buy-high-voltage-manufacturer-as-gas-turbine-orde/873223/\">Utility Dive</a>).</p>\n\n    <h2>The opportunity</h2>\n    <p>GE Vernova's Power segment booked $21.8 billion of orders in the third quarter of 2026, up 178% organically from the third quarter of 2025, led by gas power equipment (<a href=\"https://www.gevernova.com/sites/default/files/gev_webcast_pressrelease_10282026.pdf\">GE Vernova</a>). The company attributed about 20% of its gas turbine volume to data centers and 80% to traditional power customers, and said its expansion to 30 GW a year is funded by customer down payments (<a href=\"https://www.powermag.com/ansaldo-us-gas-turbine-market-equipment-crunch/\">POWER</a>). Siemens Energy ended its fiscal year with a €164 billion order backlog, of which data center customers account for about €15 billion, under 10%. It expects gas turbine service revenue to more than double by 2035, and says 20-year service contracts signed this year carry margins five percentage points higher than before (<a href=\"https://www.utilitydive.com/news/elevated-demand-for-gas-turbines-could-persist-through-2035-siemens-energy/874839/\">Utility Dive</a>).</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: the binding limit on new gas power is blade and forging capacity, and the makers are selling places in line rather than machines on a shelf. With 3 to 4 years of output in firm orders at the two largest makers, and about 6 years at GE Vernova counting reservations, a large turbine ordered in December 2026 lands around 2031 or 2032. That explains why 70% of units ordered in 2025 were under 100 MW, machines that arrive in 18 to 36 months. GE Vernova is expanding with customers' cash, so its buyers fund the new capacity and carry the delay. Data centers are a minority of these order books, at about 20% of GE Vernova's gas volume and under 10% of Siemens Energy's backlog, so even a data center slowdown would leave the queue full of utility orders. Waits shorten only once output passes new orders, and GE Vernova's ramp to 30 GW a year by 2030 is aimed at exactly that point.</p>\n    </aside>\n",
+  "published": "2026-12-01T15:00:00Z",
+  "topics": [
+    "gas-turbines",
+    "ai-power"
+  ],
+  "connects": [
+    {
+      "slug": "2026-11-29-spacex-ai-segment-7-6-billion-cloud",
+      "dir": "downstream",
+      "why": "Single-crystal blade supply limits turbine output; Musk says turbine makers wait 12 to 18 months for the metals, so SpaceX casts its own turbine blades and vanes.",
+      "analysis": true
+    }
+  ]
+}

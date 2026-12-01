@@ -23,16 +23,6 @@ Stage 2 pass. These lines are leads from the owner's research, not sources.
    ; https://itif.org/publications/five-concerns-about-ai-data-centers-and-what-to-do-about-them.md
    ; https://www.publicpower.org/periodical/article/myths-and-facts-about-ai-and-electricity-usage
    ; PJM, ERCOT, EIA and state utility commission pages for the primary numbers.
-3. **Gas turbine bottleneck: three makers, a 2031 delivery date.** Only GE Vernova, Siemens Energy
-   and Mitsubishi build large gas turbines; global capacity ~60–70 GW/yr vs ~110 GW of orders. A
-   heavy-duty turbine ordered today arrives ~2031. US heavy-duty demand rose from 6.1 GW (2020) to
-   ~40 GW (2025, McCoy data via Mitsubishi). Wood Mackenzie: ~63 GW of US gas additions 2026–2030,
-   prices ~$600/kW by end-2027; one large turbine >$250M, up ~300% in three years. GE Vernova
-   backlog + slot reservations 122 GW (64 firm, 58 reserved); data centers ~20% of its gas customers.
-   Side box: buying existing plants (~$730–743/kW, e.g. Vistra's Cogentrix and Lotus deals) vs a new
-   combined-cycle plant at $2,000–2,500/kW. Maps to: reservoir (primary), financial-plumbing.
-   Leads (owner's research PDF 'AI Hardware Supply Chain', Nov 28 2026; its sections 8–10 and all stock, ETF, analyst-target and earnings-guidance content are OFF-LIMITS): GE Vernova Q3 2026 release; Power Engineering (Mitsubishi demand); Public Power / Wood
-   Mackenzie turbine report; POWER magazine (backlogs); Turbomachinery; Latitude Media (turbine prices).
 4. **Texas becomes the data center state.** Baxtel: Texas has 32% of US data center capacity under
    construction vs 10% for Virginia; Bloomberg projects Texas >40 GW by 2028 (~30% of US demand).
    ERCOT saw ~474 GW of large-load requests (~90% data centers), more than five times its record peak;
@@ -111,6 +101,7 @@ Stage 2 pass. These lines are leads from the owner's research, not sources.
 - 2026-11-29-spacex-direct-to-cell-vs-carriers (queue #1: SpaceX direct-to-cell vs carriers)
 - 2026-11-29-spacex-ai-segment-7-6-billion-cloud (queue #2: SpaceX AI business $7.6B in Q3)
 - 2026-11-30-why-ram-is-so-expensive-hbm-wafers (queue #2: explainer, why is RAM so expensive?)
+- 2026-12-01-gas-turbines-sold-out-through-2030 (queue #3: gas turbine bottleneck)
 
 ## Dropped
 
