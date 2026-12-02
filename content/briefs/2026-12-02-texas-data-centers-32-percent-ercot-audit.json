@@ -1,0 +1,81 @@
+{
+  "slug": "2026-12-02-texas-data-centers-32-percent-ercot-audit",
+  "date": "2026-12-02",
+  "title": "Texas Has 32% of US Data Center Construction, and ERCOT's Survey Shows 10 Times That in Requests",
+  "dek": "About 177 GW of data center load answered ERCOT's audit survey against 17.2 GW under construction in Texas; ERCOT's Dec 10 report will be the first full published findings of the audit the governor ordered.",
+  "card": "Texas holds 32% of US data center capacity under construction, about 17 GW, while 177 GW of requests answered ERCOT's audit survey. The grid operator's Dec 10 report decides how fast the pipeline plugs in.",
+  "mins": 5,
+  "layers": [
+    "water-tower",
+    "reservoir",
+    "regulation"
+  ],
+  "maps": [
+    [
+      "water-tower",
+      "Texas now holds the largest US data center construction pipeline"
+    ],
+    [
+      "reservoir",
+      "Every requested gigawatt needs power from ERCOT's grid or on-site generation"
+    ],
+    [
+      "regulation",
+      "The governor's audit, ERCOT's survey and the PUC decide which projects connect"
+    ]
+  ],
+  "mech": [
+    [
+      "Data Center State and Community Impact RFI: Preliminary Summary (PDF)",
+      "https://www.ercot.com/files/docs/2026/11/05/Community-Impact-RFI-PUC-Update.pdf",
+      "ERCOT",
+      "Nov 5, 2026"
+    ],
+    [
+      "ERCOT Grid Insights: ERCOT Energy-Only Wholesale Market (PDF)",
+      "https://www.ercot.com/files/docs/2025/10/16/ERCOT-Grid-Insights-Energy-Only-Wholesale-Market.pdf",
+      "ERCOT",
+      "Oct 2025"
+    ],
+    [
+      "2026 Is the Year Texas Passes Virginia in Data Center Capacity",
+      "https://baxtel.com/news/2026-is-the-year-texas-passes-virginia-in-data-center-capacity",
+      "Baxtel",
+      "Oct 13, 2026"
+    ],
+    [
+      "New Texas data center projects frozen until state audits them",
+      "https://www.texastribune.org/2026/08/03/texas-data-center-project-audit-greg-abbott/",
+      "Texas Tribune",
+      "Aug 3, 2026"
+    ],
+    [
+      "Texas regulators are resuming environmental permits for data centers",
+      "https://www.texastribune.org/2026/11/17/tceq-environmental-data-center-permits-resume/",
+      "Texas Tribune",
+      "Nov 17, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "2026 Is the Year Texas Passes Virginia in Data Center Capacity",
+      "https://baxtel.com/news/2026-is-the-year-texas-passes-virginia-in-data-center-capacity",
+      "Baxtel",
+      "Oct 13, 2026"
+    ]
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">Texas environmental regulators have resumed reviewing data center permits, the Texas Tribune reported Nov 17, after Gov. Greg Abbott's office told them the state grid operator had finished gathering information on data centers' community impacts. ERCOT, the Electric Reliability Council of Texas, plans to give its full findings to the Public Utility Commission (PUC) on Dec 10 and discuss them at the PUC's Dec 17 meeting (<a href=\"https://www.texastribune.org/2026/11/17/tceq-environmental-data-center-permits-resume/\">Texas Tribune</a>). That report will shape how fast the country's largest data center construction pipeline can plug in: Texas holds 32% of all US data center capacity under construction tracked by the research firm Baxtel, against 10% for Virginia (<a href=\"https://baxtel.com/news/2026-is-the-year-texas-passes-virginia-in-data-center-capacity\">Baxtel</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>Requests far outrun construction.</strong> ERCOT sent its data center survey to 465 loads in its connection process. The 433 that answered cover about 177 gigawatts (GW) of requested capacity, and the 245 \"large loads\" of 75 megawatts (MW) or more account for about 166 GW of it. Thirty-three projects ask for more than 1 GW each and make up 36% of the requested capacity, and West Texas has the largest share, 73 GW or 41% (<a href=\"https://www.ercot.com/files/docs/2026/11/05/Community-Impact-RFI-PUC-Update.pdf\">ERCOT</a>). Baxtel, by contrast, tracks 17.2 GW under construction across Texas (11.1 GW is already operating), plus 63.6 GW planned, prospective or held as land bank (<a href=\"https://baxtel.com/news/2026-is-the-year-texas-passes-virginia-in-data-center-capacity\">Baxtel</a>). By our arithmetic, the requests in ERCOT's survey are roughly 10 times what is under construction statewide, and 17.2 GW at a 32% share implies about 54 GW under construction across the US. Baxtel's count covers all facility types it tracks, including crypto sites, and spans the whole state, so the ratio is approximate (<a href=\"https://baxtel.com/news/2026-is-the-year-texas-passes-virginia-in-data-center-capacity\">Baxtel</a>).</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>32%</b><span>Texas share of US data center capacity under construction (Baxtel, Oct 2026)</span></div>\n      <div class=\"stat\"><b>~177 GW</b><span>requested by 433 loads answering ERCOT's survey</span></div>\n      <div class=\"stat\"><b>~17 GW</b><span>under construction in Texas (Baxtel, Oct 2026)</span></div>\n      <div class=\"stat\"><b>474 GW</b><span>in ERCOT's large-load queue in August, over 5x its record peak</span></div>\n    </div>\n    <p><strong>How Texas is different.</strong> ERCOT runs an energy-only wholesale market, paying generators only for the electricity they deliver, and buyers and sellers can also strike bilateral deals outside its central market (<a href=\"https://www.ercot.com/files/docs/2025/10/16/ERCOT-Grid-Insights-Energy-Only-Wholesale-Market.pdf\">ERCOT</a>). Some data centers build their own on-site generation, which lets them bypass a traditional grid connection, and parts of the state such as El Paso sit outside ERCOT altogether (<a href=\"https://www.texastribune.org/2026/08/03/texas-data-center-project-audit-greg-abbott/\">Texas Tribune</a>). The campuses are also bigger: four Texas campuses under construction are planned at roughly 900 MW or more, while no Virginia site under construction is planned above 300 MW (<a href=\"https://baxtel.com/news/2026-is-the-year-texas-passes-virginia-in-data-center-capacity\">Baxtel</a>).</p>\n    <p><strong>The pause.</strong> In August, ERCOT was tracking more than 1,800 projects seeking over 474 GW, more than five times the grid's record peak demand, and about 90% of the new requests were data centers, according to the governor. Abbott then ordered ERCOT and the PUC to audit every data center in the connection queue, covering tax breaks, power and water use, community impacts and ownership, and said projects that fail should be denied a grid connection (<a href=\"https://www.texastribune.org/2026/08/03/texas-data-center-project-audit-greg-abbott/\">Texas Tribune</a>). ERCOT paused approvals to energize data centers and crypto-mining sites of 75 MW or more; Texas has 3.5 GW of data center construction scheduled to finish in 2026 (<a href=\"https://baxtel.com/news/2026-is-the-year-texas-passes-virginia-in-data-center-capacity\">Baxtel</a>). The survey answers are uneven. Projects planning to switch on in 2028 or later answered \"not applicable or unable to answer\" 30% more often than earlier ones, and cooling was the least-answered topic because many projects have not chosen a cooling design yet (<a href=\"https://www.ercot.com/files/docs/2026/11/05/Community-Impact-RFI-PUC-Update.pdf\">ERCOT</a>).</p>\n    <p><strong>What happens next is political.</strong> Abbott lost his reelection on Nov 3 to Democrat Gina Hinojosa, who campaigned on keeping data center approvals paused until legislators pass new state laws (<a href=\"https://www.texastribune.org/2026/11/17/tceq-environmental-data-center-permits-resume/\">Texas Tribune</a>).</p>\n\n    <h2>The opportunity</h2>\n    <p>Texas is about to lead on capacity already running, too. On scheduled delivery dates, Texas reaches 14.6 GW online by the end of 2026 against 13.8 GW for Virginia, and 26.7 GW against 17.5 GW by the end of 2027. Texas has 132 sites under construction against 75 in Virginia, and OpenAI's Stargate 1 campus in Abilene has 421 MW operating with another 422 MW scheduled for the fourth quarter (<a href=\"https://baxtel.com/news/2026-is-the-year-texas-passes-virginia-in-data-center-capacity\">Baxtel</a>). Roughly 4.7 GW of Texas's operating base sits at sites run by former bitcoin miners, several now converting to AI hosting (<a href=\"https://baxtel.com/news/2026-is-the-year-texas-passes-virginia-in-data-center-capacity\">Baxtel</a>).</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: about 177 GW asked to connect while about 17 GW is under construction, so most requested gigawatts are not yet being built; Baxtel's 63.6 GW of planned and prospective Texas capacity shows how much sits between a request and a construction site. The Dec 10 report is the first state-level filter on those requests: the 2028-and-later projects, which answered \"not applicable\" more often, are the likeliest to drop out. What gets built first is the 3.5 GW due in 2026 that is waiting on energization approval, and on-site generation lets some campuses skip that wait entirely. With a governor-elect who campaigned on a pause, the pipeline's timing now depends on the Legislature as much as on ERCOT.</p>\n    </aside>\n",
+  "published": "2026-12-02T15:30:00Z",
+  "topics": [
+    "texas",
+    "ai-power"
+  ],
+  "connects": [
+    {
+      "slug": "2026-12-02-data-centers-electric-bill-pjm-capacity",
+      "dir": "upstream",
+      "why": "PJM's 13-state capacity auction turned data center forecasts into $29.4B in costs for all customers; ERCOT, lacking a capacity auction, handles its 474 GW queue through connection rules.",
+      "analysis": true
+    }
+  ]
+}

@@ -9,30 +9,6 @@ Stage 2 pass. These lines are leads from the owner's research, not sources.
 
 ## Up next
 
-1. **Explainer: are AI data centers raising your electric bill?** Evergreen question page, not a news
-   brief (very high search demand: USAFacts reports "electricity prices" searches hit a record in March
-   2026, more than 3x the earlier peak, with over 1 in 10 also mentioning AI). Current answers contradict
-   each other (Goldman Sachs via Fortune: power costs +6% over 2026-27; ITIF: data centers aren't even a
-   top-three driver). Explain HOW a data center's demand reaches a household bill: wholesale prices,
-   capacity charges (PJM's capacity market), who pays for new transmission lines and substations, special
-   large-load tariffs, and why Texas/ERCOT works differently. Reconcile the two camps with numbers; say
-   plainly where it depends on the state. Hook: date it on the newest sourced figure. Maps to: reservoir
-   (primary), regulation, water-tower. Connect to the gas turbine, Texas data center and transformer briefs
-   once verified. No utility stock or investment framing. Leads: https://usafacts.org/articles/are-ai-data-centers-driving-up-your-electric-bill/
-   ; https://fortune.com/2026/07/26/data-centers-electricity-costs-cheaper-7billion-buildout-ai-demand/
-   ; https://itif.org/publications/five-concerns-about-ai-data-centers-and-what-to-do-about-them.md
-   ; https://www.publicpower.org/periodical/article/myths-and-facts-about-ai-and-electricity-usage
-   ; PJM, ERCOT, EIA and state utility commission pages for the primary numbers.
-4. **Texas becomes the data center state.** Baxtel: Texas has 32% of US data center capacity under
-   construction vs 10% for Virginia; Bloomberg projects Texas >40 GW by 2028 (~30% of US demand).
-   ERCOT saw ~474 GW of large-load requests (~90% data centers), more than five times its record peak;
-   ERCOT load growth 4–6%/yr also comes from reshoring, electrification and population. Reported:
-   Gov. Abbott effectively paused new data center projects pending a statewide grid audit (source was
-   Fox: needs ERCOT, the Governor's office, the PUC or Texas Tribune before it can run). Mechanism:
-   Texas's separate grid lets buyers deal directly with generators; most requested connections won't
-   be built. Ties to SpaceX's Starbase campus and the turbine story. Maps to: reservoir, regulation,
-   water-tower. No company stock angles. Leads (owner's research PDF 'AI Hardware Supply Chain', Nov 28 2026; its sections 8–10 and all stock, ETF, analyst-target and earnings-guidance content are OFF-LIMITS): Baxtel; ERCOT; Houston Public Media (legislature
-   hearing); Bloomberg (via other reporting).
 5. **Light moves inside the chip package (co-packaged optics), plus Marvell's Photonic Fabric.**
    The stages: copper (still viable inside the rack through 2028 per Broadcom's CEO) → pluggable
    optics (shipping today) → co-packaged optics → glass substrates with fully integrated optics
@@ -102,6 +78,8 @@ Stage 2 pass. These lines are leads from the owner's research, not sources.
 - 2026-11-29-spacex-ai-segment-7-6-billion-cloud (queue #2: SpaceX AI business $7.6B in Q3)
 - 2026-11-30-why-ram-is-so-expensive-hbm-wafers (queue #2: explainer, why is RAM so expensive?)
 - 2026-12-01-gas-turbines-sold-out-through-2030 (queue #3: gas turbine bottleneck)
+- 2026-12-02-data-centers-electric-bill-pjm-capacity (queue #1: explainer, are AI data centers raising your electric bill?)
+- 2026-12-02-texas-data-centers-32-percent-ercot-audit (queue #4: Texas becomes the data center state)
 
 ## Dropped
 
