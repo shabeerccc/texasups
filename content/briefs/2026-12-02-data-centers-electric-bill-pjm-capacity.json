@@ -1,0 +1,99 @@
+{
+  "slug": "2026-12-02-data-centers-electric-bill-pjm-capacity",
+  "date": "2026-12-02",
+  "title": "Are Data Centers Raising Your Electric Bill? In PJM's 13 States, Their Demand Has Added $29.4B to Capacity Costs",
+  "dek": "PJM's capacity auction turns a data center demand forecast into a charge on every customer, about $245 a person a year across homes and businesses at capped prices. Texas has no such auction; its home rates rose 0.9% in a year, against 8.9% in Ohio.",
+  "card": "In PJM, one demand forecast sets one capacity price for all customers, and data centers have added $29.4B to those costs so far. Texas runs an energy-only market; its residential rates rose 0.9% year over year to September, against 8.9% in Ohio.",
+  "mins": 6,
+  "layers": [
+    "reservoir",
+    "regulation",
+    "water-tower"
+  ],
+  "maps": [
+    [
+      "reservoir",
+      "Capacity payments are how PJM pays power plants to exist; data center demand sets their price"
+    ],
+    [
+      "regulation",
+      "Grid operators, state regulators and governors decide who pays for data center load"
+    ],
+    [
+      "water-tower",
+      "Data center load forecasts are the demand behind the capacity price"
+    ]
+  ],
+  "mech": [
+    [
+      "PJM capacity prices hit record high as grid operator falls short of reliability target",
+      "https://www.utilitydive.com/news/pjm-interconnection-capacity-auction-data-center/808264/",
+      "Utility Dive",
+      "Dec 18, 2025"
+    ],
+    [
+      "PJM capacity prices hit price cap, reserve shortfall grows",
+      "https://www.utilitydive.com/news/pjm-capacity-auction-price-cap-reserve-shortfall/825282/",
+      "Utility Dive",
+      "Jul 15, 2026"
+    ],
+    [
+      "PJM urged to delay base capacity auction until data centers cut from forecast",
+      "https://www.utilitydive.com/news/ratepayer-advocates-pjm-market-monitor-capacity-auction/875165/",
+      "Utility Dive",
+      "Nov 19, 2026"
+    ],
+    [
+      "Electric Power Monthly, Table 5.6.A: Average price of electricity by state, September 2026 and 2025",
+      "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
+      "US Energy Information Administration",
+      "Nov 24, 2026"
+    ],
+    [
+      "ERCOT Grid Insights: ERCOT Energy-Only Wholesale Market (PDF)",
+      "https://www.ercot.com/files/docs/2025/10/16/ERCOT-Grid-Insights-Energy-Only-Wholesale-Market.pdf",
+      "ERCOT",
+      "Oct 2025"
+    ],
+    [
+      "Short-Term Energy Outlook: Electricity, coal and renewables",
+      "https://www.eia.gov/outlooks/steo/report/elec_coal_renew.php",
+      "US Energy Information Administration",
+      "Nov 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "Exelon 'high probability' data center load falls 40%",
+      "https://www.utilitydive.com/news/exelon-data-center-load-new-jersey-battery-earnings/826686/",
+      "Utility Dive",
+      "Jul 31, 2026"
+    ],
+    [
+      "PJM urged to delay base capacity auction until data centers cut from forecast",
+      "https://www.utilitydive.com/news/ratepayer-advocates-pjm-market-monitor-capacity-auction/875165/",
+      "Utility Dive",
+      "Nov 19, 2026"
+    ],
+    [
+      "New Texas data center projects frozen until state audits them",
+      "https://www.texastribune.org/2026/08/03/texas-data-center-project-audit-greg-abbott/",
+      "Texas Tribune",
+      "Aug 3, 2026"
+    ]
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">On Nov 24, the US Energy Information Administration (EIA) published September 2026 electricity prices. By our arithmetic from them, residential power cost 8.9% more in Ohio and 8.7% more in Pennsylvania than in September 2025, against 0.7% more nationally and 0.9% more in Texas (<a href=\"https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a\">EIA</a>). Ohio and Pennsylvania are served by PJM Interconnection, the grid operator for 13 Mid-Atlantic and Midwestern states plus Washington, DC (<a href=\"https://www.utilitydive.com/news/pjm-capacity-auction-price-cap-reserve-shortfall/825282/\">Utility Dive</a>). On Dec 9 it opens its next capacity auction, which consumer advocates from seven states asked it to delay until data center demand is taken out of the forecast (<a href=\"https://www.utilitydive.com/news/ratepayer-advocates-pjm-market-monitor-capacity-auction/875165/\">Utility Dive</a>). So do data centers raise your bill? It depends on how your grid pays for power plants, and the effect is easiest to measure in PJM.</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>Demand is growing, led by businesses.</strong> EIA expects US power plants to generate a record of almost 4,390 billion kilowatt-hours in 2026, up 2.7% from 2025, driven by growing commercial-sector demand and a hot summer (<a href=\"https://www.eia.gov/outlooks/steo/report/elec_coal_renew.php\">EIA</a>). How that demand reaches a household depends on the grid.</p>\n    <p><strong>In PJM, a bill pays for capacity as well as energy.</strong> Energy is the kilowatt-hours you use. Capacity is a payment to power plants for promising to be available, bought in auctions typically three years before delivery (<a href=\"https://www.utilitydive.com/news/pjm-capacity-auction-price-cap-reserve-shortfall/825282/\">Utility Dive</a>). The auction held in December 2025, for June 2027 to May 2028, cleared at its price cap of $333.44 per megawatt (MW) per day and cost $16.4 billion. PJM said the result was driven partly by a 5,250 MW rise in its demand forecast, almost entirely from data centers; without the cap, the price would have been about $530/MW-day. That auction cleared only 774 MW of new generation and plant upgrades, which Aurora Energy Research put down partly to gas turbine shortages, along with permitting and financing (<a href=\"https://www.utilitydive.com/news/pjm-interconnection-capacity-auction-data-center/808264/\">Utility Dive</a>). The following auction, for June 2028 to May 2029, hit a $325/MW-day cap, also cost $16.4 billion, and would have cost $29.7 billion at the uncapped price of nearly $555/MW-day (<a href=\"https://www.utilitydive.com/news/pjm-capacity-auction-price-cap-reserve-shortfall/825282/\">Utility Dive</a>).</p>\n    <p><strong>The per-person arithmetic.</strong> By our arithmetic, $325 a day is $118,625 per megawatt per year, and $16.4 billion a year spread over the 67 million people PJM serves is about $245 per person, homes and businesses combined. PJM's independent market monitor, Monitoring Analytics, estimates that including existing and forecast data center demand in the capacity market has raised capacity costs by $29.4 billion for all customers so far, and that data centers in the forecast that are canceled or unlikely could add $5 billion to $10 billion more (<a href=\"https://www.utilitydive.com/news/ratepayer-advocates-pjm-market-monitor-capacity-auction/875165/\">Utility Dive</a>). That extra $5 billion to $10 billion works out to $75 to $150 per person.</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>$29.4B</b><span>added to PJM capacity costs by data center demand so far (market monitor)</span></div>\n      <div class=\"stat\"><b>$16.4B</b><span>cost of each of PJM's last two capacity auctions, at the price cap</span></div>\n      <div class=\"stat\"><b>+8.9%</b><span>Ohio residential price, Sept 2026 vs Sept 2025</span></div>\n      <div class=\"stat\"><b>+0.9%</b><span>Texas residential price, Sept 2026 vs Sept 2025</span></div>\n    </div>\n    <p><strong>Why official answers disagree.</strong> PJM said the December 2025 auction would mean little change in bills because it cleared near the previous price (<a href=\"https://www.utilitydive.com/news/pjm-interconnection-capacity-auction-data-center/808264/\">Utility Dive</a>), and the July 2026 auction cleared at nearly the same price again (<a href=\"https://www.utilitydive.com/news/pjm-capacity-auction-price-cap-reserve-shortfall/825282/\">Utility Dive</a>). The next step depends on the cap: if it is lifted after the December auction as planned, Exelon's Atlantic City Electric told New Jersey regulators in July, its average residential customer could pay $14.70 to $23.64 more a month (<a href=\"https://www.utilitydive.com/news/exelon-data-center-load-new-jersey-battery-earnings/826686/\">Utility Dive</a>). By our arithmetic from EIA prices, the 12-month change in residential prices to September 2026 ranged widely across PJM states: Ohio +8.9%, Pennsylvania +8.7%, Virginia +6.8%, New Jersey +5.7%, Maryland +2.1% and Illinois +0.7% (<a href=\"https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a\">EIA</a>).</p>\n    <p><strong>Who pays for the new load.</strong> Exelon now signs \"transmission security agreements\" with data center customers, with collateral and shortfall payments to protect existing ratepayers; about 4 gigawatts (GW, 1,000 MW) of load under signed agreements has posted $1 billion in collateral, and Exelon's \"high probability\" data center load fell from 18 GW to about 11 GW in the first half of 2026 as speculative projects dropped out (<a href=\"https://www.utilitydive.com/news/exelon-data-center-load-new-jersey-battery-earnings/826686/\">Utility Dive</a>). In Texas, Gov. Greg Abbott directed state regulators and the Electric Reliability Council of Texas (ERCOT) in June to require data centers to fully fund the electric infrastructure needed to serve them (<a href=\"https://www.texastribune.org/2026/08/03/texas-data-center-project-audit-greg-abbott/\">Texas Tribune</a>).</p>\n    <p><strong>Texas works differently.</strong> ERCOT runs an energy-only market: generators are paid only for the electricity they deliver, with no payment for simply being available (<a href=\"https://www.ercot.com/files/docs/2025/10/16/ERCOT-Grid-Insights-Energy-Only-Wholesale-Market.pdf\">ERCOT</a>). Instead of a capacity auction, a pricing tool called the Operating Reserve Demand Curve raises real-time prices automatically as spare reserves shrink (<a href=\"https://www.ercot.com/files/docs/2025/10/16/ERCOT-Grid-Insights-Energy-Only-Wholesale-Market.pdf\">ERCOT</a>). Texas residential prices went from 15.77 to 15.91 cents per kilowatt-hour between September 2025 and September 2026, while New Jersey's went from 23.32 to 24.64 cents (<a href=\"https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a\">EIA</a>). The pressure in Texas shows up in the queue instead: ERCOT was tracking more than 1,800 large projects seeking over 474 GW in August, more than five times its record peak demand; about 90% of the requests are data centers, Abbott said (<a href=\"https://www.texastribune.org/2026/08/03/texas-data-center-project-audit-greg-abbott/\">Texas Tribune</a>).</p>\n\n    <h2>The opportunity</h2>\n    <p>PJM's capacity auctions pay suppliers $16.4 billion per delivery year at capped prices, and would have paid $29.7 billion at the uncapped price for 2028/29, as cited above. PJM is proposing bilateral contracts between data centers and suppliers outside its normal auctions, plus a backstop procurement for large loads without such contracts (<a href=\"https://www.utilitydive.com/news/ratepayer-advocates-pjm-market-monitor-capacity-auction/875165/\">Utility Dive</a>). In Texas, the state is pushing data centers to fund the electric infrastructure needed to serve them (<a href=\"https://www.texastribune.org/2026/08/03/texas-data-center-project-audit-greg-abbott/\">Texas Tribune</a>).</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: in PJM, data centers reach a household bill mainly through the capacity charge, because one demand forecast sets one price paid by every customer. The market monitor's $29.4 billion is the best measure of that effect; PJM's \"little change\" describes the step from one capped auction to the next. Texas customers avoid this channel because ERCOT has no capacity auction, so their exposure runs through scarcity pricing and connection costs instead. Maryland, up 2.1% inside the same PJM market, shows that state rules and the other parts of a bill matter too. The fix both regions are reaching for is the same: make large loads bring or pay for their own supply, through Exelon-style collateral, PJM's bilateral contracts or Texas's fund-your-own-infrastructure directive. Until that happens, a forecast that includes speculative data centers makes households pay for capacity that may never be needed.</p>\n    </aside>\n",
+  "published": "2026-12-02T15:00:00Z",
+  "topics": [
+    "ai-power",
+    "texas"
+  ],
+  "connects": [
+    {
+      "slug": "2026-12-01-gas-turbines-sold-out-through-2030",
+      "dir": "same",
+      "why": "PJM's December 2025 auction cleared only 774 MW of new capacity, partly for lack of gas turbines; large turbines ordered now arrive around 2031.",
+      "analysis": true
+    }
+  ]
+}
