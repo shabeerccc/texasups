@@ -56,6 +56,20 @@ takes from its top first, then moves each line to Done (with the slug) or Droppe
 - Quote sources briefly (a few words or a sentence, credited and linked). Never copy whole
   passages, tables or images from another site; write in our own words.
 - "The opportunity" means the revenue model or market size, reported as analysis.
+- **Revenue impact, in every brief (owner's standing request, 2026-12-06).** "The opportunity" must say
+  what the news means for revenue, from legitimate sources only:
+  - **Current revenue:** the latest reported revenue of the company or segment involved, with its period
+    ("$7.6 billion in Q3 2026"), cited to the results release, a filing or reporting on them.
+  - **When it adds up:** whether the news can add revenue this quarter, next quarter or only later, tied to a
+    sourced date: company guidance, a contract start date, a permit or launch milestone. If it can't add revenue
+    in the current or next quarter, say so plainly. Include the company's own revenue guidance when it exists.
+  - **How much, and whether it recurs:** the amount (contract value, monthly rate, price × volume) and whether it
+    is recurring (subscription, multi-year contract, rental with exit clauses) or one-time.
+  - Never invent a projection. Where no source gives a figure, either work it out from cited facts inside the
+    analysis box (showing the arithmetic, periods matched per writing standard 1) or state that no source gives it.
+  - Revenue, guidance, contract values and spending only: still no share prices, valuations or targets.
+  - For a story with no single company (a regulator, a technology), apply it to the companies the brief names,
+    or give the market size and when it is expected to arrive.
 - Where you connect a mechanism fact to an opportunity fact yourself, wrap it in
   `<aside class="analysis">` and say plainly that it is our analysis.
 
@@ -134,6 +148,8 @@ unearned superlatives ("revolutionary", "game-changing").
    - checks that mechanism-to-opportunity reasoning is labeled as analysis;
    - flags AI-sounding filler, reflexive caveats, clichés and superlatives;
    - checks the investment-content ban;
+   - checks the revenue-impact rule: current revenue with its period, when (if ever) the news adds revenue,
+     how much and whether it recurs, each sourced or worked out in the analysis box;
    - **scores the writing** 1–5 on: mechanism (a worked "why"), like-for-like comparisons,
      analysis-box hygiene, connections, sourcing spread and freshness, headline, voice, clarity
      (the "Writing standards" above). Any score below 4 on mechanism, comparisons or analysis boxes,
