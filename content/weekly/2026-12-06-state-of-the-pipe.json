@@ -1,0 +1,55 @@
+{
+  "slug": "2026-12-06-state-of-the-pipe",
+  "date": "2026-12-06",
+  "title": "State of the pipe: A Big Gas Turbine Ordered Now Lands in 2031 or 2032, and Transformers Take 160 Weeks",
+  "week_label": "Week of Nov 30",
+  "dek": "This week: PJM's $29.4 billion in data center capacity costs, Texas's 177 GW of requests, SpaceX's 10.3 GW of campus plans, and chips that do more per watt.",
+  "thread_html": "    <p>GE Vernova holds 122 GW of gas turbines in backlog or reservations against about 20 GW a year of output, and it attributes about 20% of its gas turbine volume to data centers and 80% to traditional power customers. US waits for power-plant step-up transformers passed 160 weeks. PJM is the grid operator for 13 Mid-Atlantic and Midwestern states plus Washington, DC; its market monitor estimates data center demand has added $29.4 billion to capacity costs. Residential power prices in the year to September rose 8.9% in Ohio and 2.1% in Maryland, both inside PJM, against 0.9% in Texas. Texas holds 32% of US data center capacity under construction, about 17 GW, while loads answering a survey by ERCOT, the Texas grid operator, requested about 177 GW. SpaceX's two campus plans list 10.3 GW of power, and the Texas site would make its own, with 4.3 GW of fuel cells in its air permit application.</p>\n    <p>Inside the data center, this week's chip stories are about watts and wafers. High-bandwidth memory (HBM), the stacked kind used for AI, takes about 3 times the wafer area per gigabyte of DDR5, current PC and server memory, so as makers move wafers to HBM, ordinary RAM supply shrinks, the RAM brief explains; a 32GB DDR5 kit sold for about $392 in August. Nvidia says co-packaged optics can cut power per link from 30 W to as little as 9 W, and SK hynix says a shared memory pool cut a model's average wait for its first word from 80.76 seconds to 15.45 in tests with partners.</p>\n    <aside class=\"analysis\"><strong>Our analysis:</strong> the week's power briefs describe one shortage from several sides. Turbine makers hold years of orders, mostly from traditional power customers, and step-up transformers take years to arrive, so data centers compete for the same equipment, while the chip-side gains stretch the watts already connected. The projects that bring their own power or need less of the scarce equipment, as SpaceX's Texas fuel cell plan does, are the ones that will set the early pace.</aside>",
+  "sections": [
+    {
+      "layer": "reservoir",
+      "html": "        <p>Siemens Energy's CEO expects gas turbine orders to hold their pace through 2030 and possibly 2035; GE Vernova is taking reservations for 2032, and blade and forging capacity is the limit (<a href=\"../briefs/2026-12-01-gas-turbines-sold-out-through-2030.html\">turbines brief</a>). Each of PJM's last two capacity auctions cost $16.4 billion, at the price cap (<a href=\"../briefs/2026-12-02-data-centers-electric-bill-pjm-capacity.html\">electric bill brief</a>). ERCOT's large-load queue held 474 GW in August, over 5 times its record peak (<a href=\"../briefs/2026-12-02-texas-data-centers-32-percent-ercot-audit.html\">Texas brief</a>). SpaceX's Arizona campus would draw up to 6 GW through two rural cooperatives, backed by up to 24 GWh of batteries (<a href=\"../briefs/2026-12-06-spacex-ai-campuses-10-gw-december-9.html\">SpaceX campuses brief</a>).</p>"
+    },
+    {
+      "layer": "pumping-station",
+      "html": "        <p>Conventional DRAM contract prices rose 93% to 98% in Q1 2026 from Q4 2025, and TrendForce expects increases to narrow through 2027 and turn to declines in 2028 (<a href=\"../briefs/2026-11-30-why-ram-is-so-expensive-hbm-wafers.html\">RAM brief</a>). Nvidia's data center revenue was 12.6 times AMD's in their latest quarters, though Nvidia's figure includes networking and AMD's includes ordinary server processors. Intel and Qualcomm use LPDDR, the low-power memory found in phones, instead of HBM, and Qualcomm expects more than $650 million of data center revenue for October to December (<a href=\"../briefs/2026-12-06-nvidia-amd-intel-qualcomm-ai-chips-compared.html\">AI chips brief</a>). TrendForce puts co-packaged optics at 0.5% of AI data center optical modules in 2026 and says they could reach 35% by 2030 (<a href=\"../briefs/2026-12-06-co-packaged-optics-30w-to-9w.html\">co-packaged optics brief</a>).</p>"
+    },
+    {
+      "layer": "mains",
+      "html": "        <p>US demand for step-up transformers rose 274% from 2019 to 2025, and a Johns Hopkins study says the country could be nearly 15% short of bulk power transformers by 2030 if electricity demand grows fast. Tesla's Powercore, planned to operate in 2027, handles up to 7.4 MW at 34.5 kV, the data center end of the line (<a href=\"../briefs/2026-12-06-transformer-waits-160-weeks-tesla-powercore.html\">transformer brief</a>). Ciena and Internet2 sent 800 Gb/s over 2,104 km of live network on one pluggable module running in a higher-performance mode, about 2.1 times the 1,000 km listed for its standard 800G long-reach (ZR+) mode (<a href=\"../briefs/2026-12-06-ciena-internet2-800g-2104-km.html\">Ciena brief</a>). Nvidia says moving optics beside the switch chip cuts the electrical loss between the chip and the front-panel module from up to 22 decibels (dB) to about 4 dB (<a href=\"../briefs/2026-12-06-co-packaged-optics-30w-to-9w.html\">co-packaged optics brief</a>).</p>"
+    },
+    {
+      "layer": "water-tower",
+      "html": "        <p>SpaceX puts its Arizona campus at roughly $50 billion and the Texas one at more than $24 billion, the Texas figure covering only its initial phases. It had 1.7 GW of computing capacity at the end of September (<a href=\"../briefs/2026-12-06-spacex-ai-campuses-10-gw-december-9.html\">SpaceX campuses brief</a>). Nvidia expects about $130 billion of revenue in its fiscal fourth quarter, which has an extra week, and AMD about $17 billion in its fourth quarter (<a href=\"../briefs/2026-12-06-nvidia-amd-intel-qualcomm-ai-chips-compared.html\">AI chips brief</a>).</p>"
+    },
+    {
+      "layer": "treatment",
+      "html": "        <p>One 128K-token chat on a 70B model fills about 40 GiB of KV cache, the notes a model keeps on every token. In a separate four-server test of shared memory, a lock took a median of 3.7 microseconds when uncontended; with several servers competing for the same lock, the 95th percentile was 132 microseconds. That test didn't cover KV caches (<a href=\"../briefs/2026-12-06-sk-hynix-mars-shared-memory-pool.html\">memory pool brief</a>).</p>"
+    },
+    {
+      "layer": "tap",
+      "html": "        <p>For PC buyers, a mainstream 32GB DDR5 kit sold for $110 to $140 in August 2025 and about $392 a year later (<a href=\"../briefs/2026-11-30-why-ram-is-so-expensive-hbm-wafers.html\">RAM brief</a>).</p>"
+    },
+    {
+      "layer": "regulation",
+      "html": "        <p>PJM opens its next capacity auction on Dec 9, and consumer advocates from seven states asked it to wait until data center demand is taken out of the forecast (<a href=\"../briefs/2026-12-02-data-centers-electric-bill-pjm-capacity.html\">electric bill brief</a>). The same day, Cochise County's commission votes on SpaceX's Arizona permit, which staff recommend approving with 13 conditions, and the Starbase City Commission considers a tax abatement for the Texas site (<a href=\"../briefs/2026-12-06-spacex-ai-campuses-10-gw-december-9.html\">SpaceX campuses brief</a>). ERCOT gives its data center findings to the Public Utility Commission on Dec 10, for discussion at the PUC's Dec 17 meeting (<a href=\"../briefs/2026-12-02-texas-data-centers-32-percent-ercot-audit.html\">Texas brief</a>).</p>"
+    },
+    {
+      "layer": "financial-plumbing",
+      "html": "        <p>Gas turbine prices are projected to reach $600/kW by the end of 2027, up 195% from 2019 (<a href=\"../briefs/2026-12-01-gas-turbines-sold-out-through-2030.html\">turbines brief</a>). SpaceX expects $33 billion to $37 billion of revenue in Q1 2027; by the brief's analysis, its two campuses add nothing to that quarter (<a href=\"../briefs/2026-12-06-spacex-ai-campuses-10-gw-december-9.html\">SpaceX campuses brief</a>). Marvell agreed on Nov 2 to buy Lumentum and now says it's pushing to close by the end of 2027, if regulators approve (<a href=\"../briefs/2026-12-06-co-packaged-optics-30w-to-9w.html\">co-packaged optics brief</a>).</p>"
+    }
+  ],
+  "briefs": [
+    "2026-12-06-spacex-ai-campuses-10-gw-december-9",
+    "2026-12-06-transformer-waits-160-weeks-tesla-powercore",
+    "2026-12-06-co-packaged-optics-30w-to-9w",
+    "2026-12-06-sk-hynix-mars-shared-memory-pool",
+    "2026-12-06-ciena-internet2-800g-2104-km",
+    "2026-12-06-nvidia-amd-intel-qualcomm-ai-chips-compared",
+    "2026-12-02-data-centers-electric-bill-pjm-capacity",
+    "2026-12-02-texas-data-centers-32-percent-ercot-audit",
+    "2026-12-01-gas-turbines-sold-out-through-2030",
+    "2026-11-30-why-ram-is-so-expensive-hbm-wafers"
+  ],
+  "take_html": ""
+}
