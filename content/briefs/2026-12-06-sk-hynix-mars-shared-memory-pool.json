@@ -1,0 +1,106 @@
+{
+  "slug": "2026-12-06-sk-hynix-mars-shared-memory-pool",
+  "date": "2026-12-06",
+  "title": "SK hynix Says a Shared Memory Pool Cut an AI's First-Reply Wait From 81 Seconds to 15. A Separate Test Shows Where Sharing Slows Down",
+  "dek": "One long AI conversation can fill 40 GiB of memory. In SK hynix's tests, fetching it from a shared pool beat recomputing it. Other shared jobs can run slower.",
+  "card": "SK hynix says a shared memory pool cut average time to first token from 80.76 to 15.45 seconds. A separate four-server test found lock waits of 132 microseconds at the 95th percentile when servers compete, against a 3.7-microsecond median when they don't.",
+  "mins": 5,
+  "layers": [
+    "pumping-station",
+    "treatment"
+  ],
+  "maps": [
+    [
+      "pumping-station",
+      "Memory modules and the links that let servers share them"
+    ],
+    [
+      "treatment",
+      "The pool holds the working memory of AI conversations"
+    ]
+  ],
+  "mech": [
+    [
+      "SK Hynix Unveils 'Memory Pool' Concept to Break Through GPU Wall",
+      "https://finance.biggo.com/news/01483638-f591-4125-9c17-e1544f6ea53b",
+      "BigGo Finance",
+      "Nov 12, 2026"
+    ],
+    [
+      "Shared CXL memory pools come with steep software tax",
+      "https://www.tomshardware.com/pc-components/dram/shared-cxl-memory-pools-come-with-steep-software-tax-that-could-stall-multi-server-scaling-ut-arlington-shares-real-world-test-that-measured-four-servers-sharing-the-same-pool-at-sc26",
+      "Tom's Hardware",
+      "Nov 24, 2026"
+    ],
+    [
+      "KV Cache Sizing",
+      "https://docs.min.io/memkv/operate/kv-cache-sizing/",
+      "MinIO",
+      "opened Dec 6, 2026"
+    ],
+    [
+      "SK hynix and Peers Show AI Memory Designs Beyond HBM at OCP",
+      "https://www.tokenpost.com/news/technology/56763",
+      "TokenPost",
+      "Nov 13, 2026"
+    ],
+    [
+      "SK hynix Presents Its Technology Vision at Supercomputing 2026",
+      "https://news.skhynix.com/en/sc26-ai-hpc-exhibition/",
+      "SK hynix",
+      "Nov 20, 2026"
+    ],
+    [
+      "Inside NVIDIA Rubin GPU Architecture",
+      "https://developer.nvidia.com/blog/?p=120160",
+      "Nvidia",
+      "Jul 21, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "Shared CXL memory pools come with steep software tax",
+      "https://www.tomshardware.com/pc-components/dram/shared-cxl-memory-pools-come-with-steep-software-tax-that-could-stall-multi-server-scaling-ut-arlington-shares-real-world-test-that-measured-four-servers-sharing-the-same-pool-at-sc26",
+      "Tom's Hardware",
+      "Nov 24, 2026"
+    ],
+    [
+      "SK hynix Presents Its Technology Vision at Supercomputing 2026",
+      "https://news.skhynix.com/en/sc26-ai-hpc-exhibition/",
+      "SK hynix",
+      "Nov 20, 2026"
+    ],
+    [
+      "SK hynix and Peers Show AI Memory Designs Beyond HBM at OCP",
+      "https://www.tokenpost.com/news/technology/56763",
+      "TokenPost",
+      "Nov 13, 2026"
+    ]
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">SK hynix wants AI servers to share one large pool of memory. In tests it ran with partners, that cut the average wait for a model's first word from 80.76 seconds to 15.45, it said in Seoul on Nov 12 (<a href=\"https://finance.biggo.com/news/01483638-f591-4125-9c17-e1544f6ea53b\">BigGo Finance</a>). It then demonstrated the rack design, called MARS, at the Supercomputing 2026 conference (<a href=\"https://news.skhynix.com/en/sc26-ai-hpc-exhibition/\">SK hynix</a>). On Nov 24, Tom's Hardware reported an outside test of shared pools, by the University of Texas at Arlington and Intel, that shows where they struggle (<a href=\"https://www.tomshardware.com/pc-components/dram/shared-cxl-memory-pools-come-with-steep-software-tax-that-could-stall-multi-server-scaling-ut-arlington-shares-real-world-test-that-measured-four-servers-sharing-the-same-pool-at-sc26\">Tom's Hardware</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>Why conversations eat memory.</strong> As a model reads a conversation, it stores notes on every token (a word or piece of one). This is the key-value (KV) cache. For Llama 3.1 70B it takes 320 KiB per token, so a 128K-token conversation fills 40 GiB (<a href=\"https://docs.min.io/memkv/operate/kv-cache-sizing/\">MinIO</a>). By our arithmetic, eight of those take 320 GiB, more than one 288 GB Nvidia Rubin chip can hold (<a href=\"https://developer.nvidia.com/blog/?p=120160\">Nvidia</a>).</p>\n    <p><strong>Throw away or fetch.</strong> When memory runs out, the server drops old notes and recomputes them when the user returns. That was the 80.76-second case. Fetching saved notes from a remote solid-state drive took 33.56 seconds, and from the shared memory pool 15.45 (<a href=\"https://finance.biggo.com/news/01483638-f591-4125-9c17-e1544f6ea53b\">BigGo Finance</a>). That's 81% less waiting than recomputing.</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>80.76 s</b><span>average wait for first token, recomputing</span></div>\n      <div class=\"stat\"><b>33.56 s</b><span>fetching from a remote SSD</span></div>\n      <div class=\"stat\"><b>15.45 s</b><span>fetching from the shared memory pool</span></div>\n      <div class=\"stat\"><b>40 GiB</b><span>KV cache, one 128K-token chat on a 70B model</span></div>\n    </div>\n    <p><strong>How the pool connects.</strong> The design uses Compute Express Link (CXL), a connection that lets processors use memory outside their own box. SK hynix lists its 256 GB CXL modules, built from DDR5, at 80 gigabytes per second (<a href=\"https://www.tokenpost.com/news/technology/56763\">TokenPost</a>). By our arithmetic, moving a 40 GiB (43 GB) cache at that speed takes about half a second.</p>\n    <p><strong>The catch.</strong> The Arlington test linked four servers to one CXL memory box. With no hardware keeping the servers in step, software had to lock shared data. A lock took a median of 3.7 microseconds when uncontended, and 132 microseconds at the 95th percentile when several servers wanted the same one. Results depended on the job: a mostly-read lookup ran about four times faster on four servers than on one, while a graph search ran about 35% slower. Locks were only about 3.5% of that job's time; most of the cost was repeatedly flushing shared data so every server saw the latest copy. The team didn't test KV caches (<a href=\"https://www.tomshardware.com/pc-components/dram/shared-cxl-memory-pools-come-with-steep-software-tax-that-could-stall-multi-server-scaling-ut-arlington-shares-real-world-test-that-measured-four-servers-sharing-the-same-pool-at-sc26\">Tom's Hardware</a>).</p>\n\n    <h2>The opportunity</h2>\n    <p>The gain is more work from GPUs already bought. SK hynix says its memory-pool techniques raise GPU and CPU use, though its Supercomputing write-up gives no figures, and it has checked one version with SK Telecom on a live language model (<a href=\"https://news.skhynix.com/en/sc26-ai-hpc-exhibition/\">SK hynix</a>). Micron is showing a rival design, and the device SK hynix's design uses to choose which cache data to send is still a research prototype (<a href=\"https://www.tomshardware.com/pc-components/dram/shared-cxl-memory-pools-come-with-steep-software-tax-that-could-stall-multi-server-scaling-ut-arlington-shares-real-world-test-that-measured-four-servers-sharing-the-same-pool-at-sc26\">Tom's Hardware</a>). These are demonstrations, not confirmed deployments (<a href=\"https://www.tokenpost.com/news/technology/56763\">TokenPost</a>).</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: a KV cache is close to the best case for shared memory. It's written once and then mostly read, like the lookup job that sped up fourfold in the Arlington test. The cost bites when many servers keep changing the same data, which agents working on one shared task could do. The prize is cheaper memory doing a job that now ties up the most expensive kind, so watch for a customer publishing its own numbers.</p>\n    </aside>\n",
+  "published": "2026-12-06T20:20:00Z",
+  "topics": [
+    "memory",
+    "chips"
+  ],
+  "connects": [
+    {
+      "slug": "2026-11-30-why-ram-is-so-expensive-hbm-wafers",
+      "dir": "same",
+      "why": "HBM needs about three times DDR5's wafer area per gigabyte, so each gigabyte of cache moved to a DDR5 pool uses about a third of the silicon.",
+      "analysis": true
+    },
+    {
+      "slug": "2026-11-28-dram-revenue-369-percent-price-not-volume",
+      "dir": "same",
+      "why": "One 40 GiB conversation fills 20 DDR5 chips of 16Gb each: $174 of memory at October 2025 contract prices, and $960 by September 2026.",
+      "analysis": true
+    },
+    {
+      "slug": "2026-12-06-nvidia-amd-intel-qualcomm-ai-chips-compared",
+      "dir": "same",
+      "why": "Eight 128K-token conversations need 320 GiB of cache: too much for Rubin's 288 GB, but within the 432 GB on AMD's MI455X, before loading the model itself.",
+      "analysis": true
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "slug": "2026-12-06-co-packaged-optics-30w-to-9w",
+  "date": "2026-12-06",
+  "title": "Moving Optics Beside the Chip Can Cut Power per Link From 30W to 9W, Nvidia Says, and Only 0.5% of AI Optical Modules Do It So Far",
+  "dek": "Electrical signals can lose over 99% of their strength on the way to a plug-in optical module. Putting the optics beside the switch chip removes most of that trip.",
+  "card": "Nvidia says co-packaged optics cut electrical loss from 22 dB to 4 dB and power per interface from 30W to as little as 9W. TrendForce puts them at 0.5% of AI optical modules in 2026 and says they could reach 35% by 2030.",
+  "mins": 5,
+  "layers": [
+    "pumping-station",
+    "mains"
+  ],
+  "maps": [
+    [
+      "pumping-station",
+      "Optical engines move onto the switch chip's package"
+    ],
+    [
+      "mains",
+      "The links that tie racks of AI chips together"
+    ]
+  ],
+  "mech": [
+    [
+      "Scaling AI Factories with Co-Packaged Optics for Better Power Efficiency",
+      "https://developer.nvidia.com/blog/scaling-ai-factories-with-co-packaged-optics-for-better-power-efficiency",
+      "Nvidia",
+      "Aug 18, 2025"
+    ],
+    [
+      "CPO Penetration in AI Data Centers Expected to Rise Steadily",
+      "https://www.trendforce.com/presscenter/news/20260311-12962.html",
+      "TrendForce",
+      "Mar 11, 2026"
+    ],
+    [
+      "Marvell to buy Lumentum: combined company to supply scale-up and scale-in optics",
+      "https://www.tomshardware.com/tech-industry/semiconductors/marvell-to-buy-lumentum-in-usd115-billion-all-stock-deal-combined-company-to-supply-scale-up-and-scale-in-optics-for-ai-data-centers",
+      "Tom's Hardware",
+      "Nov 5, 2026"
+    ],
+    [
+      "Marvell Scales Connectivity to Address AI Infrastructure's Next Bottleneck at Supercomputing 2026",
+      "https://investor.marvell.com/news-events/press-releases/detail/1043/marvell-scales-connectivity-to-address-ai-infrastructures-next-bottleneck-at-supercomputing-2026",
+      "Marvell",
+      "Nov 13, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "CPO Penetration in AI Data Centers Expected to Rise Steadily",
+      "https://www.trendforce.com/presscenter/news/20260311-12962.html",
+      "TrendForce",
+      "Mar 11, 2026"
+    ],
+    [
+      "Marvell Q3 fiscal 2027 earnings call transcript",
+      "https://www.fool.com/earnings/call-transcripts/2026/12/02/marvell-mrvl-q3-2027-earnings-call-transcript/",
+      "The Motley Fool",
+      "Dec 2, 2026"
+    ],
+    [
+      "Marvell to buy Lumentum: combined company to supply scale-up and scale-in optics",
+      "https://www.tomshardware.com/tech-industry/semiconductors/marvell-to-buy-lumentum-in-usd115-billion-all-stock-deal-combined-company-to-supply-scale-up-and-scale-in-optics-for-ai-data-centers",
+      "Tom's Hardware",
+      "Nov 5, 2026"
+    ]
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">On its Dec 1 earnings call, Marvell said customers plan to start using optical links between AI chips as early as next year, and that it expects the business to pass a $1 billion annual run rate by the end of its fiscal 2028, up from zero today (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/12/02/marvell-mrvl-q3-2027-earnings-call-transcript/\">The Motley Fool</a>). In November it said it would show its Photonic Fabric memory module at the Supercomputing 2026 conference (<a href=\"https://investor.marvell.com/news-events/press-releases/detail/1043/marvell-scales-connectivity-to-address-ai-infrastructures-next-bottleneck-at-supercomputing-2026\">Marvell</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>The trip that wastes the power.</strong> In today's switches, an electrical signal crosses the circuit board to a plug-in module at the front panel, where it becomes light. Nvidia puts the electrical loss on that trip at up to 22 decibels (dB, a logarithmic scale) on a 200 gigabit-per-second channel. Co-packaged optics (CPO) put the optical engine beside the switch chip and cut the loss to about 4 dB (<a href=\"https://developer.nvidia.com/blog/scaling-ai-factories-with-co-packaged-optics-for-better-power-efficiency\">Nvidia</a>).</p>\n    <p><strong>What 18 dB means.</strong> Every 10 dB is a factor of ten. By our arithmetic, a 22 dB loss leaves about 0.6% of the signal's power, while 4 dB leaves about 40%. That's roughly 63 times more signal arriving.</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>22 → 4 dB</b><span>electrical loss, plug-in module vs co-packaged</span></div>\n      <div class=\"stat\"><b>30 → 9 W</b><span>power per interface, per Nvidia</span></div>\n      <div class=\"stat\"><b>0.5%</b><span>CPO share of AI data center optical modules, 2026</span></div>\n      <div class=\"stat\"><b>35%</b><span>TrendForce's possible share by 2030</span></div>\n    </div>\n    <p><strong>Less repair work, less power.</strong> A faint signal needs power-hungry processing to recover it. Nvidia says plug-in interfaces often draw 30 watts, and CPO as little as 9 (<a href=\"https://developer.nvidia.com/blog/scaling-ai-factories-with-co-packaged-optics-for-better-power-efficiency\">Nvidia</a>). By our arithmetic, that saves 21 watts each, or 2.1 megawatts across 100,000 interfaces.</p>\n    <p><strong>Copper keeps the shortest links.</strong> At the speeds of Nvidia's NVLink 6, copper works for less than a meter. That still covers links inside a rack, where TrendForce expects copper to dominate through at least 2028. Light goes first to links between racks (<a href=\"https://www.trendforce.com/presscenter/news/20260311-12962.html\">TrendForce</a>).</p>\n    <p><strong>Silicon can't make the light.</strong> Every optical engine needs a laser, and indium phosphide emits light efficiently where silicon doesn't. Lumentum runs its own indium phosphide factories, which its CEO calls the world's largest (<a href=\"https://www.tomshardware.com/tech-industry/semiconductors/marvell-to-buy-lumentum-in-usd115-billion-all-stock-deal-combined-company-to-supply-scale-up-and-scale-in-optics-for-ai-data-centers\">Tom's Hardware</a>).</p>\n\n    <h2>The opportunity</h2>\n    <p>TrendForce puts CPO at about 0.5% of the optical modules in AI data centers in 2026, and says it could reach 35% by 2030 (<a href=\"https://www.trendforce.com/presscenter/news/20260311-12962.html\">TrendForce</a>). Lumentum's CEO expects its second design win in this area to bring in more than $5 billion of revenue (<a href=\"https://www.tomshardware.com/tech-industry/semiconductors/marvell-to-buy-lumentum-in-usd115-billion-all-stock-deal-combined-company-to-supply-scale-up-and-scale-in-optics-for-ai-data-centers\">Tom's Hardware</a>).</p>\n    <p>Marvell agreed on Nov 2 to buy Lumentum. It first expected to close in the first half of 2028 and now says it's pushing for the end of 2027, if regulators approve (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/12/02/marvell-mrvl-q3-2027-earnings-call-transcript/\">The Motley Fool</a>).</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: the case for CPO is electrical. The light travels the same fiber either way, and the saving comes from shortening the last stretch of copper. That's why adoption follows distance: between racks first, then inside them once copper runs out of reach. The likely limit on the way from 0.5% to 35% is lasers, because every engine needs one and they come from specialized factories. Marvell's move to own one of the largest fits that reading.</p>\n    </aside>\n",
+  "published": "2026-12-06T20:30:00Z",
+  "topics": [
+    "optics",
+    "chips"
+  ],
+  "connects": [
+    {
+      "slug": "2026-12-06-nvidia-amd-intel-qualcomm-ai-chips-compared",
+      "dir": "same",
+      "why": "NVLink 6 carries up to 3.6 TB/s per Rubin chip, per Nvidia's blog; at its signaling speeds copper works for under a meter, so longer links need light.",
+      "analysis": true
+    },
+    {
+      "slug": "2026-11-29-spacex-ai-segment-7-6-billion-cloud",
+      "dir": "downstream",
+      "why": "Colossus 1 holds over 220,000 Nvidia GPUs; at that scale, saving up to 21 watts on one link per GPU could free about 4.6 of 300-plus megawatts.",
+      "analysis": true
+    },
+    {
+      "slug": "2026-12-06-ciena-internet2-800g-2104-km",
+      "dir": "downstream",
+      "why": "A circuit board can cost a signal 22 dB, as much as 110 km of fiber at 0.2 dB per km, so switching to light sooner saves power.",
+      "analysis": true
+    }
+  ]
+}

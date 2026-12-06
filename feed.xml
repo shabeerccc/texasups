@@ -8,6 +8,48 @@
   <language>en-us</language>
   <!-- ITEMS: newest first -->
   <item>
+    <title>SpaceX&#x27;s Two AI Campus Plans List Over 10 GW of Power, and Both Go Before Local Officials on Dec 9</title>
+    <link>https://txsejournal.com/briefs/2026-12-06-spacex-ai-campuses-10-gw-december-9.html</link>
+    <guid>https://txsejournal.com/briefs/2026-12-06-spacex-ai-campuses-10-gw-december-9.html</guid>
+    <pubDate>Sun, 06 Dec 2026 20:50:00 +0000</pubDate>
+    <description>SpaceX plans up to 6 GW in Cochise County, Arizona, and has applied for 4.3 GW of on-site fuel cells at Starbase, Texas, against 1.7 GW of computing today. Local officials take up both on Dec 9.</description>
+  </item>
+  <item>
+    <title>Power-Plant Transformers Take Over 160 Weeks to Arrive, and Tesla&#x27;s 7.4 MW Powercore Targets a Different Part of the Line</title>
+    <link>https://txsejournal.com/briefs/2026-12-06-transformer-waits-160-weeks-tesla-powercore.html</link>
+    <guid>https://txsejournal.com/briefs/2026-12-06-transformer-waits-160-weeks-tesla-powercore.html</guid>
+    <pubDate>Sun, 06 Dec 2026 20:40:00 +0000</pubDate>
+    <description>US waits for power-plant transformers passed 160 weeks. Tesla&#x27;s Powercore goes from a 34.5 kV line to 800-volt DC in one box, so it helps at the data center end only.</description>
+  </item>
+  <item>
+    <title>Moving Optics Beside the Chip Can Cut Power per Link From 30W to 9W, Nvidia Says, and Only 0.5% of AI Optical Modules Do It So Far</title>
+    <link>https://txsejournal.com/briefs/2026-12-06-co-packaged-optics-30w-to-9w.html</link>
+    <guid>https://txsejournal.com/briefs/2026-12-06-co-packaged-optics-30w-to-9w.html</guid>
+    <pubDate>Sun, 06 Dec 2026 20:30:00 +0000</pubDate>
+    <description>Nvidia says co-packaged optics cut electrical loss from 22 dB to 4 dB and power per interface from 30W to as little as 9W. TrendForce puts them at 0.5% of AI optical modules in 2026 and says they could reach 35% by 2030.</description>
+  </item>
+  <item>
+    <title>SK hynix Says a Shared Memory Pool Cut an AI&#x27;s First-Reply Wait From 81 Seconds to 15. A Separate Test Shows Where Sharing Slows Down</title>
+    <link>https://txsejournal.com/briefs/2026-12-06-sk-hynix-mars-shared-memory-pool.html</link>
+    <guid>https://txsejournal.com/briefs/2026-12-06-sk-hynix-mars-shared-memory-pool.html</guid>
+    <pubDate>Sun, 06 Dec 2026 20:20:00 +0000</pubDate>
+    <description>SK hynix says a shared memory pool cut average time to first token from 80.76 to 15.45 seconds. A separate four-server test found lock waits of 132 microseconds at the 95th percentile when servers compete, against a 3.7-microsecond median when they don&#x27;t.</description>
+  </item>
+  <item>
+    <title>A Plug-In Module Sent 800 Gb/s Over 2,104 km of Live Network, Twice the Listed Reach of Its ZR+ Mode</title>
+    <link>https://txsejournal.com/briefs/2026-12-06-ciena-internet2-800g-2104-km.html</link>
+    <guid>https://txsejournal.com/briefs/2026-12-06-ciena-internet2-800g-2104-km.html</guid>
+    <pubDate>Sun, 06 Dec 2026 20:10:00 +0000</pubDate>
+    <description>Ciena and Internet2 ran an 800 Gb/s pluggable link over 2,104 km of live network, about twice the 1,000 km Ciena lists for its standard 800G long-reach mode.</description>
+  </item>
+  <item>
+    <title>Nvidia Sold 12.6 Times as Much Data Center Gear as AMD Last Quarter, While Intel and Qualcomm Bet on Cheaper Memory</title>
+    <link>https://txsejournal.com/briefs/2026-12-06-nvidia-amd-intel-qualcomm-ai-chips-compared.html</link>
+    <guid>https://txsejournal.com/briefs/2026-12-06-nvidia-amd-intel-qualcomm-ai-chips-compared.html</guid>
+    <pubDate>Sun, 06 Dec 2026 20:00:00 +0000</pubDate>
+    <description>Nvidia&#x27;s data center revenue was $107.6 billion last quarter, against AMD&#x27;s $8.55 billion. Intel and Qualcomm are skipping high-bandwidth memory and competing on cost.</description>
+  </item>
+  <item>
     <title>Texas Has 32% of US Data Center Construction, and ERCOT&#x27;s Survey Shows 10 Times That in Requests</title>
     <link>https://txsejournal.com/briefs/2026-12-02-texas-data-centers-32-percent-ercot-audit.html</link>
     <guid>https://txsejournal.com/briefs/2026-12-02-texas-data-centers-32-percent-ercot-audit.html</guid>

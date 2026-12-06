@@ -1,0 +1,106 @@
+{
+  "slug": "2026-12-06-spacex-ai-campuses-10-gw-december-9",
+  "date": "2026-12-06",
+  "title": "SpaceX's Two AI Campus Plans List Over 10 GW of Power, and Both Go Before Local Officials on Dec 9",
+  "dek": "Arizona would lean on two rural power cooperatives. Texas would make its own electricity, with a permit application listing 4.3 GW of fuel cells.",
+  "card": "SpaceX plans up to 6 GW in Cochise County, Arizona, and has applied for 4.3 GW of on-site fuel cells at Starbase, Texas, against 1.7 GW of computing today. Local officials take up both on Dec 9.",
+  "mins": 5,
+  "layers": [
+    "water-tower",
+    "reservoir",
+    "regulation"
+  ],
+  "maps": [
+    [
+      "water-tower",
+      "Two campuses planned for training and running AI models"
+    ],
+    [
+      "reservoir",
+      "One draws on the grid through cooperatives; the other would generate its own power"
+    ],
+    [
+      "regulation",
+      "A county permit and a city tax agreement are both on the agenda for Dec 9"
+    ]
+  ],
+  "mech": [
+    [
+      "SpaceX Unveils Two AI Supercomputing Campus Plans in Texas and Arizona",
+      "https://www.unite.ai/spacex-unveils-two-ai-supercomputing-campus-plans-in-texas-and-arizona/",
+      "Unite.AI",
+      "Nov 12, 2026"
+    ],
+    [
+      "County planners recommend approving SpaceX's Cochise data center, with 13 conditions",
+      "https://tucsondailybrief.com/news-reports/cochise-staff-recommendation-2026-12-02.html",
+      "Tucson Daily Brief",
+      "Dec 2, 2026"
+    ],
+    [
+      "SpaceX and Bloom Energy fuel cells at the Starbase AI data center",
+      "https://teslanorth.com/2026/11/30/spacex-bloom-energy-starbase-texas-ai-data-center/",
+      "TeslaNorth",
+      "Nov 30, 2026"
+    ],
+    [
+      "SpaceX Permit Lists 4.3 GW of Bloom Fuel Cells at Starbase",
+      "https://aiweekly.co/alerts/spacex-permit-lists-43-gw-of-bloom-fuel-cells-at-starbase",
+      "AI Weekly",
+      "Dec 1, 2026"
+    ],
+    [
+      "SpaceX $24B Data Center and Power Plant in Starbase, Tx Revealed in Public Notice",
+      "https://news.constructconnect.com/spacex-24b-data-center-and-power-plant-in-starbase-tx-revealed-in-public-notice",
+      "ConstructConnect News",
+      "Nov 2026"
+    ],
+    [
+      "Starlink Reaches 13.6 Million Subscribers Globally",
+      "https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/",
+      "Broadband Breakfast",
+      "Oct 20, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "SpaceX Unveils Two AI Supercomputing Campus Plans in Texas and Arizona",
+      "https://www.unite.ai/spacex-unveils-two-ai-supercomputing-campus-plans-in-texas-and-arizona/",
+      "Unite.AI",
+      "Nov 12, 2026"
+    ],
+    [
+      "County planners recommend approving SpaceX's Cochise data center, with 13 conditions",
+      "https://tucsondailybrief.com/news-reports/cochise-staff-recommendation-2026-12-02.html",
+      "Tucson Daily Brief",
+      "Dec 2, 2026"
+    ]
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">On Wednesday, Dec 9, two local bodies take up SpaceX's plan to spend more than $74 billion on AI campuses. In Arizona, Cochise County's Planning and Zoning Commission votes on a permit that county staff have recommended approving with 13 conditions (<a href=\"https://tucsondailybrief.com/news-reports/cochise-staff-recommendation-2026-12-02.html\">Tucson Daily Brief</a>). In Texas, the Starbase City Commission considers a property-tax abatement for the other site (<a href=\"https://news.constructconnect.com/spacex-24b-data-center-and-power-plant-in-starbase-tx-revealed-in-public-notice\">ConstructConnect News</a>). SpaceX puts the Arizona campus at roughly $50 billion and the Texas one at more than $24 billion (<a href=\"https://www.unite.ai/spacex-unveils-two-ai-supercomputing-campus-plans-in-texas-and-arizona/\">Unite.AI</a>), which covers only its initial phases (<a href=\"https://news.constructconnect.com/spacex-24b-data-center-and-power-plant-in-starbase-tx-revealed-in-public-notice\">ConstructConnect News</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>Arizona: 6 GW from the grid.</strong> The plan is nine single-story buildings designed for up to 6 gigawatts (GW, a billion watts), supplied through Sulphur Springs Valley Electric Cooperative and Arizona Electric Power Cooperative. There would be no power plant on site. Up to 24 gigawatt-hours (GWh) of batteries would carry the campus through outages and help steady the regional grid (<a href=\"https://www.unite.ai/spacex-unveils-two-ai-supercomputing-campus-plans-in-texas-and-arizona/\">Unite.AI</a>). By our arithmetic, 24 GWh ÷ 6 GW = 4 hours at full load. Standby gas generators total about 10 megawatts (MW) per building (<a href=\"https://www.unite.ai/spacex-unveils-two-ai-supercomputing-campus-plans-in-texas-and-arizona/\">Unite.AI</a>), so nine buildings have about 90 MW, or 1.5% of the full load.</p>\n    <p><strong>Power arrives in stages.</strong> County staff want the site built in four stages, and no stage can connect until both cooperatives confirm the power is there. SpaceX has said it would pay about $3.6 billion for power-line and substation upgrades (<a href=\"https://tucsondailybrief.com/news-reports/cochise-staff-recommendation-2026-12-02.html\">Tucson Daily Brief</a>).</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>6 GW</b><span>maximum design load, Arizona</span></div>\n      <div class=\"stat\"><b>4.3 GW</b><span>fuel cells in the Texas air permit application</span></div>\n      <div class=\"stat\"><b>24 GWh</b><span>maximum Arizona battery storage, 4 hours at full load</span></div>\n      <div class=\"stat\"><b>1.7 GW</b><span>SpaceX computing capacity, end of September</span></div>\n    </div>\n    <p><strong>Texas: power made on site.</strong> The city's notice describes a gas-fired power plant and a \"super-compute facility\" on 444 acres, and gives no generating capacity (<a href=\"https://news.constructconnect.com/spacex-24b-data-center-and-power-plant-in-starbase-tx-revealed-in-public-notice\">ConstructConnect News</a>). A Nov 13 air permit application, obtained by Bloomberg, lists about 4.3 GW of Bloom Energy fuel cells, which turn natural gas into electricity through a chemical reaction instead of burning it in a turbine. The filing says the site would help train an AI model for Starmind, SpaceX's planned network of data centers in orbit. It doesn't establish a supply contract (<a href=\"https://teslanorth.com/2026/11/30/spacex-bloom-energy-starbase-texas-ai-data-center/\">TeslaNorth</a>). Separately, the state issued a permit on Nov 16 for 35 gas turbines, about 750 MW in all, at the same site (<a href=\"https://aiweekly.co/alerts/spacex-permit-lists-43-gw-of-bloom-fuel-cells-at-starbase\">AI Weekly</a>). Big turbines are hard to get: GE Vernova's are mostly sold out through 2030 (<a href=\"2026-12-01-gas-turbines-sold-out-through-2030.html\">our Dec 1 brief</a>).</p>\n    <p><strong>Cooling without evaporation.</strong> The Arizona design runs sealed liquid loops to fan-cooled dry coolers. SpaceX estimates up to 10 acre-feet of water a year at full buildout, roughly what 20 to 30 Arizona homes use (<a href=\"https://www.unite.ai/spacex-unveils-two-ai-supercomputing-campus-plans-in-texas-and-arizona/\">Unite.AI</a>). Staff's conditions bar new wells for the project in the Willcox groundwater basin and bar groundwater for cooling (<a href=\"https://tucsondailybrief.com/news-reports/cochise-staff-recommendation-2026-12-02.html\">Tucson Daily Brief</a>).</p>\n    <p><strong>The scale.</strong> Counting the fuel cells but not the turbines, the plans come to 6 + 4.3 = 10.3 GW of power. SpaceX had 1.7 GW of computing capacity at the end of September (<a href=\"https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/\">Broadband Breakfast</a>), so by our arithmetic the listed power is about six times that. It is a ceiling: a permit sets how much equipment may run, and not all of the power reaches the chips.</p>\n\n    <h2>The opportunity</h2>\n    <p>At full buildout, SpaceX projects payments of up to $260 million a year to Sulphur Springs Valley and up to $200 million a year to Arizona Electric Power, with both still under negotiation. It projects that Sulphur Springs Valley's residential members would see bills fall 10% to 40% over the project's life. It also projects $34 million to $103 million a year in new property tax, 1,000 permanent jobs in Arizona and more than 500 in Texas (<a href=\"https://www.unite.ai/spacex-unveils-two-ai-supercomputing-campus-plans-in-texas-and-arizona/\">Unite.AI</a>).</p>\n    <p>Local opinion is against the Arizona site so far: the county received more than 1,000 comments, which staff called \"overwhelmingly opposed.\" Attorney General Kris Mayes asked the commission to wait for state and federal reviews. The commission's decision is final unless it's appealed to the Board of Supervisors (<a href=\"https://tucsondailybrief.com/news-reports/cochise-staff-recommendation-2026-12-02.html\">Tucson Daily Brief</a>).</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: the two sites are two answers to the same shortage. Arizona pays the grid to grow and accepts a staged connection, so its pace depends on when the cooperatives can deliver each block of power. Texas skips that wait by generating on site, and the mix suggests why: the turbine permit covers 750 MW, while the fuel cells, which avoid the queue for large turbines, cover nearly six times as much. Four hours of batteries and 90 MW of standby generation can't run a 6 GW campus through a long outage, so the Arizona site is only as dependable as the lines feeding it. A yes on Dec 9 would clear one local step at each site, while the power still has to be found.</p>\n    </aside>\n",
+  "published": "2026-12-06T20:50:00Z",
+  "topics": [
+    "spacex",
+    "ai-power",
+    "texas"
+  ],
+  "connects": [
+    {
+      "slug": "2026-12-01-gas-turbines-sold-out-through-2030",
+      "dir": "upstream",
+      "why": "GE Vernova holds about 6 years of turbine output in orders and reservations; SpaceX's permit application lists 4.3 GW of fuel cells, which need no turbine.",
+      "analysis": true
+    },
+    {
+      "slug": "2026-11-29-spacex-ai-segment-7-6-billion-cloud",
+      "dir": "downstream",
+      "why": "SpaceX's three big compute rentals run at about $2.3 billion a month, and it had 1.7 GW in September; 10.3 GW of listed power could feed that business.",
+      "analysis": true
+    },
+    {
+      "slug": "2026-11-28-fcc-starmind-million-orbital-data-centers",
+      "dir": "related",
+      "why": "The Starbase campus would help train an AI model for Starmind, the network of up to 1,000,000 orbital data centers the FCC cleared on Nov 25.",
+      "analysis": false
+    }
+  ]
+}

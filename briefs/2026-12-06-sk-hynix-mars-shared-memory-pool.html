@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SK hynix Says a Shared Memory Pool Cut an AI&#x27;s First-Reply Wait From 81 Seconds to 15. A Separate Test Shows Where Sharing Slows Down · Tech, Space &amp; Energy Journal</title>
+<meta name="description" content="One long AI conversation can fill 40 GiB of memory. In SK hynix&#x27;s tests, fetching it from a shared pool beat recomputing it. Other shared jobs can run slower.">
+<link rel="canonical" href="https://txsejournal.com/briefs/2026-12-06-sk-hynix-mars-shared-memory-pool.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="SK hynix Says a Shared Memory Pool Cut an AI&#x27;s First-Reply Wait From 81 Seconds to 15. A Separate Test Shows Where Sharing Slows Down · Tech, Space &amp; Energy Journal">
+<meta property="og:description" content="One long AI conversation can fill 40 GiB of memory. In SK hynix&#x27;s tests, fetching it from a shared pool beat recomputing it. Other shared jobs can run slower.">
+<meta property="og:url" content="https://txsejournal.com/briefs/2026-12-06-sk-hynix-mars-shared-memory-pool.html">
+<meta property="og:site_name" content="Tech, Space &amp; Energy Journal">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://txsejournal.com/assets/img/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://txsejournal.com/assets/img/og-default.png">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#f7f8fb">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Tech, Space &amp; Energy Journal" href="../feed.xml">
+<script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css?v=22">
+<meta property="article:published_time" content="2026-12-06">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "SK hynix Says a Shared Memory Pool Cut an AI's First-Reply Wait From 81 Seconds to 15. A Separate Test Shows W", "description": "One long AI conversation can fill 40 GiB of memory. In SK hynix's tests, fetching it from a shared pool beat recomputing it. Other shared jobs can run slower.", "datePublished": "2026-12-06T20:20:00Z", "dateModified": "2026-12-06T20:20:00Z", "author": {"@type": "NewsMediaOrganization", "name": "Tech, Space & Energy Journal", "url": "https://txsejournal.com/", "logo": {"@type": "ImageObject", "url": "https://txsejournal.com/assets/img/logo-512.png", "width": 512, "height": 512}}, "publisher": {"@type": "NewsMediaOrganization", "name": "Tech, Space & Energy Journal", "url": "https://txsejournal.com/", "logo": {"@type": "ImageObject", "url": "https://txsejournal.com/assets/img/logo-512.png", "width": 512, "height": 512}}, "mainEntityOfPage": "https://txsejournal.com/briefs/2026-12-06-sk-hynix-mars-shared-memory-pool.html", "image": ["https://txsejournal.com/assets/img/og-default.png"], "isAccessibleForFree": true}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="brand-mark logo-on-dark" src="../assets/img/logo-color.svg" alt="" width="46" height="46"><img class="brand-mark logo-on-light" src="../assets/img/logo-light-bg.svg" alt="" width="46" height="46"><span class="brand-name">Tech, Space &amp; Energy Journal<small>by Space Techie</small></span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="../index.html#pipe">The map</a>
+      <a href="../briefs/index.html" aria-current="page">Daily briefs</a>
+      <a href="../weekly/index.html">Weekly</a>
+      <a href="../deep-dives/index.html">Deep dives</a>
+      <a href="../companies/index.html">Companies</a>
+      <a href="../about.html">About</a>
+      <a class="nav-cta nav-x" href="https://x.com/shabeerdreams" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23 22h-6.2l-4.8-6.3L6.4 22H3.3l7.3-8.3L1 2h6.3l4.4 5.8L18.9 2zm-1.1 18h1.7L6.3 3.9H4.5L17.8 20z"/></svg>Follow on X</a>
+      <button class="theme-toggle" type="button" aria-label="Switch between light and dark theme"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+    </nav>
+  </div>
+</header>
+<div class="progress" aria-hidden="true"></div>
+<main id="main">
+<script type="application/json" id="post-meta">{"slug": "2026-12-06-sk-hynix-mars-shared-memory-pool", "date": "2026-12-06", "title": "SK hynix Says a Shared Memory Pool Cut an AI's First-Reply Wait From 81 Seconds to 15. A Separate Test Shows Where Sharing Slows Down", "card": "SK hynix says a shared memory pool cut average time to first token from 80.76 to 15.45 seconds. A separate four-server test found lock waits of 132 microseconds at the 95th percentile when servers compete, against a 3.7-microsecond median when they don't.", "mins": 5, "layers": ["pumping-station", "treatment"], "topics": ["memory", "chips"], "published": "2026-12-06T20:20:00Z", "verified": "2026-12-06"}</script>
+<article>
+  <header class="article-head">
+    <div class="wrap">
+      <div class="crumbs"><a href="index.html">Daily briefs</a> / Chips &amp; factories</div>
+      <div class="tags">
+        <a class="tag" href="../layers/pumping-station.html">Chips &amp; factories</a>
+        <a class="tag" href="../layers/treatment.html">AI models</a>
+        <span class="tag type">Daily brief</span>
+      </div>
+      <h1>SK hynix Says a Shared Memory Pool Cut an AI's First-Reply Wait From 81 Seconds to 15. A Separate Test Shows Where Sharing Slows Down</h1>
+      <p class="dek">One long AI conversation can fill 40 GiB of memory. In SK hynix's tests, fetching it from a shared pool beat recomputing it. Other shared jobs can run slower.</p>
+      <div class="byline">
+        <time datetime="2026-12-06">Dec 6, 2026</time>
+        <span>5 min read</span>
+        <span class="verified"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Verified 2026-12-06</span>
+      </div>
+    </div>
+  </header>
+  <div class="article-body">
+    <h2>What happened</h2>
+    <p class="hook">SK hynix wants AI servers to share one large pool of memory. In tests it ran with partners, that cut the average wait for a model's first word from 80.76 seconds to 15.45, it said in Seoul on Nov 12 (<a href="https://finance.biggo.com/news/01483638-f591-4125-9c17-e1544f6ea53b">BigGo Finance</a>). It then demonstrated the rack design, called MARS, at the Supercomputing 2026 conference (<a href="https://news.skhynix.com/en/sc26-ai-hpc-exhibition/">SK hynix</a>). On Nov 24, Tom's Hardware reported an outside test of shared pools, by the University of Texas at Arlington and Intel, that shows where they struggle (<a href="https://www.tomshardware.com/pc-components/dram/shared-cxl-memory-pools-come-with-steep-software-tax-that-could-stall-multi-server-scaling-ut-arlington-shares-real-world-test-that-measured-four-servers-sharing-the-same-pool-at-sc26">Tom's Hardware</a>).</p>
+
+    <h2>How it actually works</h2>
+    <p><strong>Why conversations eat memory.</strong> As a model reads a conversation, it stores notes on every token (a word or piece of one). This is the key-value (KV) cache. For Llama 3.1 70B it takes 320 KiB per token, so a 128K-token conversation fills 40 GiB (<a href="https://docs.min.io/memkv/operate/kv-cache-sizing/">MinIO</a>). By our arithmetic, eight of those take 320 GiB, more than one 288 GB Nvidia Rubin chip can hold (<a href="https://developer.nvidia.com/blog/?p=120160">Nvidia</a>).</p>
+    <p><strong>Throw away or fetch.</strong> When memory runs out, the server drops old notes and recomputes them when the user returns. That was the 80.76-second case. Fetching saved notes from a remote solid-state drive took 33.56 seconds, and from the shared memory pool 15.45 (<a href="https://finance.biggo.com/news/01483638-f591-4125-9c17-e1544f6ea53b">BigGo Finance</a>). That's 81% less waiting than recomputing.</p>
+    <div class="stats">
+      <div class="stat"><b>80.76 s</b><span>average wait for first token, recomputing</span></div>
+      <div class="stat"><b>33.56 s</b><span>fetching from a remote SSD</span></div>
+      <div class="stat"><b>15.45 s</b><span>fetching from the shared memory pool</span></div>
+      <div class="stat"><b>40 GiB</b><span>KV cache, one 128K-token chat on a 70B model</span></div>
+    </div>
+    <p><strong>How the pool connects.</strong> The design uses Compute Express Link (CXL), a connection that lets processors use memory outside their own box. SK hynix lists its 256 GB CXL modules, built from DDR5, at 80 gigabytes per second (<a href="https://www.tokenpost.com/news/technology/56763">TokenPost</a>). By our arithmetic, moving a 40 GiB (43 GB) cache at that speed takes about half a second.</p>
+    <p><strong>The catch.</strong> The Arlington test linked four servers to one CXL memory box. With no hardware keeping the servers in step, software had to lock shared data. A lock took a median of 3.7 microseconds when uncontended, and 132 microseconds at the 95th percentile when several servers wanted the same one. Results depended on the job: a mostly-read lookup ran about four times faster on four servers than on one, while a graph search ran about 35% slower. Locks were only about 3.5% of that job's time; most of the cost was repeatedly flushing shared data so every server saw the latest copy. The team didn't test KV caches (<a href="https://www.tomshardware.com/pc-components/dram/shared-cxl-memory-pools-come-with-steep-software-tax-that-could-stall-multi-server-scaling-ut-arlington-shares-real-world-test-that-measured-four-servers-sharing-the-same-pool-at-sc26">Tom's Hardware</a>).</p>
+
+    <h2>The opportunity</h2>
+    <p>The gain is more work from GPUs already bought. SK hynix says its memory-pool techniques raise GPU and CPU use, though its Supercomputing write-up gives no figures, and it has checked one version with SK Telecom on a live language model (<a href="https://news.skhynix.com/en/sc26-ai-hpc-exhibition/">SK hynix</a>). Micron is showing a rival design, and the device SK hynix's design uses to choose which cache data to send is still a research prototype (<a href="https://www.tomshardware.com/pc-components/dram/shared-cxl-memory-pools-come-with-steep-software-tax-that-could-stall-multi-server-scaling-ut-arlington-shares-real-world-test-that-measured-four-servers-sharing-the-same-pool-at-sc26">Tom's Hardware</a>). These are demonstrations, not confirmed deployments (<a href="https://www.tokenpost.com/news/technology/56763">TokenPost</a>).</p>
+    <aside class="analysis">
+      <p>Our analysis: a KV cache is close to the best case for shared memory. It's written once and then mostly read, like the lookup job that sped up fourfold in the Arlington test. The cost bites when many servers keep changing the same data, which agents working on one shared task could do. The prize is cheaper memory doing a job that now ties up the most expensive kind, so watch for a customer publishing its own numbers.</p>
+    </aside>
+
+    <h2>Maps to</h2>
+    <div class="maps-to">
+      <a href="../layers/pumping-station.html"><strong>Chips &amp; factories <em class="meta">Pumping Station</em></strong><span>Memory modules and the links that let servers share them</span></a>
+      <a href="../layers/treatment.html"><strong>AI models <em class="meta">Treatment</em></strong><span>The pool holds the working memory of AI conversations</span></a>
+    </div>
+
+    <h2>How this connects</h2>
+    <div class="connects">
+      <a class="connect" href="2026-11-30-why-ram-is-so-expensive-hbm-wafers.html"><span class="connect-dir">↔ Same layer</span><strong>Why RAM Is So Expensive: HBM Takes 3x the Wafer per Gigabyte, and a 32GB Kit Hit $392</strong><span class="connect-why">HBM needs about three times DDR5's wafer area per gigabyte, so each gigabyte of cache moved to a DDR5 pool uses about a third of the silicon.</span><em class="connect-analysis">Our analysis</em></a>
+      <a class="connect" href="2026-11-28-dram-revenue-369-percent-price-not-volume.html"><span class="connect-dir">↔ Same layer</span><strong>DRAM Revenue Rose 369% in a Year to Nearly $200B, and Price Did Most of the Work</strong><span class="connect-why">One 40 GiB conversation fills 20 DDR5 chips of 16Gb each: $174 of memory at October 2025 contract prices, and $960 by September 2026.</span><em class="connect-analysis">Our analysis</em></a>
+      <a class="connect" href="2026-12-06-nvidia-amd-intel-qualcomm-ai-chips-compared.html"><span class="connect-dir">↔ Same layer</span><strong>Nvidia Sold 12.6 Times as Much Data Center Gear as AMD Last Quarter, While Intel and Qualcomm Bet on Cheaper Memory</strong><span class="connect-why">Eight 128K-token conversations need 320 GiB of cache: too much for Rubin's 288 GB, but within the 432 GB on AMD's MI455X, before loading the model itself.</span><em class="connect-analysis">Our analysis</em></a>
+    </div>
+
+    <h2>Sources</h2>
+    <div class="sources">
+      <section><h3>On the mechanism</h3><ol>
+        <li><a href="https://finance.biggo.com/news/01483638-f591-4125-9c17-e1544f6ea53b">SK Hynix Unveils 'Memory Pool' Concept to Break Through GPU Wall</a>, BigGo Finance <span class="src-date">· Nov 12, 2026</span></li>
+        <li><a href="https://www.tomshardware.com/pc-components/dram/shared-cxl-memory-pools-come-with-steep-software-tax-that-could-stall-multi-server-scaling-ut-arlington-shares-real-world-test-that-measured-four-servers-sharing-the-same-pool-at-sc26">Shared CXL memory pools come with steep software tax</a>, Tom's Hardware <span class="src-date">· Nov 24, 2026</span></li>
+        <li><a href="https://docs.min.io/memkv/operate/kv-cache-sizing/">KV Cache Sizing</a>, MinIO <span class="src-date">· opened Dec 6, 2026</span></li>
+        <li><a href="https://www.tokenpost.com/news/technology/56763">SK hynix and Peers Show AI Memory Designs Beyond HBM at OCP</a>, TokenPost <span class="src-date">· Nov 13, 2026</span></li>
+        <li><a href="https://news.skhynix.com/en/sc26-ai-hpc-exhibition/">SK hynix Presents Its Technology Vision at Supercomputing 2026</a>, SK hynix <span class="src-date">· Nov 20, 2026</span></li>
+        <li><a href="https://developer.nvidia.com/blog/?p=120160">Inside NVIDIA Rubin GPU Architecture</a>, Nvidia <span class="src-date">· Jul 21, 2026</span></li>
+      </ol></section>
+      <section><h3>On the opportunity</h3><ol>
+        <li><a href="https://www.tomshardware.com/pc-components/dram/shared-cxl-memory-pools-come-with-steep-software-tax-that-could-stall-multi-server-scaling-ut-arlington-shares-real-world-test-that-measured-four-servers-sharing-the-same-pool-at-sc26">Shared CXL memory pools come with steep software tax</a>, Tom's Hardware <span class="src-date">· Nov 24, 2026</span></li>
+        <li><a href="https://news.skhynix.com/en/sc26-ai-hpc-exhibition/">SK hynix Presents Its Technology Vision at Supercomputing 2026</a>, SK hynix <span class="src-date">· Nov 20, 2026</span></li>
+        <li><a href="https://www.tokenpost.com/news/technology/56763">SK hynix and Peers Show AI Memory Designs Beyond HBM at OCP</a>, TokenPost <span class="src-date">· Nov 13, 2026</span></li>
+      </ol></section>
+    </div>
+    <aside class="follow-box"><div><strong>Get the next brief first</strong><span>Space Techie posts each new brief and episode on X.</span></div><a class="btn btn-primary btn-x" href="https://x.com/shabeerdreams" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23 22h-6.2l-4.8-6.3L6.4 22H3.3l7.3-8.3L1 2h6.3l4.4 5.8L18.9 2zm-1.1 18h1.7L6.3 3.9H4.5L17.8 20z"/></svg>Follow on X</a></aside>
+    <p class="disclosure">Analysis and explanation only, not investment advice. Checked against every cited source by an independent verification pass before publishing. Spot an error? <a href="../about.html#contact">Tell us</a> and it gets corrected and noted here.</p>
+  </div>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="../index.html"><img class="brand-mark logo-on-dark" src="../assets/img/logo-color.svg" alt="" width="46" height="46"><img class="brand-mark logo-on-light" src="../assets/img/logo-light-bg.svg" alt="" width="46" height="46"><span class="brand-name">Tech, Space &amp; Energy Journal<small>by Space Techie</small></span></a>
+        <p style="margin-top:14px;max-width:38ch">AI infrastructure, SpaceX, Tesla and physical robotics, followed from reservoir to tap. Home of the AI Stack video series from Space Techie.</p>
+        <p class="social"><a class="btn btn-x" href="https://x.com/shabeerdreams" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23 22h-6.2l-4.8-6.3L6.4 22H3.3l7.3-8.3L1 2h6.3l4.4 5.8L18.9 2zm-1.1 18h1.7L6.3 3.9H4.5L17.8 20z"/></svg>Follow Space Techie on X</a></p>
+      </div>
+      <div><h4>Layers</h4><ul><li><a href="../layers/reservoir.html">Power &amp; money</a></li>
+<li><a href="../layers/pumping-station.html">Chips &amp; factories</a></li>
+<li><a href="../layers/mains.html">Grid, cables &amp; satellites</a></li>
+<li><a href="../layers/water-tower.html">Data centers &amp; clouds</a></li>
+<li><a href="../layers/treatment.html">AI models</a></li>
+<li><a href="../layers/tap.html">Apps, cars &amp; robots</a></li>
+<li><a href="../layers/regulation.html">Rules &amp; regulators</a></li>
+<li><a href="../layers/financial-plumbing.html">Money flows</a></li></ul></div>
+      <div><h4>Read</h4><ul>
+        <li><a href="../briefs/index.html">Daily briefs</a></li>
+        <li><a href="../deep-dives/index.html">Deep dives</a></li>
+        <li><a href="../companies/index.html">Companies</a></li>
+        <li><a href="../about.html">About</a></li>
+        <li><a href="../about.html#contact">Corrections &amp; contact</a></li>
+        <li><a href="../feed.xml">RSS feed</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-note">
+      <span>Analysis and explanation only. Nothing on this site is investment advice.</span>
+      <span>Every post is checked against its sources by an independent verification pass.</span>
+    </div>
+  </div>
+</footer>
+<script src="../assets/js/site.js?v=22" defer></script>
+</body>
+</html>

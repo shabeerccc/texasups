@@ -1,0 +1,101 @@
+{
+  "slug": "2026-12-06-transformer-waits-160-weeks-tesla-powercore",
+  "date": "2026-12-06",
+  "title": "Power-Plant Transformers Take Over 160 Weeks to Arrive, and Tesla's 7.4 MW Powercore Targets a Different Part of the Line",
+  "dek": "Solid-state transformers can replace the gear beside a data center. The biggest units, at power plants, still come from the same long queue.",
+  "card": "US waits for power-plant transformers passed 160 weeks. Tesla's Powercore goes from a 34.5 kV line to 800-volt DC in one box, so it helps at the data center end only.",
+  "mins": 5,
+  "layers": [
+    "mains",
+    "reservoir"
+  ],
+  "maps": [
+    [
+      "mains",
+      "Transformers connect power plants to the grid, and the grid to data centers"
+    ],
+    [
+      "reservoir",
+      "A new power plant can't deliver until its step-up transformer arrives"
+    ]
+  ],
+  "mech": [
+    [
+      "US power companies scramble to secure equipment as surging data center demand strains supplies",
+      "https://www.kitco.com/news/off-the-wire/2026-07-09/us-power-companies-scramble-secure-equipment-surging-data-center",
+      "Reuters via Kitco",
+      "Jul 9, 2026"
+    ],
+    [
+      "Power Equipment Becomes Next AI Bottleneck as Cables, Transformers Sell Out",
+      "https://en.sedaily.com/international/2026/07/12/power-equipment-bottleneck-stalls-ai-infrastructure-buildout",
+      "Seoul Economic Daily",
+      "Jul 12, 2026"
+    ],
+    [
+      "Transformer Shortages Could Constrain U.S. Grid Expansion by 2030",
+      "https://news.constructconnect.com/transformer-shortages-could-constrain-u.s.-grid-expansion-by-2030",
+      "ConstructConnect News",
+      "Dec 1, 2026"
+    ],
+    [
+      "Tesla unveils Powercore medium-voltage power electronics platform",
+      "https://www.ess-news.com/2026/11/19/tesla-unveils-powercore-medium-voltage-power-electronics-platform/",
+      "ESS News",
+      "Nov 19, 2026"
+    ],
+    [
+      "Tesla unveils 7.4 MW Powercore to take on ex-exec Baglino's Heron Link",
+      "https://electrek.co/2026/11/17/tesla-powercore-solid-state-transformer-heron-link/",
+      "Electrek",
+      "Nov 17, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "Wood Mackenzie Report Shows Rapid Surge In US Data Centre Power Infrastructure Demand",
+      "https://solarquarter.com/2026/04/29/wood-mackenzie-report-shows-rapid-surge-in-us-data-centre-power-infrastructure-demand/",
+      "SolarQuarter",
+      "Apr 29, 2026"
+    ],
+    [
+      "AI data centre boom fuels interest in emerging solid-state transformer technologies, BNEF panel hears",
+      "https://www.energy-storage.news/ai-data-centre-boom-fuels-interest-in-emerging-solid-state-transformer-technologies-bnef-panel-hears/",
+      "Energy-Storage.news",
+      "Dec 4, 2026"
+    ],
+    [
+      "Tesla unveils 7.4 MW Powercore to take on ex-exec Baglino's Heron Link",
+      "https://electrek.co/2026/11/17/tesla-powercore-solid-state-transformer-heron-link/",
+      "Electrek",
+      "Nov 17, 2026"
+    ]
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">The US could be nearly 15% short of the bulk power transformers it needs by 2030 if electricity demand grows fast, according to a Johns Hopkins study reported Dec 1, and data centers could account for up to two-thirds of projected equipment shortages (<a href=\"https://news.constructconnect.com/transformer-shortages-could-constrain-u.s.-grid-expansion-by-2030\">ConstructConnect News</a>). Two weeks earlier, Tesla unveiled Powercore, a solid-state transformer it plans to have operating in 2027 (<a href=\"https://www.ess-news.com/2026/11/19/tesla-unveils-powercore-medium-voltage-power-electronics-platform/\">ESS News</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>The wait.</strong> A generator step-up transformer raises a power plant's output to grid voltage. US lead times passed 160 weeks by the first quarter of 2026, against an average of 143 weeks in 2024, according to Wood Mackenzie (<a href=\"https://www.kitco.com/news/off-the-wire/2026-07-09/us-power-companies-scramble-secure-equipment-surging-data-center\">Reuters via Kitco</a>). By our arithmetic, 160 ÷ 52 ≈ 3.1 years, so a unit ordered today arrives around the end of 2029. US demand for these units rose 274% between 2019 and 2025, or about 3.7 times, and demand for substation power transformers rose 116% (<a href=\"https://en.sedaily.com/international/2026/07/12/power-equipment-bottleneck-stalls-ai-infrastructure-buildout\">Seoul Economic Daily</a>). High-voltage circuit breakers took 125 weeks in the second half of 2025, against 77 weeks in 2023 (<a href=\"https://www.kitco.com/news/off-the-wire/2026-07-09/us-power-companies-scramble-secure-equipment-surging-data-center\">Reuters via Kitco</a>).</p>\n    <p><strong>What Powercore replaces.</strong> It puts a transformer, inverter and switchgear in one enclosure. One side connects to lines of 10 to 34.5 kilovolts (kV), the other supplies 800 to 2,000 volts of direct current (DC), and one unit handles up to 7.4 megawatts (MW) (<a href=\"https://www.ess-news.com/2026/11/19/tesla-unveils-powercore-medium-voltage-power-electronics-platform/\">ESS News</a>). For a data center, that turns several step-downs into a single conversion to the 800-volt DC that Nvidia is pushing for server racks (<a href=\"https://electrek.co/2026/11/17/tesla-powercore-solid-state-transformer-heron-link/\">Electrek</a>).</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>160+ weeks</b><span>US step-up transformer lead time, Q1 2026</span></div>\n      <div class=\"stat\"><b>+274%</b><span>US step-up transformer demand, 2019 to 2025</span></div>\n      <div class=\"stat\"><b>7.4 MW</b><span>one Powercore at 34.5 kV</span></div>\n      <div class=\"stat\"><b>98.86%</b><span>Powercore peak efficiency, per Tesla</span></div>\n    </div>\n    <p><strong>The numbers per site.</strong> By our arithmetic, a 100 MW data center would need 100 ÷ 7.4 = 13.5, so at least 14 units at their top rating, before any spares. Tesla gives a peak efficiency of 98.86% (<a href=\"https://electrek.co/2026/11/17/tesla-powercore-solid-state-transformer-heron-link/\">Electrek</a>). At that figure, each unit at full power sheds about 1.14% of 7.4 MW, or 84 kilowatts, as heat. Its built-in solid-state breaker clears faults in 100 microseconds (<a href=\"https://www.ess-news.com/2026/11/19/tesla-unveils-powercore-medium-voltage-power-electronics-platform/\">ESS News</a>).</p>\n    <p><strong>A rival with named customers.</strong> Heron Power, founded by former Tesla executive Drew Baglino, plans volume production of its Heron Link, rated at about 4.2 MW for data centers, in late 2027. Vantage has reserved more than 1 GW and Intersect 1.5 GW. Neither Tesla nor Heron has published a price (<a href=\"https://electrek.co/2026/11/17/tesla-powercore-solid-state-transformer-heron-link/\">Electrek</a>).</p>\n\n    <h2>The opportunity</h2>\n    <p>Wood Mackenzie expects the US data center electrical equipment market to grow from about $20 billion to about $65 billion by 2030, as data center capacity rises from roughly 24 GW to 110 GW (<a href=\"https://solarquarter.com/2026/04/29/wood-mackenzie-report-shows-rapid-surge-in-us-data-centre-power-infrastructure-demand/\">SolarQuarter</a>).</p>\n    <p>Cost is still an obstacle. At a BloombergNEF summit in Shanghai on Dec 1, Sungrow's data center power unit said each solid-state unit still costs more upfront than conventional supplies. In return, it estimated about 3% better system efficiency, worth around $11 million a year in electricity at a gigawatt-scale data center. Grid-connection standards for the technology aren't settled either (<a href=\"https://www.energy-storage.news/ai-data-centre-boom-fuels-interest-in-emerging-solid-state-transformer-technologies-bnef-panel-hears/\">Energy-Storage.news</a>).</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: Powercore tops out at 34.5 kV, the voltage of a local feeder. A large power plant's step-up transformer sits at the other end of the system, at far higher voltage and power, so a data center full of solid-state units still waits for the 160-week machines upstream. What it could replace is the medium-voltage transformer and switchgear beside the building. High-voltage breakers, at 125 weeks, stay in the queue too. Solid-state units can also be small for a physical reason: a transformer's core shrinks as its switching frequency rises, and power chips switch far faster than the grid's 60 cycles a second. That trades scarce steel and copper for power semiconductors, a supply chain with its own limits.</p>\n    </aside>\n",
+  "published": "2026-12-06T20:40:00Z",
+  "topics": [
+    "transformers",
+    "ai-power",
+    "tesla"
+  ],
+  "connects": [
+    {
+      "slug": "2026-12-01-gas-turbines-sold-out-through-2030",
+      "dir": "upstream",
+      "why": "A new gas plant needs both: a large turbine takes about five years and a step-up transformer over 160 weeks, so the turbine still sets the date.",
+      "analysis": true
+    },
+    {
+      "slug": "2026-12-06-spacex-ai-campuses-10-gw-december-9",
+      "dir": "downstream",
+      "why": "SpaceX says it would pay about $3.6 billion for Arizona power-line and substation upgrades; high-voltage circuit breakers took 125 weeks to arrive in late 2025.",
+      "analysis": true
+    },
+    {
+      "slug": "2026-12-02-texas-data-centers-32-percent-ercot-audit",
+      "dir": "downstream",
+      "why": "Data centers in ERCOT's survey requested about 177 GW; a new power plant ordering its step-up transformer today would wait until about the end of 2029.",
+      "analysis": true
+    }
+  ]
+}
