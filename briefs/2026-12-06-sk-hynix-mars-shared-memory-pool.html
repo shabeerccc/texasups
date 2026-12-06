@@ -46,7 +46,7 @@
 </header>
 <div class="progress" aria-hidden="true"></div>
 <main id="main">
-<script type="application/json" id="post-meta">{"slug": "2026-12-06-sk-hynix-mars-shared-memory-pool", "date": "2026-12-06", "title": "SK hynix Says a Shared Memory Pool Cut an AI's First-Reply Wait From 81 Seconds to 15. A Separate Test Shows Where Sharing Slows Down", "card": "SK hynix says a shared memory pool cut average time to first token from 80.76 to 15.45 seconds. A separate four-server test found lock waits of 132 microseconds at the 95th percentile when servers compete, against a 3.7-microsecond median when they don't.", "mins": 5, "layers": ["pumping-station", "treatment"], "topics": ["memory", "chips"], "published": "2026-12-06T20:20:00Z", "verified": "2026-12-06"}</script>
+<script type="application/json" id="post-meta">{"slug": "2026-12-06-sk-hynix-mars-shared-memory-pool", "date": "2026-12-06", "title": "SK hynix Says a Shared Memory Pool Cut an AI's First-Reply Wait From 81 Seconds to 15. A Separate Test Shows Where Sharing Slows Down", "card": "SK hynix says a shared memory pool cut average time to first token from 80.76 to 15.45 seconds. A separate four-server test found lock waits of 132 microseconds at the 95th percentile when servers compete, against a 3.7-microsecond median when they don't.", "mins": 6, "layers": ["pumping-station", "treatment"], "topics": ["memory", "chips"], "published": "2026-12-06T20:20:00Z", "verified": "2026-12-06"}</script>
 <article>
   <header class="article-head">
     <div class="wrap">
@@ -60,7 +60,7 @@
       <p class="dek">One long AI conversation can fill 40 GiB of memory. In SK hynix's tests, fetching it from a shared pool beat recomputing it. Other shared jobs can run slower.</p>
       <div class="byline">
         <time datetime="2026-12-06">Dec 6, 2026</time>
-        <span>5 min read</span>
+        <span>6 min read</span>
         <span class="verified"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Verified 2026-12-06</span>
       </div>
     </div>
@@ -83,9 +83,12 @@
 
     <h2>The opportunity</h2>
     <p>The gain is more work from GPUs already bought. SK hynix says its memory-pool techniques raise GPU and CPU use, though its Supercomputing write-up gives no figures, and it has checked one version with SK Telecom on a live language model (<a href="https://news.skhynix.com/en/sc26-ai-hpc-exhibition/">SK hynix</a>). Micron is showing a rival design, and the device SK hynix's design uses to choose which cache data to send is still a research prototype (<a href="https://www.tomshardware.com/pc-components/dram/shared-cxl-memory-pools-come-with-steep-software-tax-that-could-stall-multi-server-scaling-ut-arlington-shares-real-world-test-that-measured-four-servers-sharing-the-same-pool-at-sc26">Tom's Hardware</a>). These are demonstrations, not confirmed deployments (<a href="https://www.tokenpost.com/news/technology/56763">TokenPost</a>).</p>
+    <p><strong>What it means for SK hynix's revenue.</strong> SK hynix's revenue was 104.6 trillion won in the third quarter of 2026, its first quarter above 100 trillion won. It expects HBM4 to pass HBM3E in both shipments and revenue in the fourth quarter, and it has long-term agreements covering more than half of its 2027 to 2028 production capacity (<a href="https://news.skhynix.com/en/q3-2026-business-results/">SK hynix</a>). Neither SK hynix source gives a launch date, price or revenue target for the memory-pool design.</p>
     <aside class="analysis">
       <p>Our analysis: a KV cache is close to the best case for shared memory. It's written once and then mostly read, like the lookup job that sped up fourfold in the Arlington test. The cost bites when many servers keep changing the same data, which agents working on one shared task could do. The prize is cheaper memory doing a job that now ties up the most expensive kind, so watch for a customer publishing its own numbers.</p>
+      <p>On revenue, no source shows the memory pool adding anything to SK hynix's fourth quarter of 2026 or first quarter of 2027: it is a demonstration with no launch date. SK hynix's next quarter rides on HBM4, which it expects to pass HBM3E in revenue; the long-term agreements cover 2027 and 2028 output. If the pool ships, it sells as hardware per server, repeated at each upgrade. With more than half of 2027 to 2028 output already committed, supply will set the pace of any revenue it adds.</p>
     </aside>
+    <p class="correction-note"><em>Updated Dec 6, 2026: added SK hynix's latest revenue and outlook, and our analysis of when the memory pool could add revenue.</em></p>
 
     <h2>Maps to</h2>
     <div class="maps-to">
@@ -114,6 +117,7 @@
         <li><a href="https://www.tomshardware.com/pc-components/dram/shared-cxl-memory-pools-come-with-steep-software-tax-that-could-stall-multi-server-scaling-ut-arlington-shares-real-world-test-that-measured-four-servers-sharing-the-same-pool-at-sc26">Shared CXL memory pools come with steep software tax</a>, Tom's Hardware <span class="src-date">· Nov 24, 2026</span></li>
         <li><a href="https://news.skhynix.com/en/sc26-ai-hpc-exhibition/">SK hynix Presents Its Technology Vision at Supercomputing 2026</a>, SK hynix <span class="src-date">· Nov 20, 2026</span></li>
         <li><a href="https://www.tokenpost.com/news/technology/56763">SK hynix and Peers Show AI Memory Designs Beyond HBM at OCP</a>, TokenPost <span class="src-date">· Nov 13, 2026</span></li>
+        <li><a href="https://news.skhynix.com/en/q3-2026-business-results/">SK hynix Announces 3Q26 Financial Results</a>, SK hynix <span class="src-date">· Oct 28, 2026</span></li>
       </ol></section>
     </div>
     <aside class="follow-box"><div><strong>Get the next brief first</strong><span>Space Techie posts each new brief and episode on X.</span></div><a class="btn btn-primary btn-x" href="https://x.com/shabeerdreams" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23 22h-6.2l-4.8-6.3L6.4 22H3.3l7.3-8.3L1 2h6.3l4.4 5.8L18.9 2zm-1.1 18h1.7L6.3 3.9H4.5L17.8 20z"/></svg>Follow on X</a></aside>
