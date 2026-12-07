@@ -62,6 +62,28 @@ TOPICS = {"ai-power": "AI &amp; electricity", "memory": "Memory &amp; RAM prices
           "gas-turbines": "Gas turbines", "texas": "Texas", "transformers": "Grid equipment", "ai-cloud": "AI cloud &amp; compute"}
 # Company pages: a brief whose topics touch one of these sets gets a link card to the company page.
 COMPANY_LINKS = [("spacex", "SpaceX", {"spacex", "starlink", "satellite-phones", "space-data-centers"})]
+# Area pages (technology/, space/, energy/): reader-facing groups of topics, rebuilt on every reindex
+# from verified briefs only. Keep the topic lists in step with AREAS in assets/js/site.js.
+AREAS = {
+    "technology": {"name": "Technology", "h1": "Technology: the chips, memory and networks AI runs on",
+                   "short": "AI, chips &amp; data centers",
+                   "desc": "How AI hardware works and who builds it: AI and PC chips, memory, optical links, AI clouds and robots, with the engineering in real numbers and every source linked.",
+                   "lede": "How AI hardware actually works and who builds it: AI and PC chips, memory, optical links and networking, the clouds that rent out computing, and the robots and cars at the end of the line. Every story shows the engineering in real numbers and links its sources.",
+                   "topics": ["chips", "pc-chips", "memory", "optics", "ai-cloud", "robots"],
+                   "layers": ["pumping-station", "water-tower", "treatment", "tap"], "companies": []},
+    "space": {"name": "Space", "h1": "Space: SpaceX, Starlink and computing in orbit",
+              "short": "SpaceX &amp; satellites",
+              "desc": "The satellites, spectrum and rules behind the space economy: Starlink broadband, phones that connect to satellites and data centers in orbit, with every source linked.",
+              "lede": "The satellites, spectrum and rules behind the space economy: Starlink broadband, phones that connect straight to satellites, plans for data centers in orbit, and the regulators who sign off on them. Every story shows the engineering in real numbers and links its sources.",
+              "topics": ["spacex", "starlink", "satellite-phones", "space-data-centers"],
+              "layers": ["mains", "water-tower", "regulation"], "companies": [("spacex", "SpaceX")]},
+    "energy": {"name": "Energy", "h1": "Energy: the power plants and grids behind AI",
+               "short": "power, grids &amp; turbines",
+               "desc": "Where the electricity for AI comes from and what it costs: data-center demand, gas turbines, transformers, grid hookups and electric bills, with every source linked.",
+               "lede": "Where the electricity for AI comes from and what it costs: power demand from data centers, gas turbines and fuel cells, transformers and grid hookups, and what it all means for electric bills. Every story shows the engineering in real numbers and links its sources.",
+               "topics": ["ai-power", "gas-turbines", "transformers"],
+               "layers": ["reservoir", "mains", "regulation"], "companies": []},
+}
 TREND_DAYS, TREND_MAX = 14, 8
 X_URL = "https://x.com/shabeerdreams"
 XICON = '<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23 22h-6.2l-4.8-6.3L6.4 22H3.3l7.3-8.3L1 2h6.3l4.4 5.8L18.9 2zm-1.1 18h1.7L6.3 3.9H4.5L17.8 20z"/></svg>'
@@ -283,6 +305,82 @@ def trending_html(posts, prefix):
     return f'    <p class="flow-line"><span class="flow-label"><i aria-hidden="true"></i>Flowing now</span>{links}</p>'
 
 
+def first_stat(slug):
+    """The first key-number tile of a verified brief, verbatim: (number, label) or None."""
+    m = re.search(r'<div class="stat"><b>(.*?)</b><span>(.*?)</span></div>', read(f"briefs/{slug}.html"), re.S)
+    return m.groups() if m else None
+
+
+def build_areas(posts):
+    shell = read("layers/mains.html")
+    head, rest = shell.split('<main id="main">', 1)
+    _, tail = rest.split("</main>", 1)
+    head = head.replace(' aria-current="page"', "")
+    descs = {l: re.search(r'<meta name="description" content="([^"]*)"', read(f"layers/{l}.html")).group(1) for l in LAYERS}
+    for key, a in AREAS.items():
+        mine = [p for p in posts if set(a["topics"]) & set(p.get("topics", []))]
+        title = f'{a["name"]}: {a["short"]} · Tech, Space &amp; Energy Journal'
+        url = f"{BASE}{key}/"
+        h = re.sub(r"<title>.*?</title>", f"<title>{title}</title>", head)
+        h = re.sub(r'(<meta (?:name="description"|property="og:description") content=")[^"]*"', lambda m: m.group(1) + a["desc"] + '"', h)
+        h = re.sub(r'(<meta property="og:title" content=")[^"]*"', lambda m: m.group(1) + title + '"', h)
+        h = re.sub(r'(<link rel="canonical" href=")[^"]*"', lambda m: m.group(1) + url + '"', h)
+        h = re.sub(r'(<meta property="og:url" content=")[^"]*"', lambda m: m.group(1) + url + '"', h)
+        ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": html.unescape(title), "url": url,
+              "description": html.unescape(a["desc"]), "isPartOf": {"@type": "WebSite", "name": "Tech, Space & Energy Journal", "url": BASE},
+              "mainEntity": {"@type": "ItemList", "itemListElement": [
+                  {"@type": "ListItem", "position": i + 1, "url": f'{BASE}briefs/{p["slug"]}.html'} for i, p in enumerate(mine)]}}
+        h = h.replace("</head>", f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n</head>', 1)
+        stats = []
+        for p in mine:
+            st = first_stat(p["slug"])
+            if st: stats.append(f'      <div class="stat"><b>{st[0]}</b><span>{st[1]}</span>'
+                                f'<a class="stat-src" href="../briefs/{p["slug"]}.html">{p["title"]} <em>({datetime.date.fromisoformat(p["date"]).strftime("%b %-d")})</em></a></div>')
+            if len(stats) == 4: break
+        count = defaultdict(int)
+        for p in mine:
+            for t in p.get("topics", []):
+                if t in a["topics"]: count[t] += 1
+        chips = "".join(f'<a class="interest" href="../briefs/index.html?topic={t}">{TOPICS[t]}</a>' for t in a["topics"] if count[t])
+        latest = f'{len(mine)} verified {"story" if len(mine) == 1 else "stories"}' + (f', latest {date_h(mine[0]["date"])}' if mine else "")
+        stages = "\n".join(f'<li><a href="../layers/{l}.html"><strong>{PLAIN[l]}</strong></a>{descs[l]}</li>' for l in a["layers"])
+        comps = "".join(f'<div class="panel key"><h3>Company page</h3><p><a href="../companies/{c}.html"><strong>{n} across the pipe →</strong></a><br>Where {n} sits on every stage, with every brief about it.</p></div>' for c, n in a["companies"])
+        others = "".join(f'<li><a href="../{k}/"><strong>{o["name"]}</strong></a>{o["short"][0].upper() + o["short"][1:]}</li>' for k, o in AREAS.items() if k != key)
+        grid = ('      <div class="grid">\n' + "\n".join(card(p, "../") for p in mine) + "\n      </div>") if mine else (
+            '      <div class="empty"><h3>No verified stories here yet</h3><p>Stories land here once they pass verification.</p></div>')
+        main = f'''<main id="main">
+<section class="page-head">
+  <div class="wrap">
+    <div class="crumbs"><a href="../index.html">Home</a> / {a["name"]}</div>
+    <span class="eyebrow">{a["name"]} · {latest}</span>
+    <h1>{a["h1"]}</h1>
+    <p>{a["lede"]}</p>
+    <div class="interests" role="group" aria-label="Topics in {a["name"]}">{chips}</div>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap">
+    <div class="section-head" style="margin-bottom:4px"><div><h2>Key numbers from our latest briefs</h2></div></div>
+    <div class="stats area-stats">
+{chr(10).join(stats)}
+    </div>
+  </div>
+  <div class="wrap hub-grid">
+    <div>
+      <div class="section-head" style="margin-bottom:20px"><div><h2>Latest stories</h2></div></div>
+{grid}
+    </div>
+    <aside>
+      {comps}<div class="panel"><h3>Follow it through the pipe</h3><ul>{stages}</ul></div>
+      <div class="panel"><h3>Also on the Journal</h3><ul>{others}</ul></div>
+    </aside>
+  </div>
+</section>
+</main>'''
+        os.makedirs(path(key), exist_ok=True)
+        write(f"{key}/index.html", h + main + tail)
+
+
 def reindex():
     posts = load_posts()
     rebuild_links(posts)
@@ -333,6 +431,7 @@ def reindex():
         inner = ('      <div class="grid">\n' + "\n".join(card(p, "../") for p in mine) + "\n      </div>") if mine else (
             f'      <div class="empty">\n        <h3>No verified posts here yet</h3>\n        <p>Briefs and deep dives tagged {PLAIN[l]} will appear here once they pass verification.</p>\n      </div>')
         write(f"layers/{l}.html", between(read(f"layers/{l}.html"), "POSTS:START", "POSTS:END", inner))
+    build_areas(posts)
     # RSS
     items = ""
     allitems = sorted([dict(p, _dir="briefs") for p in posts] + [dict(w, _dir="weekly", card=w["dek"]) for w in weeks],
@@ -346,7 +445,7 @@ def reindex():
     s = re.sub(r"(  <!-- ITEMS: newest first -->\n).*?(</channel>)", lambda m: m.group(1) + items + m.group(2), s, flags=re.S)
     write("feed.xml", s)
     # sitemap
-    urls = ["index.html", "briefs/index.html", "weekly/index.html", "deep-dives/index.html", "about.html", "companies/index.html", "companies/spacex.html"] + [f"layers/{l}.html" for l in LAYERS]
+    urls = ["index.html", "briefs/index.html", "weekly/index.html", "deep-dives/index.html", "about.html", "companies/index.html", "companies/spacex.html"] + [f"{k}/" for k in AREAS] + [f"layers/{l}.html" for l in LAYERS]
     body = "".join(f"  <url><loc>{BASE}{u}</loc></url>\n" for u in urls)
     body += "".join(f'  <url><loc>{BASE}briefs/{p["slug"]}.html</loc><lastmod>{p["date"]}</lastmod></url>\n' for p in posts)
     body += "".join(f'  <url><loc>{BASE}weekly/{w["slug"]}.html</loc><lastmod>{w["date"]}</lastmod></url>\n' for w in weeks)

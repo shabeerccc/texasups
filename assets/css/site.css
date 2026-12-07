@@ -547,3 +547,12 @@ em.meta { font-style: normal; font: 500 .68rem/1 var(--font-mono); text-transfor
 .filters button { font-size: .82rem; padding: 0 9px; min-height: 34px; }
 @media (max-width: 760px) { .filters { flex-wrap: nowrap; overflow-x: auto; margin-right: -16px; padding-right: 16px; scrollbar-width: none; } .filters::-webkit-scrollbar { display: none; } .filters button { flex: none; } }
 .correction-note { font-size: .88rem; color: var(--text-3); border-top: 1px solid var(--border); padding-top: 12px; margin-top: 28px; }
+
+/* Area pages (technology/, space/, energy/) */
+.stat .stat-src { display: block; margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--border-soft); font-size: .8rem; line-height: 1.4; color: var(--text-2); text-decoration: none; }
+.stat .stat-src em { color: var(--text-3); font-style: normal; }
+.stat .stat-src:hover { color: var(--cyan); }
+.area-stats { margin-bottom: 44px; }
+.page-head .interests { margin-top: 22px; }
+.panel li > a { text-decoration: none; }
+.panel li > a:hover strong { color: var(--cyan); }
