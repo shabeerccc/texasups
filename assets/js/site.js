@@ -27,14 +27,23 @@
   var buttons = document.querySelectorAll('.filters button');
   var empty = document.querySelector('[data-empty]');
   // ?topic=slug (from the "Trending now" chips) narrows the list to one topic.
+  // ?area=technology|space|energy (home page buttons) narrows it to a group of topics.
+  var AREAS = {
+    technology: { label: 'Technology: AI, chips & data centers', topics: ['chips', 'pc-chips', 'memory', 'optics', 'ai-cloud', 'robots'] },
+    space: { label: 'Space: SpaceX & satellites', topics: ['spacex', 'starlink', 'satellite-phones', 'space-data-centers'] },
+    energy: { label: 'Energy: power, grids & turbines', topics: ['ai-power', 'gas-turbines', 'transformers'] }
+  };
   var topicMatch = /[?&]topic=([a-z0-9-]+)/.exec(location.search);
+  var areaMatch = /[?&]area=([a-z]+)/.exec(location.search);
+  var area = areaMatch && AREAS[areaMatch[1]] ? AREAS[areaMatch[1]] : null;
   var topic = topicMatch ? topicMatch[1] : '';
+  var wanted = area ? area.topics : (topic ? [topic] : null);
   var topicNote = document.querySelector('.topic-active');
-  if (topic && grid) {
-    var chip = document.querySelector('.trend[data-topic="' + topic + '"]');
+  if (wanted && grid) {
+    var chip = topic && !area ? document.querySelector('.trend[data-topic="' + topic + '"]') : null;
     if (chip) chip.setAttribute('aria-current', 'true');
     if (topicNote) {
-      var label = chip ? chip.firstChild.textContent : topic.replace(/-/g, ' ');
+      var label = area ? area.label : (chip ? chip.firstChild.textContent : topic.replace(/-/g, ' '));
       topicNote.querySelector('strong').textContent = label;
       topicNote.hidden = false;
     }
@@ -45,7 +54,7 @@
     grid.querySelectorAll('.card').forEach(function (c) {
       var layers = (c.getAttribute('data-layers') || '').split(' ');
       var topics = (c.getAttribute('data-topics') || '').split(' ');
-      var ok = (f === 'all' || layers.indexOf(f) !== -1) && (!topic || topics.indexOf(topic) !== -1);
+      var ok = (f === 'all' || layers.indexOf(f) !== -1) && (!wanted || wanted.some(function (t) { return topics.indexOf(t) !== -1; }));
       c.hidden = !ok;
       if (ok) shown++;
     });
