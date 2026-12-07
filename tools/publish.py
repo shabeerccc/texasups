@@ -24,6 +24,9 @@ SPEC.json fields:
   body_html  the article sections (What happened / How it actually works / The opportunity,
              with any <aside class="analysis">), as HTML. Maps to, Sources, follow box and
              disclosure are added by this script.
+  why        "Why it matters": 1–2 plain sentences (HTML, no links) on what the news changes, using
+             only facts the body states and cites. Required for briefs dated 2026-12-08 or later;
+             shown in a box at the top of the article.
   published  optional ISO timestamp used for ordering (defaults to now, UTC)
   topics     optional list of topic slugs from TOPICS below (feeds "Trending now"; add a new
              topic to TOPICS when no existing one fits)
@@ -84,6 +87,7 @@ AREAS = {
                "topics": ["ai-power", "gas-turbines", "transformers"],
                "layers": ["reservoir", "mains", "regulation"], "companies": []},
 }
+WHY_FROM = "2026-12-08"  # briefs from this date on must carry a "why" (Why it matters) line
 TREND_DAYS, TREND_MAX = 14, 8
 X_URL = "https://x.com/shabeerdreams"
 XICON = '<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23 22h-6.2l-4.8-6.3L6.4 22H3.3l7.3-8.3L1 2h6.3l4.4 5.8L18.9 2zm-1.1 18h1.7L6.3 3.9H4.5L17.8 20z"/></svg>'
@@ -106,6 +110,8 @@ def check_spec(spec):
     if bad: sys.exit(f"unknown layers: {bad}")
     bad = [t for t in spec.get("topics", []) if t not in TOPICS]
     if bad: sys.exit(f"unknown topics (add them to TOPICS first): {bad}")
+    if spec["date"] >= WHY_FROM and not spec.get("why", "").strip():
+        sys.exit(f'spec missing "why" (Why it matters), required for briefs dated {WHY_FROM} or later')
 
 
 def article_ld(headline, description, url, published, kind="NewsArticle"):
@@ -139,6 +145,11 @@ def connects_html(items, by_slug):
                     f'<strong>{t["title"]}</strong><span class="connect-why">{c["why"]}</span>{tag}</a>')
     if not rows: return ""
     return "\n    <h2>How this connects</h2>\n    <div class=\"connects\">\n" + "\n".join(rows) + "\n    </div>\n"
+
+
+def why_html(spec):
+    w = spec.get("why", "").strip()
+    return f'    <div class="why-matters"><h2>Why it matters</h2><p>{w}</p></div>\n\n' if w else ""
 
 
 def build_page(spec, verified, incoming=None, published=None, by_slug=None):
@@ -185,7 +196,7 @@ def build_page(spec, verified, incoming=None, published=None, by_slug=None):
     </div>
   </header>
   <div class="article-body">
-{spec["body_html"].rstrip()}
+{why_html(spec)}{spec["body_html"].rstrip()}
 
     <h2>Maps to</h2>
     <div class="maps-to">
@@ -322,6 +333,7 @@ def build_areas(posts):
         title = f'{a["name"]}: {a["short"]} · Tech, Space &amp; Energy Journal'
         url = f"{BASE}{key}/"
         h = re.sub(r"<title>.*?</title>", f"<title>{title}</title>", head)
+        h = h.replace(f'data-section="{key}"', f'data-section="{key}" aria-current="page"', 1)
         h = re.sub(r'(<meta (?:name="description"|property="og:description") content=")[^"]*"', lambda m: m.group(1) + a["desc"] + '"', h)
         h = re.sub(r'(<meta property="og:title" content=")[^"]*"', lambda m: m.group(1) + title + '"', h)
         h = re.sub(r'(<link rel="canonical" href=")[^"]*"', lambda m: m.group(1) + url + '"', h)
