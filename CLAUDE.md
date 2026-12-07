@@ -216,10 +216,12 @@ Use `tools/publish.py` (it only writes the static HTML; the site has no build st
   a visitor presses play). The list lives between the `DEEPDIVES:START/END` markers in
   `deep-dives/index.html` (newest first, the newest one full width).
 - The home page plays only the newest episode (`DEEPDIVES` markers in `index.html`).
-- Show at most the 4 newest episodes, side by side in one row (newest on the left;
-  columns size themselves, so 3 or 4 fill the row; 1 per row on phones).
+- Show every episode, newest first (newest on the left; columns size themselves and wrap to
+  more rows; 1 per row on phones). Owner's choice, 2026-12-07: keep all episodes, no cap.
 - To add an episode: put it first in `deep-dives/index.html`, mark it "Latest episode",
-  relabel the previous one "Earlier episode", drop any beyond 4, and swap the video ID on the home page.
+  relabel the previous one "Earlier episode", and swap the video ID on the home page.
+- Episodes may be added before they are public (owner's choice); the embed shows as unavailable
+  until YouTube publishes them.
 - After any CSS/JS change, bump the `?v=N` on the `site.css`/`site.js` links in every page.
 - When an episode's companion page (script, sources, cut data) is published, replace its
   "coming soon" note with a link to the page.
