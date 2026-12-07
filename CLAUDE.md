@@ -75,6 +75,10 @@ takes from its top first, then moves each line to Done (with the slug) or Droppe
 
 ## Editorial template (every post)
 
+0. **Why it matters** (spec field `why`, required for briefs dated 2026-12-08 or later; owner's request, 2026-12-07):
+   1–2 plain sentences at the top saying what the news changes, for a reader who stops there. Use only facts the
+   body states and cites, keep the numbers identical to the body, add no links and no new claims. A consequence the
+   body only infers belongs in the analysis box instead.
 1. **Hook**: what happened in 1–2 sentences, dated and sourced.
 2. **How it actually works**: the engineering, math or physics, with real numbers.
 3. **The opportunity**: the revenue model or market size, as analysis.
@@ -147,6 +151,7 @@ unearned superlatives ("revolutionary", "game-changing").
    - checks that the right source is attached to the right claim;
    - checks that mechanism-to-opportunity reasoning is labeled as analysis;
    - flags AI-sounding filler, reflexive caveats, clichés and superlatives;
+   - checks the "Why it matters" line: every fact and number in it matches a cited line in the body;
    - checks the investment-content ban;
    - checks the revenue-impact rule: current revenue with its period, when (if ever) the news adds revenue,
      how much and whether it recurs, each sourced or worked out in the analysis box;
@@ -205,6 +210,10 @@ Use `tools/publish.py` (it only writes the static HTML; the site has no build st
   brief supersedes (with its source). Edits to facts on the page go through Stage 2 like a brief.
 - Same rules as briefs: every fact cites an opened source, inferences in the analysis box, no
   investment content (company revenue and spending are fine; valuations, prices and ratings are not).
+- **Sections (Technology, Space, Energy)** are `technology/`, `space/` and `energy/`, rebuilt by `publish.py` on every
+  reindex from verified briefs (`AREAS` in `tools/publish.py`; keep its topic lists in step with `AREAS` in `site.js`).
+  Every page links them from the section bar under the header and from the footer's Read list. When you add a topic
+  to `TOPICS`, add it to the matching area too.
 - Company pages are reached from the **Companies** link in every page header (`companies/index.html`, a card per
   company), the "SpaceX across the pipe" chip on the home map, and the footer. A new company page gets a card on
   the hub and an entry in the sitemap list in `tools/publish.py`.

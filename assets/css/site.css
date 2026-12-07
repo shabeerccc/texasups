@@ -556,3 +556,22 @@ em.meta { font-style: normal; font: 500 .68rem/1 var(--font-mono); text-transfor
 .page-head .interests { margin-top: 22px; }
 .panel li > a { text-decoration: none; }
 .panel li > a:hover strong { color: var(--cyan); }
+
+/* Section bar: Technology / Space / Energy, under the main header row on every page */
+.section-bar { border-top: 1px solid var(--border-soft); }
+.section-bar-inner { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gutter); display: flex; align-items: center; gap: 6px; height: 46px; overflow-x: auto; scrollbar-width: none; }
+.section-bar-inner::-webkit-scrollbar { display: none; }
+.section-label { font: 500 .7rem/1 var(--font-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--text-3); margin-right: 8px; white-space: nowrap; }
+.section-bar a { display: inline-flex; align-items: baseline; gap: 8px; padding: 7px 12px; border-radius: 8px; text-decoration: none; white-space: nowrap; color: var(--text); }
+.section-bar a strong { font: 600 .92rem/1 var(--font-head); }
+.section-bar a span { font-size: .8rem; color: var(--text-3); }
+.section-bar a:hover, .section-bar a[aria-current="page"] { background: var(--card); }
+.section-bar a[aria-current="page"] strong { color: var(--cyan); }
+@media (max-width: 900px) { .section-bar a span { display: none; } }
+@media (max-width: 760px) { .section-label { display: none; } .section-bar-inner { justify-content: space-between; gap: 0; } .section-bar a { padding: 7px 10px; } }
+
+/* "Why it matters": two-line takeaway at the top of a brief */
+.why-matters { margin: 0 0 28px; padding: 16px 20px; border-left: 3px solid var(--amber); background: var(--card); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; }
+.article-body .why-matters h2 { margin: 0 0 6px; font: 500 .76rem/1 var(--font-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--amber-text); }
+.article-body .why-matters h2::after { display: none; }
+.article-body .why-matters p { margin: 0; color: var(--text); font-size: 1.02rem; line-height: 1.55; }
