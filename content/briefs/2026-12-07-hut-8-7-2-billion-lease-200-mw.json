@@ -1,0 +1,63 @@
+{
+  "slug": "2026-12-07-hut-8-7-2-billion-lease-200-mw",
+  "date": "2026-12-07",
+  "title": "Hut 8's $7.2 Billion, 18-Year AI Lease Turns 200 MW of Bitcoin Mining Power Into About $2 Million per MW a Year",
+  "dek": "An unnamed frontier AI developer will rent an already-connected Hut 8 site from mid-2027; Hut 8 is paying its mining affiliate to clear the machines out.",
+  "card": "Hut 8 signed an 18-year, $7.2 billion lease for about 200 MW of grid-connected capacity, around $400 million a year of NOI. Rent starts on delivery, targeted for Q2 2027.",
+  "why": "Hut 8 has rented about 200 MW of already-connected power to an unnamed frontier AI developer for $7.2 billion over 18 years, about $400 million a year. Rent starts only when the build is delivered, targeted for the second quarter of 2027.",
+  "mins": 5,
+  "layers": [
+    "water-tower",
+    "financial-plumbing"
+  ],
+  "maps": [
+    [
+      "water-tower",
+      "A 200 MW AI data center built and leased by a former Bitcoin miner"
+    ],
+    [
+      "financial-plumbing",
+      "An 18-year triple-net lease funded at the project level"
+    ]
+  ],
+  "mech": [
+    [
+      "Hut 8 Signs 18-Year, $7.2B Lease And Reclaims 200MW From American Bitcoin",
+      "https://baxtel.com/news/hut-8-signs-18-year-7-2b-lease-and-reclaims-200mw-from-american-bitcoin",
+      "Baxtel",
+      "Dec 2, 2026"
+    ],
+    [
+      "Bitcoin Miners Are Chasing AI Money. They Are Also Keeping Their Mining Gear.",
+      "https://www.fool.com/investing/2026/12/01/bitcoin-miners-are-chasing-ai-money-they-are-also-keeping-their-mining-gear/",
+      "The Motley Fool",
+      "Dec 1, 2026"
+    ],
+    [
+      "Hut 8 Q3 2026 Earnings Call Transcript",
+      "https://www.fool.com/earnings/call-transcripts/2026/11/04/hut-8-hut-q3-2026-earnings-call-transcript/",
+      "The Motley Fool",
+      "Nov 4, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "Hut 8 Q3 2026 Earnings Call Transcript",
+      "https://www.fool.com/earnings/call-transcripts/2026/11/04/hut-8-hut-q3-2026-earnings-call-transcript/",
+      "The Motley Fool",
+      "Nov 4, 2026"
+    ],
+    [
+      "Hut 8 Signs 18-Year, $7.2B Lease And Reclaims 200MW From American Bitcoin",
+      "https://baxtel.com/news/hut-8-signs-18-year-7-2b-lease-and-reclaims-200mw-from-american-bitcoin",
+      "Baxtel",
+      "Dec 2, 2026"
+    ]
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">On Dec 1, Hut 8 announced an 18-year, $7.2 billion lease with an unnamed developer of frontier AI models (<a href=\"https://www.fool.com/investing/2026/12/01/bitcoin-miners-are-chasing-ai-money-they-are-also-keeping-their-mining-gear/\">The Motley Fool</a>). The lease covers about 200 megawatts (MW) of energized, grid-connected utility capacity at one of its existing sites (<a href=\"https://baxtel.com/news/hut-8-signs-18-year-7-2b-lease-and-reclaims-200mw-from-american-bitcoin\">Baxtel</a>). To free that power, Hut 8 is buying out its affiliate American Bitcoin's rights to mining sites Hut 8 owns, for up to about $460 million (<a href=\"https://www.fool.com/investing/2026/12/01/bitcoin-miners-are-chasing-ai-money-they-are-also-keeping-their-mining-gear/\">The Motley Fool</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>The lease.</strong> It is triple net (<a href=\"https://baxtel.com/news/hut-8-signs-18-year-7-2b-lease-and-reclaims-200mw-from-american-bitcoin\">Baxtel</a>), meaning the tenant pays the property's taxes, insurance and maintenance (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/11/04/hut-8-hut-q3-2026-earnings-call-transcript/\">Hut 8 Q3 2026 call, via The Motley Fool</a>). Rent rises 3.0% a year, and Hut 8 expects an average of $400 million a year in net operating income (NOI, rent minus property costs) over the base term. A Hut 8 affiliate will build the data center itself, the company's first in-house AI build, with completion targeted for the second quarter of 2027. Two 10-year renewal options would lift the potential contract value to about $21.3 billion (<a href=\"https://baxtel.com/news/hut-8-signs-18-year-7-2b-lease-and-reclaims-200mw-from-american-bitcoin\">Baxtel</a>). By our arithmetic, $7.2 billion over 18 years is $400 million a year, and $400 million across 200 MW is about $2.0 million per MW per year.</p>\n    <p><strong>Where the 200 MW comes from.</strong> The power was running Bitcoin miners. Hut 8 has asked American Bitcoin to remove machines delivering about 14.9 exahashes per second (EH/s, a quintillion hash attempts a second), and American Bitcoin expects about $243.4 million for that first removal (<a href=\"https://www.fool.com/investing/2026/12/01/bitcoin-miners-are-chasing-ai-money-they-are-also-keeping-their-mining-gear/\">The Motley Fool</a>). Those machines equal roughly 200 MW of utility capacity, and the payment comes as roughly $14 million upfront and 36 monthly payments of about $6.4 million (<a href=\"https://baxtel.com/news/hut-8-signs-18-year-7-2b-lease-and-reclaims-200mw-from-american-bitcoin\">Baxtel</a>). By our arithmetic, 200 MW for 14.9 EH/s is about 13.4 watts per terahash per second at the utility meter, and $243.4 million across 200 MW is about $1.2 million per MW, paid over three years.</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>$7.2B</b><span>18-year base term, ~200 MW</span></div>\n      <div class=\"stat\"><b>~$2.0M</b><span>NOI per MW per year, by our arithmetic</span></div>\n      <div class=\"stat\"><b>~$1.2M</b><span>per MW to clear the miners, by our arithmetic</span></div>\n      <div class=\"stat\"><b>Q2 2027</b><span>target completion; rent starts on delivery</span></div>\n    </div>\n    <p><strong>The portfolio.</strong> The lease lifts the base-term value of Hut 8's contracted AI leases to about $35.4 billion (<a href=\"https://www.fool.com/investing/2026/12/01/bitcoin-miners-are-chasing-ai-money-they-are-also-keeping-their-mining-gear/\">The Motley Fool</a>), a rise of about 26%, backed by about 1,530 MW of utility capacity: this site's 200 MW, 1,000 MW at Beacon Point and 330 MW at River Bend (<a href=\"https://baxtel.com/news/hut-8-signs-18-year-7-2b-lease-and-reclaims-200mw-from-american-bitcoin\">Baxtel</a>). Hut 8 plans to fund its obligations at the project level (<a href=\"https://baxtel.com/news/hut-8-signs-18-year-7-2b-lease-and-reclaims-200mw-from-american-bitcoin\">Baxtel</a>).</p>\n\n    <h2>The opportunity</h2>\n    <p><strong>What it means for Hut 8's revenue.</strong> Hut 8 reported revenue of $71.1 million in the third quarter of 2026, against $83.5 million in the third quarter of 2025; Bitcoin mining (its compute segment) brought in $68.4 million of it and digital infrastructure $1.4 million. Its chief executive said lease revenue \"begins only on delivery,\" and those results don't yet include rent from River Bend or Beacon Point (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/11/04/hut-8-hut-q3-2026-earnings-call-transcript/\">Hut 8 Q3 2026 call, via The Motley Fool</a>). With this build due in the second quarter of 2027 (<a href=\"https://baxtel.com/news/hut-8-signs-18-year-7-2b-lease-and-reclaims-200mw-from-american-bitcoin\">Baxtel</a>), the new lease adds nothing in the fourth quarter of 2026 or the first quarter of 2027. Once delivered, it is recurring: 18 years of escalating rent from one tenant, with renewal options beyond that. No cited source gives Hut 8 revenue guidance.</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: the scarce input here is power that is already connected. Paying about $1.2 million per MW once, spread over three years, to clear miners from capacity that then earns about $2.0 million per MW every year is why a Bitcoin miner becomes a landlord, before the cost of the build, which no source gives. On revenue scale, Hut 8's $71.1 million third quarter annualizes to about $284 million, so this one lease, at an average of $400 million a year in rent ($7.2 billion over 18 years), would on its own be about 1.4 times Hut 8's current annual revenue. With a 3.0% yearly step-up, a $7.2 billion total implies rent of about $308 million in the first year rising to about $508 million in the eighteenth, so the early years run below the $400 million average. Rent can start no earlier than a second-quarter 2027 delivery; a slip there moves every dollar of it.</p>\n    </aside>\n",
+  "topics": [
+    "ai-cloud",
+    "ai-power"
+  ],
+  "connects": []
+}
