@@ -193,6 +193,7 @@ p { margin: 0 0 1.1em; }
 .interests > span { font-size: .92rem; color: var(--text-2); margin-right: 4px; }
 .interest { font: 500 .88rem/1 var(--font-body); color: var(--text); background: var(--card); border: 1px solid var(--border); border-radius: 999px; padding: 0 16px; min-height: 40px; cursor: pointer; }
 .interest:hover { border-color: var(--cyan); }
+a.interest { display: inline-flex; align-items: center; text-decoration: none; }
 .interest[aria-pressed="true"] { background: var(--cyan); color: var(--on-accent); border-color: var(--cyan); }
 
 /* Detail panel under the pipe */
