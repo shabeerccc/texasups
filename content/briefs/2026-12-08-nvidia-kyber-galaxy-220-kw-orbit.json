@@ -1,0 +1,71 @@
+{
+  "slug": "2026-12-08-nvidia-kyber-galaxy-220-kw-orbit",
+  "date": "2026-12-08",
+  "title": "Nvidia's Space Rack Draws About 220 kW, So 1 GW of Orbital Compute a Year Takes About 4,500 Satellites",
+  "dek": "Kyber Galaxy, co-designed with SpaceX, puts a 72-GPU Vera Rubin system in one-third the space; power and heat rejection decide how many satellites it takes.",
+  "card": "Nvidia's Kyber Galaxy fits a 72-GPU Vera Rubin NVL72 system into one-third the space for SpaceX satellites. At about 220 kW each, 1 GW a year means about 4,500 launches of compute.",
+  "why": "Nvidia and SpaceX have co-designed Kyber Galaxy, a space-qualified version of Nvidia's 72-GPU Vera Rubin NVL72 system, due in 2027. At about 220 kW per system, a 1 GW yearly pace would take about 4,500 satellites and roughly $18 billion of chips a year.",
+  "mins": 5,
+  "layers": [
+    "pumping-station",
+    "water-tower"
+  ],
+  "maps": [
+    [
+      "pumping-station",
+      "Nvidia's Vera Rubin GPUs and CPUs, repackaged for radiation and vacuum"
+    ],
+    [
+      "water-tower",
+      "The computer meant to fill SpaceX's orbital data centers"
+    ]
+  ],
+  "mech": [
+    [
+      "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
+      "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+      "Nvidia",
+      "Dec 1, 2026"
+    ],
+    [
+      "SpaceX is planning to launch $19 billion of chips into space every year",
+      "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "TechCrunch",
+      "Dec 1, 2026"
+    ],
+    [
+      "Elon Musk's first-gen orbital data center craft spans wider than a Boeing 747 and runs an interchangeable chip payload",
+      "https://www.tomshardware.com/tech-industry/spacex-details-its-ai1-compute-satellite",
+      "Tom's Hardware",
+      "Jun 9, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+      "Nvidia",
+      "Nov 17, 2026"
+    ],
+    [
+      "SpaceX is planning to launch $19 billion of chips into space every year",
+      "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "TechCrunch",
+      "Dec 1, 2026"
+    ]
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">On Dec 1, Nvidia announced Kyber Galaxy, a computer for orbital data centers designed in partnership with SpaceX. It connects 72 Nvidia Rubin GPUs (graphics processors) and 36 Vera CPUs (central processors) as one system, like the Vera Rubin NVL72 rack used on the ground (<a href=\"https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex\">Nvidia</a>). Nvidia expects it to reach customers in 2027, and SpaceX chief executive Elon Musk expects the first SpaceX data centers to start launching in the third quarter of 2027 (<a href=\"https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/\">TechCrunch</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>Same chips, smaller and hardened.</strong> Nvidia says Kyber Galaxy matches the compute density of its terrestrial counterpart in one-third the size, with radiation tolerance, recovery from single-event upsets (bit flips caused by charged particles) and a cableless design. The satellites carrying it run 100% on solar power and shed heat through liquid-cooling loops and deployable radiators. Musk said full rocket reuse with Starship will make it possible to deliver SpaceX's Starmind satellites to orbit at scale (<a href=\"https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex\">Nvidia</a>).</p>\n    <p><strong>Power sets the satellite count.</strong> Its chips need about 220 kilowatts (kW) and would cost about $4 million, according to TechCrunch, which estimates that 1 gigawatt (GW) of compute a year would mean about 4,500 satellites and something like $19 billion of chips annually (<a href=\"https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/\">TechCrunch</a>). By our arithmetic, 1,000,000 kW ÷ 220 kW is about 4,545 systems, and 4,500 × $4 million is about $18 billion a year, which TechCrunch rounds to about $19 billion.</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>72 + 36</b><span>Rubin GPUs and Vera CPUs per system</span></div>\n      <div class=\"stat\"><b>~220 kW</b><span>power for the chips, per TechCrunch</span></div>\n      <div class=\"stat\"><b>~4,500</b><span>satellites a year for 1 GW, per TechCrunch</span></div>\n      <div class=\"stat\"><b>~8x</b><span>heat per square meter of radiator vs the ISS, by our arithmetic</span></div>\n    </div>\n    <p><strong>Heat is the hard part.</strong> In a vacuum, the only way to get rid of heat is to radiate it as infrared. SpaceX's first-generation AI1 satellite design, shown in June, carries an average compute payload of 120 kW and a peak of 150 kW, at 70 kW per ton, with up to 110 square meters (m²) of deployable liquid radiators. For comparison, the International Space Station (ISS) rejects roughly 70 kW of heat across 422 m² of radiator (<a href=\"https://www.tomshardware.com/tech-industry/spacex-details-its-ai1-compute-satellite\">Tom's Hardware</a>). By our arithmetic, that is about 166 watts per m² for the ISS against about 1,360 watts per m² for AI1 at peak, roughly 8 times as much heat through each square meter.</p>\n\n    <h2>The opportunity</h2>\n    <p><strong>What it means for Nvidia's revenue.</strong> Nvidia's revenue was $115.8 billion in its third quarter of fiscal 2027, which ended Oct 25, up 103% year over year; data center revenue was $107.6 billion, up 110% year over year. It expects about $130.0 billion, plus or minus 3%, in the current quarter (<a href=\"https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027\">Nvidia</a>). Kyber Galaxy adds nothing to that outlook: no source dates customer deliveries more precisely than 2027, and with SpaceX's first launches expected in the third quarter of 2027, it is unlikely to add revenue next quarter either (<a href=\"https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/\">TechCrunch</a>). TechCrunch's estimate of about $4 million of chips per system and about $19 billion a year at a 1 GW pace is the only sizing in the sources.</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: the June AI1 design peaks at 150 kW, below the roughly 220 kW its chips draw, so the craft that carries one must generate and reject about half again as much power as that first design. Radiated heat rises with the fourth power of a surface's absolute temperature, which is why pushing 8 times the ISS's heat through each square meter calls for hotter radiators fed by liquid loops. At 70 kW per ton, 220 kW implies a craft of about 3 tons, so 4,500 a year means about 14,000 tons of spacecraft to orbit annually, which is why Musk ties the plan to full Starship reuse. Each system would be a one-time hardware sale, recurring only as long as satellites keep launching. On revenue, about $18 billion a year would equal roughly 4% of Nvidia's data center revenue annualized from last quarter ($107.6 billion × 4, about $430 billion), and none of it arrives before the 2027 launches begin.</p>\n    </aside>\n",
+  "topics": [
+    "space-data-centers",
+    "chips",
+    "spacex"
+  ],
+  "connects": [
+    {
+      "slug": "2026-11-28-fcc-starmind-million-orbital-data-centers",
+      "dir": "downstream",
+      "why": "The Federal Communications Commission (FCC) order sets how many satellites may fly (1,000,000, half by 2038); Kyber Galaxy's roughly 220 kW draw sets how much power each must supply.",
+      "analysis": true
+    }
+  ]
+}
