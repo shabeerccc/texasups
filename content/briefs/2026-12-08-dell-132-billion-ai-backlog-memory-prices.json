@@ -1,0 +1,77 @@
+{
+  "slug": "2026-12-08-dell-132-billion-ai-backlog-memory-prices",
+  "date": "2026-12-08",
+  "title": "Dell's $132.3 Billion AI Server Backlog Equals About 5.6 Quarters of Shipments as Memory Pushes Server Prices Up",
+  "dek": "Dell booked $60.2 billion of AI server orders in a quarter and shipped $22 billion; component supply, not demand, sets how fast the backlog drains.",
+  "card": "Dell took $60.2 billion of AI server orders last quarter and recognized $22 billion, leaving a $132.3 billion backlog. Memory shortages are raising server prices, in one reported case after the contract was signed.",
+  "why": "Dell ended its fiscal third quarter with $132.3 billion of AI servers ordered but not yet shipped, after taking $60.2 billion of orders and shipping $22 billion. Memory shortages are also raising server prices: GPU servers by 20–30% and memory-heavy CPU servers by two to three times, per the Financial Times.",
+  "mins": 5,
+  "layers": [
+    "water-tower",
+    "pumping-station"
+  ],
+  "maps": [
+    [
+      "water-tower",
+      "Dell builds and ships the AI server racks that fill data centers"
+    ],
+    [
+      "pumping-station",
+      "DRAM (main computer memory) and other component shortages set how fast those racks can be built"
+    ]
+  ],
+  "mech": [
+    [
+      "Dell Q3 Fiscal 2027 Earnings Call Transcript",
+      "https://www.fool.com/earnings/call-transcripts/2026/11/24/dell-dell-q3-2027-earnings-call-transcript/",
+      "The Motley Fool",
+      "Nov 24, 2026"
+    ],
+    [
+      "AI server makers hike prices up to 45% months after contracts are signed as RAM shortage triples memory-heavy CPU node costs",
+      "https://www.tomshardware.com/tech-industry/big-tech/ai-server-makers-hike-prices-up-to-45-percent-months-after-contracts-are-signed-as-ram-shortage-triples-memory-heavy-cpu-node-costs-financial-firms-still-pay-up-as-the-compute-is-valuable",
+      "Tom's Hardware",
+      "Nov 23, 2026"
+    ],
+    [
+      "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+      "Nvidia",
+      "Nov 17, 2026"
+    ],
+    [
+      "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
+      "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+      "Nvidia",
+      "Dec 1, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "Dell Q3 Fiscal 2027 Earnings Call Transcript",
+      "https://www.fool.com/earnings/call-transcripts/2026/11/24/dell-dell-q3-2027-earnings-call-transcript/",
+      "The Motley Fool",
+      "Nov 24, 2026"
+    ]
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">On Nov 24, Dell reported that in its fiscal third quarter it booked $60.2 billion of AI server orders, recognized a record $22 billion of AI server revenue and ended with a record $132.3 billion AI server backlog: orders taken but not yet shipped (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/11/24/dell-dell-q3-2027-earnings-call-transcript/\">Dell Q3 fiscal 2027 call, via The Motley Fool</a>). On Nov 23, Tom's Hardware reported, citing the Financial Times, that server makers were raising prices months after contracts were signed, with memory the main cause (<a href=\"https://www.tomshardware.com/tech-industry/big-tech/ai-server-makers-hike-prices-up-to-45-percent-months-after-contracts-are-signed-as-ram-shortage-triples-memory-heavy-cpu-node-costs-financial-firms-still-pay-up-as-the-compute-is-valuable\">Tom's Hardware, citing the FT</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>A backlog is a queue, and its length is set by shipments.</strong> Dell guided to $23.5 billion of AI server revenue in its fourth quarter, and said most of its new orders are built on Nvidia's Vera Rubin NVL72 (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/11/24/dell-dell-q3-2027-earnings-call-transcript/\">Dell call</a>), a system that connects 72 Rubin GPUs (graphics processors) and 36 Vera CPUs as one machine (<a href=\"https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex\">Nvidia</a>). Nvidia says that rack has started shipping (<a href=\"https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027\">Nvidia</a>). By our arithmetic, $132.3 billion ÷ $23.5 billion a quarter is about 5.6 quarters, roughly 17 months of shipments if Dell took no new orders at all. In the quarter itself, orders of $60.2 billion against $22 billion shipped added about $38 billion to the queue, a book-to-bill (orders ÷ shipments) of about 2.7. Over the past four quarters Dell took $180 billion of AI orders and shipped nearly $66 billion, the same ratio of about 2.7 (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/11/24/dell-dell-q3-2027-earnings-call-transcript/\">Dell call</a>).</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>$132.3B</b><span>AI server backlog at the end of fiscal Q3</span></div>\n      <div class=\"stat\"><b>~5.6</b><span>quarters to clear it at the $23.5B Q4 guide, by our arithmetic</span></div>\n      <div class=\"stat\"><b>~2.7</b><span>orders per dollar shipped, by our arithmetic</span></div>\n      <div class=\"stat\"><b>2–3x</b><span>price rise for memory-heavy CPU servers, per the FT</span></div>\n    </div>\n    <p><strong>Why shipments can't simply speed up.</strong> Chief operating officer Jeff Clarke said \"the gap between component supply and end-user demand continues to widen,\" and that demand is further ahead of supply in calendar 2027 than in 2026 (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/11/24/dell-dell-q3-2027-earnings-call-transcript/\">Dell call</a>). Memory is the clearest case. According to the FT, GPU servers have risen in price by 20–30% in recent months, while memory-heavy CPU (central processor) servers have doubled or tripled; trading firms report increases of up to 45% arriving after contracts were signed (<a href=\"https://www.tomshardware.com/tech-industry/big-tech/ai-server-makers-hike-prices-up-to-45-percent-months-after-contracts-are-signed-as-ram-shortage-triples-memory-heavy-cpu-node-costs-financial-firms-still-pay-up-as-the-compute-is-valuable\">Tom's Hardware</a>).</p>\n    <p><strong>One contract in numbers.</strong> In June, trading firm XTX took a Dell Irish subsidiary to court after Dell asked for another $62 million to $70 million on top of an agreed $549 million for 1,680 servers. XTX had reportedly paid $5 million extra for a clause meant to prevent price changes, and the case is ongoing (<a href=\"https://www.tomshardware.com/tech-industry/big-tech/ai-server-makers-hike-prices-up-to-45-percent-months-after-contracts-are-signed-as-ram-shortage-triples-memory-heavy-cpu-node-costs-financial-firms-still-pay-up-as-the-compute-is-valuable\">Tom's Hardware</a>). By our arithmetic, $549 million ÷ 1,680 is about $327,000 per server, and the extra $62–70 million is about $37,000–42,000 per server, an increase of 11–13%.</p>\n\n    <h2>The opportunity</h2>\n    <p><strong>What it means for Dell's revenue.</strong> Dell's revenue was $54.9 billion in its fiscal third quarter, up 103% year over year. Its Infrastructure Solutions Group (ISG, servers, storage and networking) brought in $42 billion of it, up 198% year over year, at a 17% operating margin. AI server revenue was $22 billion, up 291% year over year. For the fourth quarter, which runs now, Dell guides to $56.25 billion of total revenue at the midpoint and $23.5 billion from AI servers; for the full fiscal year it guides to $78 billion of AI server revenue (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/11/24/dell-dell-q3-2027-earnings-call-transcript/\">Dell call</a>). The backlog turns into revenue as racks ship, so it adds to the current quarter and the ones after. Each order is a one-time hardware sale, and no source gives a recurring revenue figure.</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: with orders arriving about 2.7 times faster than Dell can ship, the backlog grows even in a record shipping quarter, and the binding limit is parts, chiefly memory. That gives the supplier pricing power: the XTX case shows an 11–13% increase asked of a signed order, and the FT's 20–30% for GPU servers suggests similar pressure more widely. For Dell, about 5.6 quarters of queued work at the guided rate means most of calendar 2027's AI server revenue is already ordered, provided memory supply lets it ship. The risk sits with buyers who signed early, since a price set at order time can be reopened before delivery.</p>\n    </aside>\n",
+  "topics": [
+    "ai-cloud",
+    "memory",
+    "chips"
+  ],
+  "connects": [
+    {
+      "slug": "2026-11-30-why-ram-is-so-expensive-hbm-wafers",
+      "dir": "upstream",
+      "why": "A 32GB DDR5 kit rose from $110–140 to about $392 in a year; the same DRAM shortage has memory-heavy CPU servers doubling or tripling in price.",
+      "analysis": true
+    },
+    {
+      "slug": "2026-12-06-nvidia-amd-intel-qualcomm-ai-chips-compared",
+      "dir": "upstream",
+      "why": "Most of Dell's $60.2 billion in quarterly AI orders are built on Nvidia's Vera Rubin NVL72; Nvidia's data center revenue was $107.6 billion that quarter.",
+      "analysis": true
+    }
+  ]
+}
