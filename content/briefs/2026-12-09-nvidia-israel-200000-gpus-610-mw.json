@@ -1,0 +1,82 @@
+{
+  "slug": "2026-12-09-nvidia-israel-200000-gpus-610-mw",
+  "date": "2026-12-09",
+  "title": "Nvidia's 200,000 GPUs for Israel Would Draw About 610 MW, Enough to Fill Four Data Centers at the Country's 200 MW Cap",
+  "dek": "At about 220 kW per 72-GPU rack, the buildout Nvidia announced on Nov 30 needs at least four data centers built to Israel's new size limit.",
+  "card": "Four companies will deploy more than 200,000 Nvidia GPUs in Israel through 2030. If all were Rubin racks, the chips alone would draw about 610 MW, enough to fill four data centers at Israel's 200 MW cap.",
+  "why": "Nvidia and four partners plan more than 200,000 GPUs in Israel through 2030, which by our arithmetic would draw about 610 MW for the chips alone if all were Rubin systems drawing like Kyber Galaxy. Israel capped new data centers at 200 MW in October 2026, so the buildout needs at least four sites at the limit.",
+  "mins": 4,
+  "layers": [
+    "water-tower",
+    "regulation",
+    "pumping-station"
+  ],
+  "maps": [
+    [
+      "water-tower",
+      "Crusoe, Highrise AI, Nebius and SDS AI build and rent out the AI data centers"
+    ],
+    [
+      "regulation",
+      "Israel's Electricity Authority caps how big a new data center can be"
+    ],
+    [
+      "pumping-station",
+      "Nvidia supplies the Blackwell and Rubin GPUs and networking"
+    ]
+  ],
+  "mech": [
+    [
+      "NVIDIA and Partners Power Israel's AI Infrastructure Buildout",
+      "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+      "Nvidia",
+      "Nov 30, 2026"
+    ],
+    [
+      "Nvidia To Supply 200,000 GPUs For Israeli AI Factories",
+      "https://baxtel.com/news/nvidia-to-supply-200-000-gpus-for-israeli-ai-factories",
+      "Baxtel",
+      "Dec 2, 2026"
+    ],
+    [
+      "SpaceX is planning to launch $19 billion of chips into space every year",
+      "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "TechCrunch",
+      "Dec 1, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+      "Nvidia",
+      "Nov 17, 2026"
+    ],
+    [
+      "SpaceX is planning to launch $19 billion of chips into space every year",
+      "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "TechCrunch",
+      "Dec 1, 2026"
+    ],
+    [
+      "Nvidia To Supply 200,000 GPUs For Israeli AI Factories",
+      "https://baxtel.com/news/nvidia-to-supply-200-000-gpus-for-israeli-ai-factories",
+      "Baxtel",
+      "Dec 2, 2026"
+    ]
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">On Nov 30, Nvidia said four companies, Crusoe, Highrise AI, Nebius and SDS AI, will deploy more than 200,000 of its Blackwell and Rubin GPUs (graphics processors) in Israel, in AI data centers coming online in phases through 2030, and that the buildout is already underway (<a href=\"https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout\">Nvidia</a>). Nvidia gave no investment total, power figure or site list, and Baxtel reports that Israel's Electricity Authority capped new data centers at 200 megawatts (MW) in October 2026 (<a href=\"https://baxtel.com/news/nvidia-to-supply-200-000-gpus-for-israeli-ai-factories\">Baxtel</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>Count the racks, then the watts.</strong> TechCrunch reports that Kyber Galaxy, Nvidia's space version of its 72-GPU Vera Rubin NVL72, packs 72 Rubin GPUs and 36 Vera CPUs (central processors) whose chips need about 220 kilowatts (kW) (<a href=\"https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/\">TechCrunch</a>). We assume the ground NVL72's chips draw about the same. By our arithmetic, 200,000 GPUs ÷ 72 is about 2,780 such systems, and 2,780 × 220 kW is about 610 MW for the chips alone, before cooling and power conversion. That is about three times what one capped data center may hold, so the GPUs need at least four data centers built to the limit. Nvidia hasn't said how many of the 200,000 are older Blackwell parts, which draw less, so 610 MW is the figure if every GPU were a Rubin.</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>200,000+</b><span>Nvidia GPUs planned in Israel through 2030</span></div>\n      <div class=\"stat\"><b>~610 MW</b><span>chip power at Kyber Galaxy's ~220 kW per 72 GPUs, by our arithmetic</span></div>\n      <div class=\"stat\"><b>200 MW</b><span>cap on a new data center, per Baxtel</span></div>\n      <div class=\"stat\"><b>~92 MW</b><span>for SDS AI's 30,240 GPUs in 2027, by our arithmetic</span></div>\n    </div>\n    <p><strong>One partner in numbers.</strong> SDS AI, the AI arm of Israeli data center operator SDS, is adding 30,240 Rubin GPUs during 2027 and plans to reach 100,000 GPUs by 2029. Nebius holds more than 200 MW of contracted capacity in Israel (<a href=\"https://baxtel.com/news/nvidia-to-supply-200-000-gpus-for-israeli-ai-factories\">Baxtel</a>). By our arithmetic, 30,240 ÷ 72 is exactly 420 systems, or about 92 MW of chips at 220 kW each, and SDS's 100,000-GPU goal is about 1,390 systems, or about 305 MW, more than one capped site can hold. The deployments use Nvidia's Spectrum-X Ethernet (SDS AI) or Quantum-X800 InfiniBand (Nebius) networking (<a href=\"https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout\">Nvidia</a>).</p>\n\n    <h2>The opportunity</h2>\n    <p><strong>What it means for Nvidia's revenue.</strong> Nvidia's revenue was $115.8 billion in its fiscal third quarter, which ended Oct 25, 2026, up 103% year over year; data center revenue was $107.6 billion, up 110% year over year. It guides to $130 billion, plus or minus 3%, for the current quarter, which has an extra week (<a href=\"https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027\">Nvidia Q3 fiscal 2027 results</a>). TechCrunch puts a terrestrial NVL72 at about $7.8 million including memory and other parts (<a href=\"https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/\">TechCrunch</a>); the Times of Israel estimated the buildout at several billion dollars, as reported by Baxtel (<a href=\"https://baxtel.com/news/nvidia-to-supply-200-000-gpus-for-israeli-ai-factories\">Baxtel</a>). No source gives Nvidia's revenue from the deal or how much lands this quarter; the largest dated batch, SDS AI's, falls in 2027. Each sale is one-time hardware; the four partners rent out the capacity, and no source gives their rental prices.</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: at about $7.8 million per system, SDS AI's 420 systems come to about $3.3 billion in 2027, and all 2,780 would be about $21.7 billion if every GPU were a Rubin, spread over four years to 2030. That is about $5.4 billion a year, or roughly 1.3% of Nvidia's data center revenue annualized from the fiscal third quarter ($107.6 billion × 4, about $430 billion). The gap between that ceiling and \"several billion dollars\" suggests many GPUs are cheaper Blackwell parts or the estimate covers only early phases. Nebius's contracted 200-plus MW equals one capped site's worth, about 65,000 Rubin GPUs at 220 kW per 72. So the cap turns this buildout into a count of sites: at least four at the limit for the chips alone, each needing its own grid connection.</p>\n    </aside>\n",
+  "topics": [
+    "ai-cloud",
+    "chips",
+    "ai-power"
+  ],
+  "connects": [
+    {
+      "slug": "2026-12-08-nvidia-kyber-galaxy-220-kw-orbit",
+      "dir": "related",
+      "why": "Both use Kyber Galaxy's 220 kW per 72 Vera Rubin GPUs: in orbit it sets satellites per gigawatt; in Israel, data centers per 200 MW cap.",
+      "analysis": true
+    }
+  ]
+}
