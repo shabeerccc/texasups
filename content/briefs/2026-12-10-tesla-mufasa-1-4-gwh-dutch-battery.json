@@ -1,0 +1,64 @@
+{
+ "slug": "2026-12-10-tesla-mufasa-1-4-gwh-dutch-battery",
+ "date": "2026-12-10",
+ "title": "Tesla Builds a Four-Hour, 1.4 GWh Battery on a Retired Dutch Coal Plant's Grid Link",
+ "dek": "Project Mufasa's 372 Megapacks plug into a connection that already exists, while about 14,000 Dutch businesses were waiting for one at the end of 2025.",
+ "card": "Tesla is installing 372 Megapacks for a 350 MW / 1.4 GWh battery in Vlissingen, due online in 2027, reusing a former coal plant's grid connection.",
+ "why": "Tesla is building a 350 MW / 1.4 GWh battery in the Netherlands from 372 Megapacks on a former coal plant's grid connection. Tesla won't count it until it is commissioned in 2027.",
+ "mins": 4,
+ "layers": [
+  "reservoir",
+  "mains"
+ ],
+ "maps": [
+  [
+   "reservoir",
+   "A four-hour battery stores electricity and sells it back when prices are high"
+  ],
+  [
+   "mains",
+   "It reuses a coal plant's grid connection, skipping a long Dutch connection queue"
+  ]
+ ],
+ "mech": [
+  [
+   "Tesla is installing 372 Megapacks in a 1.4 GWh Dutch grid battery",
+   "https://electrek.co/2026/12/09/tesla-megapack-netherlands-mufasa-1-4-gwh-battery/",
+   "Electrek",
+   "Dec 9, 2026"
+  ],
+  [
+   "Tesla revamps the Megapack in attempt to reverse its declining storage business",
+   "https://techcrunch.com/2025/09/09/tesla-revamps-the-megapack-in-attempt-to-reverse-its-declining-storage-business/",
+   "TechCrunch",
+   "Sep 9, 2025"
+  ]
+ ],
+ "opp": [
+  [
+   "Tesla (TSLA) Q3 2026 Earnings Call Transcript",
+   "https://www.fool.com/earnings/call-transcripts/2026/10/22/tesla-tsla-q3-2026-earnings-call-transcript/",
+   "The Motley Fool",
+   "Oct 22, 2026"
+  ],
+  [
+   "Tesla is installing 372 Megapacks in a 1.4 GWh Dutch grid battery",
+   "https://electrek.co/2026/12/09/tesla-megapack-netherlands-mufasa-1-4-gwh-battery/",
+   "Electrek",
+   "Dec 9, 2026"
+  ]
+ ],
+ "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">Tesla is installing 372 Megapacks for Project Mufasa, a 350 MW / 1.4 GWh grid battery in the Dutch port of Vlissingen due online in 2027, and is acting as the full EPC (engineering, procurement and construction) contractor, Electrek reported on Dec 9 from a Tesla Megapack post (<a href=\"https://electrek.co/2026/12/09/tesla-megapack-netherlands-mufasa-1-4-gwh-battery/\">Electrek</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>Four hours of storage.</strong> Energy divided by power gives duration: by our arithmetic, 1.4 GWh ÷ 350 MW is four hours at full output. The project specified Megapack 2 XL units of roughly 3.9 MWh each, and 372 × 3.9 MWh is about 1.45 GWh (<a href=\"https://electrek.co/2026/12/09/tesla-megapack-netherlands-mufasa-1-4-gwh-battery/\">Electrek</a>).</p>\n    <p><strong>Fewer, bigger boxes next time.</strong> Megapack 3 stores around 1 MWh more than Tesla's largest earlier unit, and a Megablock of four Megapack 3 units holds 20 MWh, about 5 MWh each. In September 2025 Tesla said its Houston Megafactory would be able to make up to 50 GWh a year of them, starting in the second half of 2026 (<a href=\"https://techcrunch.com/2025/09/09/tesla-revamps-the-megapack-in-attempt-to-reverse-its-declining-storage-business/\">TechCrunch</a>). On the October call, Tesla said it had also started delivering Megapacks with its own in-house LFP (lithium iron phosphate) cells (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/10/22/tesla-tsla-q3-2026-earnings-call-transcript/\">Q3 call transcript, Motley Fool</a>). By our arithmetic, Mufasa would need about 280 Megapack 3 units (1,400 ÷ 5) instead of 372, and 1.4 GWh is about 2.8% of Houston's planned yearly output, roughly 10 days of it.</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>1.4 GWh</b><span>Mufasa's storage, from 372 Megapacks</span></div>\n      <div class=\"stat\"><b>4 hours</b><span>1.4 GWh ÷ 350 MW, by our arithmetic</span></div>\n      <div class=\"stat\"><b>~10 days</b><span>of Houston's planned 50 GWh a year, by our arithmetic</span></div>\n      <div class=\"stat\"><b>13.7 GWh</b><span>Tesla storage deployed in Q3 2026</span></div>\n    </div>\n    <p><strong>The grid link is borrowed.</strong> Mufasa connects at Borssele, on the site of a former coal power plant, and reuses that plant's grid connection; at the end of 2025 about 14,000 Dutch businesses were waiting for a new or bigger connection, according to the Dutch Chamber of Commerce as cited by Electrek (<a href=\"https://electrek.co/2026/12/09/tesla-megapack-netherlands-mufasa-1-4-gwh-battery/\">Electrek</a>).</p>\n\n    <h2>The opportunity</h2>\n    <p><strong>Current revenue.</strong> Tesla deployed 13.7 GWh of energy storage in the third quarter of 2026, its second-best quarter, and energy gross margin rose from 20.4% in the second quarter to 33.1% in the third, helped by tariff refunds and warranty cost reimbursements (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/10/22/tesla-tsla-q3-2026-earnings-call-transcript/\">Q3 call transcript, Motley Fool</a>). Energy revenue was $2.88 billion in the third quarter (<a href=\"https://electrek.co/2026/12/09/tesla-megapack-netherlands-mufasa-1-4-gwh-battery/\">Electrek</a>).</p>\n    <p><strong>When it adds up, and whether it recurs.</strong> Tesla won't count Mufasa until it is commissioned in 2027, so it adds nothing to this quarter; no source gives the month (<a href=\"https://electrek.co/2026/12/09/tesla-megapack-netherlands-mufasa-1-4-gwh-battery/\">Electrek</a>). Musk said on the October call that Tesla is \"almost sold out of all Megapacks for 2027\", and Tesla said demand is coming largely from data centers (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/10/22/tesla-tsla-q3-2026-earnings-call-transcript/\">Q3 call transcript, Motley Fool</a>). The battery sale and construction are one-time revenue for Tesla. The project itself runs fully merchant, with no long-term contract for its output (<a href=\"https://electrek.co/2026/12/09/tesla-megapack-netherlands-mufasa-1-4-gwh-battery/\">Electrek</a>). No source gives Tesla's contract value.</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: Tesla's $2.88 billion of third-quarter energy revenue over 13.7 GWh is about $210 per kWh, so Mufasa's 1.4 GWh would be worth up to roughly $290 million at that rate, and less if the quarter's revenue included anything other than storage. Annualized, the third quarter's pace is about 55 GWh a year (13.7 × 4), so Mufasa is about 2.5% of a year of Tesla's deployments. With 2027 output almost sold out, the order mainly fixes where part of next year's production goes rather than adding demand. Reusing a coal plant's existing connection is what lets a four-hour battery this size skip a queue of thousands waiting for grid access.</p>\n    </aside>\n",
+ "topics": [
+  "tesla",
+  "ai-power"
+ ],
+ "connects": [
+  {
+   "slug": "2026-12-09-ai-data-center-batteries-61-gwh-2027",
+   "dir": "same",
+   "why": "Mufasa's 1.4 GWh is about 2.5% of Tesla's roughly 55 GWh annualized storage pace, the same pace the 61 GWh AI data center forecast is measured against.",
+   "analysis": true
+  }
+ ]
+}
