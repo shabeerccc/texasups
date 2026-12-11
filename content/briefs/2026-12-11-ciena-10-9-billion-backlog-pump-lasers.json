@@ -1,0 +1,75 @@
+{
+ "slug": "2026-12-11-ciena-10-9-billion-backlog-pump-lasers",
+ "date": "2026-12-11",
+ "title": "Ciena's Optical Backlog Doubles to $10.9 Billion as Its Line Systems Take 4 to 5 Quarters to Deliver",
+ "dek": "When short supplies of pump lasers push line-system lead times past a year, AI network buyers have to order more than a year ahead, and Ciena's order book swells.",
+ "card": "Ciena ended fiscal 2026 with a $10.9 billion backlog, more than double a year earlier, while shortages of pump lasers and ceramic packaging keep lead times for its line systems at 4 to 5 quarters.",
+ "why": "Ciena ended fiscal 2026 with $10.9 billion of orders still to ship, more than double a year earlier, while shortages of pump lasers and ceramic packaging keep lead times for its line systems at 4 to 5 quarters. Ciena expects extra supply to begin contributing in the second half of fiscal 2027 and guides $8.6 billion of revenue that year.",
+ "mins": 4,
+ "layers": [
+  "mains",
+  "pumping-station"
+ ],
+ "maps": [
+  [
+   "mains",
+   "Ciena builds the optical line systems and modems that carry AI traffic between data centers"
+  ],
+  [
+   "pumping-station",
+   "Its shipments are limited by component makers: pump lasers, ceramic packaging and memory"
+  ]
+ ],
+ "mech": [
+  [
+   "Ciena Q4 Fiscal 2026 Earnings Call Transcript",
+   "https://www.fool.com/earnings/call-transcripts/2026/12/10/ciena-cien-q4-2026-earnings-call-transcript/",
+   "The Motley Fool",
+   "Dec 10, 2026"
+  ],
+  [
+   "Ciena expects supply constraints to push backlog past $10B by year's end",
+   "https://www.lightreading.com/finance/ciena-expects-supply-issues-will-push-backlog-past-10b-by-year-s-end",
+   "Light Reading",
+   "Sep 4, 2026"
+  ],
+  [
+   "Ciena on its shrinking 2023 backlog and lead-time compression",
+   "https://www.lightreading.com/optical-networking/ciena-stock-rebounds-on-cloud-demand-and-market-share-gains",
+   "Light Reading",
+   "Aug 31, 2023"
+  ]
+ ],
+ "opp": [
+  [
+   "Ciena Q4 Fiscal 2026 Earnings Call Transcript",
+   "https://www.fool.com/earnings/call-transcripts/2026/12/10/ciena-cien-q4-2026-earnings-call-transcript/",
+   "The Motley Fool",
+   "Dec 10, 2026"
+  ],
+  [
+   "Ciena expects supply constraints to push backlog past $10B by year's end",
+   "https://www.lightreading.com/finance/ciena-expects-supply-issues-will-push-backlog-past-10b-by-year-s-end",
+   "Light Reading",
+   "Sep 4, 2026"
+  ]
+ ],
+ "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">Ciena, which makes the optical equipment that carries data between distant data centers, reported on Dec 10 that it ended fiscal 2026 with $10.9 billion of backlog (orders taken but not yet shipped), more than double the level a year earlier. Its chief financial officer, Marc Graff, said \"supply remains constrained\" and that he does not expect supply and demand to balance before 2028 (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/12/10/ciena-cien-q4-2026-earnings-call-transcript/\">Q4 call transcript, Motley Fool</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>The part that runs short.</strong> Light over fiber fades with distance, so a long link needs optical amplifiers along the way. Ciena's chief strategy officer, David Rothenstein, told Light Reading in September that the first of three constrained categories is pump lasers: pump lasers go into gain blocks (the module that boosts the signal), which go into optical amplifiers, which are part of the line system. He named ceramic packaging, which carries electrical connections on the circuit board, as the second constraint and memory as the third (<a href=\"https://www.lightreading.com/finance/ciena-expects-supply-issues-will-push-backlog-past-10b-by-year-s-end\">Light Reading</a>). On the Dec 10 call, Graff said lead times for Ciena's Reconfigurable Line System (RLS, its optical line platform) still exceed a year, about four to five quarters, because of pumps and ceramic packaging (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/12/10/ciena-cien-q4-2026-earnings-call-transcript/\">Q4 call transcript, Motley Fool</a>).</p>\n    <p><strong>Why a long lead time makes a big backlog.</strong> A buyer who needs gear in a year must order a year ahead, so the order book holds roughly one lead time's worth of shipments. By our arithmetic, if all of Ciena's products shared the RLS lead time, four to five quarters of shipments at the fourth quarter's $1.8 billion revenue (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/12/10/ciena-cien-q4-2026-earnings-call-transcript/\">Q4 call transcript, Motley Fool</a>) would be $7.2 to $9.0 billion, most of the $10.9 billion backlog. In September, Rothenstein said orders grew 50% from 2024 to 2025 and another 50% from 2025 to 2026, \"[but] supply isn't coming online at that rate,\" and chief executive Gary Smith said that because of supply constraints the backlog keeps growing (<a href=\"https://www.lightreading.com/finance/ciena-expects-supply-issues-will-push-backlog-past-10b-by-year-s-end\">Light Reading</a>). Two 50% years compound to 2.25 times the 2024 order level.</p>\n    <p><strong>It has run the other way before.</strong> In August 2023, Ciena's backlog was falling, from about $4.2 billion at the start of that year toward an expected $2.7 billion by year end. Smith said easing supply had compressed lead times, so customers had less need to order in advance (<a href=\"https://www.lightreading.com/optical-networking/ciena-stock-rebounds-on-cloud-demand-and-market-share-gains\">Light Reading, 2023</a>).</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>$10.9B</b><span>backlog at the end of fiscal 2026, more than double a year earlier</span></div>\n      <div class=\"stat\"><b>4–5 quarters</b><span>lead time for Ciena's line systems</span></div>\n      <div class=\"stat\"><b>+50%, +50%</b><span>order growth, 2024 to 2025 and 2025 to 2026</span></div>\n      <div class=\"stat\"><b>Second half of 2028</b><span>when Ciena's strategy chief expects supply to catch up</span></div>\n    </div>\n    <p><strong>Buying supply years out.</strong> Ciena has signed long-term agreements with its suppliers, and for the first time with customers, running to 2029 (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/12/10/ciena-cien-q4-2026-earnings-call-transcript/\">Q4 call transcript, Motley Fool</a>). In September, Rothenstein said he expects supply to meet demand only in the second half of 2028, and warned that \"a super high backlog becomes more of a scarlet letter than a badge of honor\" because it means demand is going unserved (<a href=\"https://www.lightreading.com/finance/ciena-expects-supply-issues-will-push-backlog-past-10b-by-year-s-end\">Light Reading</a>).</p>\n\n    <h2>The opportunity</h2>\n    <p><strong>Current revenue.</strong> Ciena's revenue was $1.8 billion in fiscal Q4 2026, up 33% year over year (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/12/10/ciena-cien-q4-2026-earnings-call-transcript/\">Q4 call transcript, Motley Fool</a>), after $1.67 billion in fiscal Q3 2026, up 37% year over year (<a href=\"https://www.lightreading.com/finance/ciena-expects-supply-issues-will-push-backlog-past-10b-by-year-s-end\">Light Reading</a>). About half of Ciena's business comes directly from hyperscalers, the largest cloud companies, Smith said in September (<a href=\"https://www.lightreading.com/finance/ciena-expects-supply-issues-will-push-backlog-past-10b-by-year-s-end\">Light Reading</a>).</p>\n    <p><strong>When it adds up, and how much.</strong> Ciena guides fiscal Q1 2027 revenue of $1.85 billion, plus or minus $50 million, and fiscal 2027 revenue of about $8.6 billion, plus or minus $200 million. The extra supply from its new agreements is \"largely expected to begin contributing in the second half\" of fiscal 2027 (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/12/10/ciena-cien-q4-2026-earnings-call-transcript/\">Q4 call transcript, Motley Fool</a>). No source breaks the backlog into recurring and one-time revenue.</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: Ciena's revenue is set by how many pump lasers, ceramic packages and memory parts arrive, so the timing of new supply matters more than new orders. If Q2 comes in near the $1.85 billion Q1 guide, the first half of fiscal 2027 totals about $3.7 billion, leaving about $4.9 billion for the second half, or roughly $2.45 billion a quarter, about a third more than Q1. That step-up lines up with the extra supply that begins contributing in the second half. The $10.9 billion backlog exceeds the $8.6 billion guide even if some of it ships later, so demand is not the limit; supply is. Line systems are equipment, so most backlog dollars should book once, when each order ships. If lead times shrink in 2028 as Ciena expects, the 2023 pattern suggests customers will order less far ahead and the backlog will shrink even while shipments rise.</p>\n    </aside>\n",
+ "topics": [
+  "optics"
+ ],
+ "connects": [
+  {
+   "slug": "2026-12-06-ciena-internet2-800g-2104-km",
+   "dir": "same",
+   "why": "The 2,104 km Internet2 link needed amplifiers after each of roughly 26 spans; each amplifier holds pump lasers, the part keeping Ciena's line systems at 4–5 quarter lead times.",
+   "analysis": true
+  },
+  {
+   "slug": "2026-11-30-why-ram-is-so-expensive-hbm-wafers",
+   "dir": "upstream",
+   "why": "Ciena names memory as one of three parts limiting its shipments; HBM (stacked AI memory) taking about 3x the wafer area per gigabyte is why ordinary memory is scarce.",
+   "analysis": true
+  }
+ ]
+}
