@@ -1,0 +1,76 @@
+{
+  "slug": "2026-12-12-spacex-apollo-gpu-lease-8-28-percent",
+  "date": "2026-12-12",
+  "title": "SpaceX's Up-to-$51 Billion GPU Lease Costs 8.28%, Up to 2.9 Points More Than It Paid on June Bonds",
+  "dek": "An Apollo-managed lessor buys the chips and rents them to SpaceX for about five years, with the GPUs as collateral, while SpaceX's compute customers can leave on 90 days' notice.",
+  "card": "SpaceX closed a lease for up to $51 billion of AI chips at an average 8.28% on the financed part. Each $10 billion financed costs about $828 million a year in interest, and the leases start only as GPUs arrive in the first half of 2027.",
+  "why": "SpaceX is leasing up to $51 billion of GPUs (AI chips) for its data centers, at an average 8.28% rate on the financed part, against 5.35% to 6.65% on the $25 billion of unsecured debt it issued in June. The leases start only when the chips arrive in the first half of 2027.",
+  "mins": 4,
+  "layers": [
+    "financial-plumbing",
+    "water-tower"
+  ],
+  "maps": [
+    [
+      "financial-plumbing",
+      "A lessor managed by Apollo buys the GPUs and SpaceX pays rent on them for about five years"
+    ],
+    [
+      "water-tower",
+      "The leased chips go into SpaceX's data centers, which rent compute to other AI companies"
+    ]
+  ],
+  "mech": [
+    [
+      "SpaceX locks in $40B GPU financing deal with Apollo",
+      "https://techcrunch.com/2026/10/26/spacex-locks-in-40b-gpu-financing-deal-with-apollo/",
+      "TechCrunch",
+      "Oct 26, 2026"
+    ],
+    [
+      "Elon Musk's Tesla-SpaceX mega-merger was never going to add up",
+      "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "TechCrunch",
+      "Dec 8, 2026"
+    ],
+    [
+      "SpaceX Just Raised Another $32 Billion to Fund Its AI Build-Out",
+      "https://www.fool.com/investing/2026/11/30/spacex-just-raised-another-32-billion-to-fund-its-ai-build-out-what-bond-investors-think/",
+      "The Motley Fool",
+      "Nov 30, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "SpaceX's AI business is beating expectations",
+      "https://techcrunch.com/2026/10/20/spacexs-ai-business-is-beating-expectations/",
+      "TechCrunch",
+      "Oct 20, 2026"
+    ],
+    [
+      "SpaceX Just Raised Another $32 Billion to Fund Its AI Build-Out",
+      "https://www.fool.com/investing/2026/11/30/spacex-just-raised-another-32-billion-to-fund-its-ai-build-out-what-bond-investors-think/",
+      "The Motley Fool",
+      "Nov 30, 2026"
+    ],
+    [
+      "SpaceX locks in $40B GPU financing deal with Apollo",
+      "https://techcrunch.com/2026/10/26/spacex-locks-in-40b-gpu-financing-deal-with-apollo/",
+      "TechCrunch",
+      "Oct 26, 2026"
+    ]
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">SpaceX \"just closed a deal to lease up to $51 billion worth of chips, with the financed portion carrying a pricey, 8.28% average rate,\" TechCrunch reported on Dec 8 (<a href=\"https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/\">TechCrunch</a>). It grows a deal SpaceX first disclosed on Oct 26 as a binding commitment for roughly $40 billion of financing for AI chips and related data center equipment (<a href=\"https://techcrunch.com/2026/10/26/spacex-locks-in-40b-gpu-financing-deal-with-apollo/\">TechCrunch</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>Who owns the chips.</strong> An entity managed by Apollo Global Management, the private equity firm, buys the chips and server hardware and leases them to SpaceX. Each lease lasts about five to five and a quarter years from the day its batch of equipment is delivered, and SpaceX expects the leases to start in the first half of 2027 as the GPUs (graphics processors used for AI) arrive (<a href=\"https://techcrunch.com/2026/10/26/spacex-locks-in-40b-gpu-financing-deal-with-apollo/\">TechCrunch</a>).</p>\n    <p><strong>Why the rate is high.</strong> The Motley Fool reports a separate figure: SpaceX raised $32 billion of debt through a special-purpose vehicle (a separate company set up to hold the assets) that will lease Nvidia chips to SpaceX. That debt is backed by the value of the GPUs, keeps the borrowing off SpaceX's balance sheet, and was priced mostly at an 8.259% yield. On the day it was issued, high-grade US corporate debt yielded 5.95% on average. In June, SpaceX had issued $25 billion of unsecured debt at 5.35% to 6.65%. The Fool attributes part of the rise to a higher 10-year Treasury yield since June and the bulk to doubts about SpaceX's cash flow. Lenders also reportedly want limits on where the GPUs go: not onto SpaceX's Starmind satellites, where recovering the chips after a default would be costly or impossible (<a href=\"https://www.fool.com/investing/2026/11/30/spacex-just-raised-another-32-billion-to-fund-its-ai-build-out-what-bond-investors-think/\">Motley Fool</a>).</p>\n    <p><strong>What the gap costs.</strong> By our arithmetic, each $10 billion financed at 8.28% costs about $828 million a year in interest, against $535 million to $665 million a year at the June rates. That is $163 million to $293 million more a year per $10 billion, or 1.63 to 2.93 percentage points.</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>Up to $51B</b><span>of chips covered by the lease</span></div>\n      <div class=\"stat\"><b>8.28%</b><span>average rate on the financed portion</span></div>\n      <div class=\"stat\"><b>5.35–6.65%</b><span>rates on SpaceX's $25B of unsecured debt, June 2026</span></div>\n      <div class=\"stat\"><b>5–5.25 years</b><span>length of each lease, from delivery</span></div>\n    </div>\n\n    <h2>The opportunity</h2>\n    <p><strong>Current revenue.</strong> SpaceX reported $14.6 billion of revenue in the third quarter of 2026, of which its AI business line, called Super Intelligence, generated $7.5 billion from the Cursor coding tool, the Grok chatbot and, most importantly, renting out data center compute (<a href=\"https://techcrunch.com/2026/10/20/spacexs-ai-business-is-beating-expectations/\">TechCrunch</a>). Anthropic accounted for 34.5% of SpaceX's third-quarter revenue, and SpaceX lets compute customers cancel with 90 days' notice (<a href=\"https://www.fool.com/investing/2026/11/30/spacex-just-raised-another-32-billion-to-fund-its-ai-build-out-what-bond-investors-think/\">Motley Fool</a>).</p>\n    <p><strong>When it adds up.</strong> The leased GPUs arrive from the first half of 2027 (<a href=\"https://techcrunch.com/2026/10/26/spacex-locks-in-40b-gpu-financing-deal-with-apollo/\">TechCrunch</a>), so they cannot add revenue in the current quarter, the fourth of 2026. Elon Musk expects to add 10 gigawatts of capacity in 2027 on top of the 3 gigawatts he expects SpaceX to end 2026 with (<a href=\"https://www.fool.com/investing/2026/11/30/spacex-just-raised-another-32-billion-to-fund-its-ai-build-out-what-bond-investors-think/\">Motley Fool</a>). Chief financial officer Bret Johnsen said SpaceX is seeing \"less than one-year payback periods\" on its AI infrastructure (<a href=\"https://techcrunch.com/2026/10/26/spacex-locks-in-40b-gpu-financing-deal-with-apollo/\">TechCrunch</a>). He also forecast total revenue of $33 billion to $37 billion for the first quarter of 2027 (<a href=\"https://techcrunch.com/2026/10/20/spacexs-ai-business-is-beating-expectations/\">TechCrunch</a>). The leases start somewhere in the first half of 2027, so these GPUs could add revenue in the first or second quarter of 2027; no source says which, and no source gives the revenue these particular GPUs will earn.</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: if the CFO's payback holds, a GPU earns back its cost within a year, while 8.28% interest takes about a twelfth of that cost each year, so the rate premium is small next to the return SpaceX expects. The risk sits in the timing. The lease payments run for about five years, and no source describes an early exit, while SpaceX's own customers can cancel on 90 days' notice, and a single customer supplied about a third of last quarter's revenue. Lenders priced most of that mismatch in: the GPU-backed debt costs 1.6 to 2.9 points more than SpaceX's unsecured June debt, even though it carries collateral. The 8.259% yield on the GPU vehicle's debt sits within 0.03 points of the lease's 8.28% average rate, which is what you'd expect if the rent mostly passes the lenders' cost through to SpaceX. Revenue from these chips should be recurring rent from compute customers, starting in 2027 at the earliest.</p>\n    </aside>\n",
+  "topics": [
+    "spacex",
+    "ai-cloud"
+  ],
+  "connects": [
+    {
+      "slug": "2026-11-29-spacex-ai-segment-7-6-billion-cloud",
+      "dir": "downstream",
+      "why": "Leases arrive from 2027 to serve rentals like Google's $920 million a month, which either side can end on 90 days' notice after 2026; leases run about five years.",
+      "analysis": true
+    }
+  ]
+}
