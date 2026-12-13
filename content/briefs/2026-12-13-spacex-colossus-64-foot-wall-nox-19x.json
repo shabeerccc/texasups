@@ -1,0 +1,82 @@
+{
+  "slug": "2026-12-13-spacex-colossus-64-foot-wall-nox-19x",
+  "date": "2026-12-13",
+  "title": "SpaceX's 64-Foot Wall Targets Colossus Turbine Noise; MIT Puts Nearby NOx at 19 Times Controlled Turbines",
+  "dek": "A six-story wall around the Southaven gas plant that powers Colossus is meant to reduce noise by the end of January; it will do little for the 870 kilograms an hour of smog-forming gas an MIT study found nearby.",
+  "card": "SpaceX plans a 64-foot wall around the gas turbines that power its Colossus AI data centers after noise complaints and a lawsuit. An MIT study puts nitrogen oxide emissions near Colossus 2 at 870 kg an hour, 19 times what turbines with standard controls would release.",
+  "why": "SpaceX plans to build a 64-foot wall around the Southaven, Mississippi, gas power plant that feeds its Colossus AI data centers, aimed at noise and expected to work by the end of January. It will do little for air pollution: an MIT study found nitrogen oxides around Colossus 2 average 870 kilograms an hour, 19 times the rate expected with standard emissions controls.",
+  "mins": 4,
+  "layers": [
+    "reservoir",
+    "regulation",
+    "water-tower"
+  ],
+  "maps": [
+    [
+      "reservoir",
+      "On-site gas turbines, 69 temporary units moving to a permanent 1.2 GW plant, generate the power for Colossus"
+    ],
+    [
+      "regulation",
+      "A state removal order and a neighbors' noise lawsuit set the terms for running those turbines"
+    ],
+    [
+      "water-tower",
+      "The power feeds the Colossus data centers, part of SpaceX's AI segment ($7.6 billion of revenue in Q3 2026)"
+    ]
+  ],
+  "mech": [
+    [
+      "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints",
+      "TechCrunch",
+      "Dec 11, 2026"
+    ],
+    [
+      "SpaceX won't remove all of xAI's unpermitted turbines for another year",
+      "https://techcrunch.com/2026/07/31/spacex-wont-remove-all-of-xais-unpermitted-turbines-for-another-year/",
+      "TechCrunch",
+      "Jul 31, 2026"
+    ],
+    [
+      "SpaceX Removing Gas Turbines from Mississippi Data Center",
+      "https://broadbandbreakfast.com/spacex-removing-gas-turbines-from-mississippi-data-center/",
+      "Broadband Breakfast",
+      "Aug 3, 2026"
+    ],
+    [
+      "Trump's DOJ intervenes to keep Musk's xAI gas turbines polluting Memphis",
+      "https://electrek.co/2026/06/17/trump-doj-xai-gas-turbines-memphis-national-security/",
+      "Electrek",
+      "Jun 17, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "Starlink Reaches 13.6 Million Subscribers Globally as SpaceX Revenue Jumps 161%",
+      "https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/",
+      "Broadband Breakfast",
+      "Oct 20, 2026"
+    ],
+    [
+      "Trump's DOJ intervenes to keep Musk's xAI gas turbines polluting Memphis",
+      "https://electrek.co/2026/06/17/trump-doj-xai-gas-turbines-memphis-national-security/",
+      "Electrek",
+      "Jun 17, 2026"
+    ]
+  ],
+  "topics": [
+    "gas-turbines",
+    "ai-power",
+    "spacex"
+  ],
+  "connects": [
+    {
+      "slug": "2026-11-29-spacex-ai-segment-7-6-billion-cloud",
+      "dir": "downstream",
+      "why": "Southaven's turbines power Colossus 2, where Reflection AI rents Nvidia GB300 chips for $150 million a month, part of SpaceX's $7.6 billion third-quarter AI revenue.",
+      "analysis": true
+    }
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">SpaceX plans to build a six-story, 64-foot wall around the power plant in Southaven, Mississippi, that feeds its Colossus data centers, TechCrunch reported on Dec 11, citing Fox13 Memphis. Southaven's mayor, Darren Musselwhite, expects it to be working by the end of January. Neighbors have complained about the noise for more than a year and are suing, alleging that SpaceX has been \"subjecting residents to near-constant noise\" (<a href=\"https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints\">TechCrunch</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>What makes the noise.</strong> The Colossus data centers in South Memphis, Tennessee, run on gas turbines parked across the state line in Southaven (<a href=\"https://electrek.co/2026/06/17/trump-doj-xai-gas-turbines-memphis-national-security/\">Electrek</a>). SpaceX said in July that it was operating 69 of them, and that it is moving to a permanent 1.2-gigawatt (GW, a billion watts) gas plant. Mississippi's permit for that plant covers 41 turbines of 16.48 to 50 megawatts (MW) each; the 69 temporary units will not all be gone until July 2027 (<a href=\"https://techcrunch.com/2026/07/31/spacex-wont-remove-all-of-xais-unpermitted-turbines-for-another-year/\">TechCrunch</a>). The removal timeline is fixed in an agreed order with the Mississippi Department of Environmental Quality, and SpaceX says it is fitting the mobile turbines with emission controls that convert the pollutant into nitrogen and water (<a href=\"https://broadbandbreakfast.com/spacex-removing-gas-turbines-from-mississippi-data-center/\">Broadband Breakfast</a>).</p>\n    <p><strong>Why a taller wall.</strong> A shorter wall already runs along part of the site's border, but it does not appear to be taller than the turbines' exhaust stacks. A study in the BMJ (British Medical Journal) associates just 10 extra decibels of noise with sleep disturbance, depression, anxiety, stroke and a higher risk of type 2 diabetes (<a href=\"https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints\">TechCrunch</a>).</p>\n    <p><strong>What a wall can't stop.</strong> An MIT study found that nitrogen oxide (NOx, a smog-forming gas) emissions around Colossus 2 average 870 kilograms an hour, 19 times what gas turbines with standard emissions controls would be expected to release; the wall may help with noise but will do little to contain the air pollution (<a href=\"https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints\">TechCrunch</a>). Electrek, which counted 57 turbines in June, cited its March estimate of 1,200 to 2,000 tons of NOx a year for the Memphis-area turbines (<a href=\"https://electrek.co/2026/06/17/trump-doj-xai-gas-turbines-memphis-national-security/\">Electrek</a>).</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: a wall cuts sound by sitting in the straight line between the source and the listener, so one that is no taller than the exhaust stacks leaves the stack tops in plain view of nearby homes; 64 feet is about 19.5 meters. Exhaust gas rises and spreads past any wall, which is why the wall leaves the NOx untouched. The arithmetic on the MIT figure: 870 &divide; 19 &asymp; 46 kilograms an hour is what standard controls would allow. Held for a full year (8,760 hours), 870 kilograms an hour is about 7,600 metric tons, or about 8,400 US short tons, several times the earlier 1,200 to 2,000-ton estimate, which Electrek gives without stating the ton; the two figures come from different methods and dates. So the gap that emission controls, rather than walls, would have to close is roughly 824 kilograms an hour.</p>\n    </aside>\n\n    <h2>The opportunity</h2>\n    <p><strong>Current revenue.</strong> SpaceX's Super Intelligence segment, its AI business, brought in $7.6 billion in the third quarter of 2026, up $6.7 billion from the third quarter of 2025, mainly from cloud computing agreements. SpaceX ended September with 1.7 GW of computing capacity, expects 2.5 to 3 GW by the end of 2026, and guided to total revenue of $33 billion to $37 billion in the first quarter of 2027. Its CFO said new compute deployments \"are generating a payback of less than a year\" at current pricing (<a href=\"https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/\">Broadband Breakfast</a>). The Colossus data centers that these turbines power train and run Grok and also sell compute to Anthropic and Google (<a href=\"https://electrek.co/2026/06/17/trump-doj-xai-gas-turbines-memphis-national-security/\">Electrek</a>).</p>\n    <p><strong>When it adds up.</strong> The wall adds no revenue, one-time or recurring, in this quarter or the next; it is a cost, and no source gives its price.</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: the wall's job is to protect the power supply behind revenue SpaceX already books. $7.6 billion over the 92 days of the third quarter is about $83 million a day of AI revenue across the whole compute fleet, of which Southaven's turbines power a part. No source prices the wall, so its cost can't yet be set against that daily figure. The larger exposure is the NOx gap, which depends on the emission controls and the move to the permitted plant by July 2027.</p>\n    </aside>\n"
+}
