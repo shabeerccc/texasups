@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-13-state-of-the-pipe",
+  "date": "2026-12-13",
+  "title": "State of the pipe: Dell's AI Server Backlog Hits $132.3 Billion as Parts Shortages Cap How Fast AI Gets Built",
+  "week_label": "Week of Dec 7",
+  "dek": "Dell, Ciena and Broadcom all say supply trails demand, while Hut 8 and SpaceX put prices on connected power and leased chips and Tesla says its 2027 Megapacks are almost sold out, with much of the new revenue tied to 2027 deliveries.",
+  "thread_html": "    <p>Dell took $60.2 billion of AI server orders in its fiscal third quarter, shipped $22 billion and ended with a $132.3 billion backlog; its chief operating officer said the gap between component supply and demand \"continues to widen.\" Ciena's backlog more than doubled in a year to $10.9 billion, and lead times for its line systems run four to five quarters because pump lasers and ceramic packaging are short. Broadcom's chief executive said demand from frontier AI model customers \"continues to exceed our ability to supply\"; in September he named \"land, power and shell\" as bottlenecks.</p>\n    <p>Grid connections are short too. Hut 8 is renting about 200 MW of energized, grid-connected capacity that ran Bitcoin miners to an unnamed frontier AI developer. Tesla's 1.4 GWh Mufasa battery reuses a retired Dutch coal plant's grid connection, while about 14,000 Dutch businesses were waiting for a new or bigger one at the end of 2025. TrendForce says long US grid connection queues are pushing data centers to bring their own stored power.</p>\n    <aside class=\"analysis\"><strong>Our analysis:</strong> every stage that reported orders this week has more than it can fill, so what buyers pay for is a place in line: connected power, scarce parts and finished buildings. That is why the week's revenue dates follow deliveries: Hut 8's rent, revenue from SpaceX's leased GPUs and Ciena's extra supply all wait on hardware or buildings arriving in 2027. Across the pipe, revenue will move at the pace of the slowest part.</aside>",
+  "sections": [
+    {
+      "layer": "reservoir",
+      "html": "        <p>TrendForce expects AI data centers to take about 61 GWh of energy storage batteries in 2027, up 114% year over year, as operators move from short backup to one to four hours of stored power (<a href=\"../briefs/2026-12-09-ai-data-center-batteries-61-gwh-2027.html\">batteries brief</a>). Mufasa's 372 Megapacks deliver 350 MW for four hours and are due online in 2027; Musk said Tesla is \"almost sold out of all Megapacks for 2027,\" and Tesla said demand is coming largely from data centers (<a href=\"../briefs/2026-12-10-tesla-mufasa-1-4-gwh-dutch-battery.html\">Mufasa brief</a>). The gas turbines in Southaven, Mississippi, that power SpaceX's Colossus data centers are giving way to a permanent 1.2 GW plant, though the last of 69 temporary units won't be gone until July 2027. SpaceX plans a 64-foot wall around the plant to cut turbine noise, expected to work by the end of January, but an MIT study puts nitrogen oxide (NOx, a smog-forming gas) emissions around Colossus 2 at 870 kilograms an hour, 19 times what turbines with standard controls would be expected to release, and the wall will do little about that (<a href=\"../briefs/2026-12-13-spacex-colossus-64-foot-wall-nox-19x.html\">Colossus brief</a>).</p>"
+    },
+    {
+      "layer": "pumping-station",
+      "html": "        <p>Broadcom's AI chip revenue reached $22.3 billion in its fiscal fourth quarter of 2026, up 245% year over year, and it raised its fiscal 2027 AI chip forecast from $115 billion to $125 billion. Its chief executive puts Broadcom's chip content at $20 billion to $30 billion per gigawatt, so by the brief's arithmetic the fiscal 2027 forecast equals about 4.2 to 6.3 GW of data centers (<a href=\"../briefs/2026-12-10-broadcom-125-billion-ai-chips-4-6-gw.html\">Broadcom brief</a>). Memory is pushing server prices up: according to the Financial Times, GPU servers rose 20–30% in recent months and memory-heavy CPU servers doubled or tripled (<a href=\"../briefs/2026-12-08-dell-132-billion-ai-backlog-memory-prices.html\">Dell brief</a>). Nvidia's Kyber Galaxy, co-designed with SpaceX, fits the 72 Rubin GPUs (graphics processors) and 36 Vera CPUs (central processors) of a Vera Rubin NVL72 into a space-hardened system one-third the size, due to reach customers in 2027 (<a href=\"../briefs/2026-12-08-nvidia-kyber-galaxy-220-kw-orbit.html\">Kyber Galaxy brief</a>).</p>"
+    },
+    {
+      "layer": "mains",
+      "html": "        <p>Ciena's strategy chief said in September that orders grew 50% from 2024 to 2025 and another 50% from 2025 to 2026. Its finance chief doesn't expect supply and demand to balance before 2028, and Ciena has signed long-term agreements with suppliers, and for the first time with customers, running to 2029; it expects the extra supply to begin contributing in the second half of fiscal 2027. It guides fiscal 2027 revenue of about $8.6 billion, plus or minus $200 million (<a href=\"../briefs/2026-12-11-ciena-10-9-billion-backlog-pump-lasers.html\">Ciena brief</a>).</p>"
+    },
+    {
+      "layer": "water-tower",
+      "html": "        <p>Hut 8's lease runs 18 years for $7.2 billion, which the brief works out to about $400 million a year and about $2.0 million per MW per year. Rent starts on delivery, targeted for the second quarter of 2027, and Hut 8's affiliate American Bitcoin expects about $243.4 million for clearing the first miners off the site (<a href=\"../briefs/2026-12-07-hut-8-7-2-billion-lease-200-mw.html\">Hut 8 brief</a>). At the $23.5 billion of AI server revenue Dell guides for its fiscal fourth quarter, its backlog equals about 5.6 quarters of shipments by the brief's arithmetic, and most new orders are built on Nvidia's Vera Rubin NVL72 (<a href=\"../briefs/2026-12-08-dell-132-billion-ai-backlog-memory-prices.html\">Dell brief</a>). Nvidia and four partners plan more than 200,000 GPUs in Israel through 2030. By the brief's arithmetic, if all were Rubin systems drawing about 220 kW per 72 GPUs, the chips alone would need about 610 MW, and Israel capped new data centers at 200 MW in October 2026, so the buildout needs at least four sites at the limit (<a href=\"../briefs/2026-12-09-nvidia-israel-200000-gpus-610-mw.html\">Israel brief</a>). In orbit, TechCrunch estimates that at about 220 kW per Kyber Galaxy system, 1 GW of compute a year would take about 4,500 satellites (<a href=\"../briefs/2026-12-08-nvidia-kyber-galaxy-220-kw-orbit.html\">Kyber Galaxy brief</a>).</p>"
+    },
+    {
+      "layer": "treatment",
+      "html": "        <p>Broadcom's roadmap shows Anthropic deploying 5 GW of Google's TPU version 8i (Tensor Processing Unit, Google's AI chip) in 2027 and OpenAI 1.3 GW of its Jalapeno chip (<a href=\"../briefs/2026-12-10-broadcom-125-billion-ai-chips-4-6-gw.html\">Broadcom brief</a>). SpaceX's compute renters include Anthropic, which accounted for 34.5% of SpaceX's third-quarter revenue (<a href=\"../briefs/2026-12-12-spacex-apollo-gpu-lease-8-28-percent.html\">GPU lease brief</a>).</p>"
+    },
+    {
+      "layer": "regulation",
+      "html": "        <p>Nvidia will keep ownership of the Vera Rubin systems it supplies to regional cloud providers, excluding major US technology companies, for their working life; the clouds must disclose their end users, and Nvidia will run on-site inspections and use software to verify where each GPU is. The change follows a superseding indictment, unsealed Dec 8, alleging that three intermediaries bought about $2.5 billion of servers to resell to Megaspeed after Nvidia had put Megaspeed on a supplier hold; it charges no one at Nvidia or Megaspeed (<a href=\"../briefs/2026-12-13-nvidia-keeps-title-vera-rubin-regional-clouds.html\">Nvidia ownership brief</a>). In Mississippi, the permit for SpaceX's permanent plant covers 41 turbines of 16.48 to 50 MW each, and the timeline for removing the temporary units is fixed in an agreed order with the state's Department of Environmental Quality (<a href=\"../briefs/2026-12-13-spacex-colossus-64-foot-wall-nox-19x.html\">Colossus brief</a>).</p>"
+    },
+    {
+      "layer": "financial-plumbing",
+      "html": "        <p>SpaceX's lease of up to $51 billion of GPUs, from an entity managed by Apollo Global Management, carries an 8.28% average rate on the financed portion, against 5.35% to 6.65% on the $25 billion of unsecured debt SpaceX issued in June. Each lease runs about five to five and a quarter years from delivery, which SpaceX expects in the first half of 2027, while SpaceX lets its own compute customers cancel on 90 days' notice (<a href=\"../briefs/2026-12-12-spacex-apollo-gpu-lease-8-28-percent.html\">GPU lease brief</a>). Under Nvidia's new model, regional clouds rent the systems instead of buying them; Nvidia separately has $32 billion of commitments to neoclouds that let it share in their rental revenue, and no source gives the new rental rates (<a href=\"../briefs/2026-12-13-nvidia-keeps-title-vera-rubin-regional-clouds.html\">Nvidia ownership brief</a>). Price rises are reaching signed orders: in June, trading firm XTX took a Dell subsidiary to court after Dell asked for $62 million to $70 million on top of an agreed $549 million for 1,680 servers, an 11–13% increase by the brief's arithmetic; the case is ongoing (<a href=\"../briefs/2026-12-08-dell-132-billion-ai-backlog-memory-prices.html\">Dell brief</a>).</p>"
+    }
+  ],
+  "briefs": [
+    "2026-12-13-spacex-colossus-64-foot-wall-nox-19x",
+    "2026-12-13-nvidia-keeps-title-vera-rubin-regional-clouds",
+    "2026-12-12-spacex-apollo-gpu-lease-8-28-percent",
+    "2026-12-11-ciena-10-9-billion-backlog-pump-lasers",
+    "2026-12-10-broadcom-125-billion-ai-chips-4-6-gw",
+    "2026-12-10-tesla-mufasa-1-4-gwh-dutch-battery",
+    "2026-12-09-ai-data-center-batteries-61-gwh-2027",
+    "2026-12-09-nvidia-israel-200000-gpus-610-mw",
+    "2026-12-08-dell-132-billion-ai-backlog-memory-prices",
+    "2026-12-08-nvidia-kyber-galaxy-220-kw-orbit",
+    "2026-12-07-hut-8-7-2-billion-lease-200-mw"
+  ],
+  "take_html": ""
+}
