@@ -1,0 +1,82 @@
+{
+  "slug": "2026-12-14-spacex-grain-800-mhz-2-8x-att-fcc",
+  "date": "2026-12-14",
+  "title": "SpaceX's $8 Billion for 14 MHz Is About 2.8 Times Grain's Cash Price Per Megahertz; AT&T Asks the FCC to Look Closer",
+  "dek": "Grain paid T-Mobile $2.9 billion in cash for the 800 MHz licenses in August; SpaceX's reported $8 billion works out to about $571 million per megahertz, and AT&T says the jump plus loose build-out terms deserve a harder look.",
+  "card": "SpaceX is buying 546 licenses covering 14 MHz of 800 MHz low-band spectrum from Grain for a reported $8 billion, about 2.8 times Grain's August cash price per megahertz. AT&T asked the FCC for a closer review; SpaceX called its theory \"laughable.\"",
+  "why": "SpaceX's reported $8 billion purchase of Grain's 14 MHz of 800 MHz spectrum, the low-band layer for its planned Starlink Mobile network, is under FCC review with no ruling date. AT&T asked for a closer look at the price jump from Grain's $2.9 billion cash deal in August, and SpaceX filed a sharp rebuttal on Dec 8.",
+  "mins": 4,
+  "layers": [
+    "mains",
+    "regulation"
+  ],
+  "maps": [
+    [
+      "mains",
+      "14 MHz of paired 800 MHz low-band spectrum, the coverage layer for a hybrid satellite and ground mobile network"
+    ],
+    [
+      "regulation",
+      "The FCC must approve the license transfer in WT Docket 26-313; comments closed Dec 1 and oppositions Dec 8"
+    ]
+  ],
+  "mech": [
+    [
+      "AT&T and Ukrainian groups oppose SpaceX's Grain spectrum buy",
+      "https://www.lightreading.com/regulatory-politics/spacex-grain-spectrum-buy-under-fire-from-att-and-ukrainian-groups",
+      "Light Reading",
+      "Dec 2026"
+    ],
+    [
+      "SpaceX just fired its harshest shot yet at AT&T",
+      "https://www.teslarati.com/spacex-just-fired-its-harshest-shot-yet-at-att/",
+      "Teslarati",
+      "Dec 9, 2026"
+    ],
+    [
+      "SpaceX eyes 'major mobile carrier' status via Grain spectrum deal",
+      "https://www.lightreading.com/satellite/spacex-grain-s-lowband-spectrum-is-our-ticket-to-becoming-major-mobile-carrier-",
+      "Light Reading",
+      "Oct 2026"
+    ],
+    [
+      "AT&T to FCC: Take a Close Look at SpaceX-Grain Deal",
+      "https://broadbandbreakfast.com/at-t-to-fcc-take-a-close-look-at-spacex-grain-deal/",
+      "Broadband Breakfast",
+      "Dec 2, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "Starlink Reaches 13.6 Million Subscribers Globally as SpaceX Revenue Jumps 161%",
+      "https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/",
+      "Broadband Breakfast",
+      "Oct 20, 2026"
+    ],
+    [
+      "SpaceX just fired its harshest shot yet at AT&T",
+      "https://www.teslarati.com/spacex-just-fired-its-harshest-shot-yet-at-att/",
+      "Teslarati",
+      "Dec 9, 2026"
+    ],
+    [
+      "SpaceX's bid for Grain's lowband spectrum takes a step forward",
+      "https://www.lightreading.com/5g/spacex-s-bid-for-grain-s-lowband-spectrum-takes-a-step-forward",
+      "Light Reading",
+      "Nov 2026"
+    ]
+  ],
+  "topics": [
+    "satellite-phones",
+    "spacex"
+  ],
+  "connects": [
+    {
+      "slug": "2026-11-29-spacex-direct-to-cell-vs-carriers",
+      "dir": "same",
+      "why": "That brief counts Grain's 14 MHz of 800 MHz low-band as pending FCC approval; this one covers the review deciding whether those 14 MHz transfer to SpaceX.",
+      "analysis": true
+    }
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">SpaceX filed a sharply worded opposition at the Federal Communications Commission (FCC) on Dec 8, answering AT&amp;T's Dec 1 request for a closer look at SpaceX's purchase of Grain Management's 800 MHz licenses. SpaceX called AT&amp;T's argument a \"laughable conspiracy theory\"; Grain filed its own response the same day, saying the sale followed a competitive bidding process. The FCC has not said when it will rule (<a href=\"https://www.teslarati.com/spacex-just-fired-its-harshest-shot-yet-at-att/\">Teslarati</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>What SpaceX is buying.</strong> The deal covers 546 paired licenses in WT Docket 26-313 (<a href=\"https://www.teslarati.com/spacex-just-fired-its-harshest-shot-yet-at-att/\">Teslarati</a>), adding up to 14 MHz in the 800 MHz band, for a reported $8 billion (<a href=\"https://broadbandbreakfast.com/at-t-to-fcc-take-a-close-look-at-spacex-grain-deal/\">Broadband Breakfast</a>). Low-band spectrum like this travels long distances and can penetrate walls and rooftops, the gap it fills in SpaceX's holdings, which are led by its global 2 GHz spectrum (<a href=\"https://www.lightreading.com/satellite/spacex-grain-s-lowband-spectrum-is-our-ticket-to-becoming-major-mobile-carrier-\">Light Reading</a>).</p>\n    <p><strong>The price per megahertz.</strong> Grain bought the same 800 MHz portfolio from T-Mobile in August 2026 for $2.9 billion in cash plus Grain's 600 MHz spectrum (<a href=\"https://www.lightreading.com/satellite/spacex-grain-s-lowband-spectrum-is-our-ticket-to-becoming-major-mobile-carrier-\">Light Reading</a>); Teslarati puts that package at about $3.6 billion in cash and spectrum (<a href=\"https://www.teslarati.com/spacex-just-fired-its-harshest-shot-yet-at-att/\">Teslarati</a>). Spread over 14 MHz, $8 billion is about $571 million per megahertz, against about $207 million per megahertz for Grain's $2.9 billion of cash: a multiple of about 2.8. Against the $3.6 billion package, Grain's price is about $257 million per megahertz and the multiple is about 2.2.</p>\n    <p><strong>What AT&amp;T objects to.</strong> AT&amp;T said \"the premium, the short interval between transactions, and the flexible buildout requirements\" raise concerns that SpaceX \"used Grain as a stalking horse.\" The FCC recently changed the licenses so they can serve ground networks or satellite direct-to-device (D2D, satellite-to-phone) service, and AT&amp;T says SpaceX has committed to neither; it wants \"granular details\" on how SpaceX would meet an eight-year deadline for a ground network (<a href=\"https://www.lightreading.com/regulatory-politics/spacex-grain-spectrum-buy-under-fire-from-att-and-ukrainian-groups\">Light Reading</a>).</p>\n    <p><strong>SpaceX's answer.</strong> SpaceX said it serves more than 13 million broadband customers and more than 22 million Starlink Mobile customers and launched more than 3,100 satellites in the past year. It also dismissed a separate petition to deny from Frequency Forward and Ukrainian-American groups as repeating arguments the FCC has already rejected (<a href=\"https://www.teslarati.com/spacex-just-fired-its-harshest-shot-yet-at-att/\">Teslarati</a>). LightShed Partners analyst Walt Piecyk doubts the band will go on satellites at all, because \"lowband frequencies require massive antennas\" (<a href=\"https://www.lightreading.com/satellite/spacex-grain-s-lowband-spectrum-is-our-ticket-to-becoming-major-mobile-carrier-\">Light Reading</a>).</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: the antenna problem is wavelength. Wavelength is the speed of light divided by frequency: 300,000,000 &divide; 800,000,000 &asymp; 0.375 meters at 800 MHz, against 0.15 meters at 2 GHz. An antenna that forms the same width of beam scales with wavelength, so an 800 MHz array on a satellite would be about 2.5 times wider on each side than a 2 GHz one. The same long wavelength is what carries the signal through walls, which is why the band is worth more as a ground coverage layer than in orbit. That makes AT&amp;T's question about a ground build-out plan the central one, since that is where the band earns its premium.</p>\n    </aside>\n\n    <h2>The opportunity</h2>\n    <p><strong>Current revenue.</strong> SpaceX generated $14.6 billion of revenue in the quarter ended Sept 30, 2026, up 161% from the third quarter of 2025 (<a href=\"https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/\">Broadband Breakfast</a>).</p>\n    <p><strong>When it adds up.</strong> Not this quarter or next. The FCC has set no ruling date, and SpaceX has picked Qualcomm to supply radios for a nationwide 5G ground network, with deployment across tens of thousands of US cell sites starting in 2027 (<a href=\"https://www.teslarati.com/spacex-just-fired-its-harshest-shot-yet-at-att/\">Teslarati</a>). After final FCC approval, SpaceX says Starlink Mobile will combine its satellite-to-mobile constellation with a ground network (<a href=\"https://www.lightreading.com/5g/spacex-s-bid-for-grain-s-lowband-spectrum-takes-a-step-forward\">Light Reading</a>).</p>\n    <p><strong>How much, and whether it recurs.</strong> The $8 billion is a one-time cost; the revenue it would support is monthly mobile service. No source gives a revenue figure for the 800 MHz layer or for Starlink Mobile.</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: at the third-quarter rate, SpaceX brings in about $58 billion a year ($14.6 billion &times; 4), so the $8 billion price is about 14% of one year's revenue at that pace, paid once for an asset with no revenue until a ground network exists. Spread over the 22 million Starlink Mobile customers SpaceX cites, it is about $364 per current customer, before any spending on cell sites. The premium over Grain's price only pays back if that ground network gets built, which is the same condition AT&amp;T asked the FCC to test.</p>\n    </aside>\n"
+}
