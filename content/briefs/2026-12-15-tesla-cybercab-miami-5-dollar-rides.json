@@ -1,0 +1,71 @@
+{
+  "slug": "2026-12-15-tesla-cybercab-miami-5-dollar-rides",
+  "date": "2026-12-15",
+  "title": "Tesla Starts $5 Cybercab Rides in Miami, Taking Its Driverless Two-Seater Outside Texas With About 200 Cars",
+  "dek": "Miami is the first city outside Texas for the steering-wheel-free Cybercab, with about 200 cars in a zone grown from about 20 to 125 square miles since July.",
+  "card": "Tesla began $5 Cybercab rides in Miami on Dec 10 with about 200 cars, 100 more coming, in a zone it has grown from about 20 to 125 square miles since July.",
+  "mins": 4,
+  "layers": [
+    "tap"
+  ],
+  "maps": [
+    [
+      "tap",
+      "A driverless two-seat robotaxi selling $5 rides to the public in a second state, at 165 Wh of electricity per mile"
+    ]
+  ],
+  "mech": [
+    [
+      "Tesla Launches Cybercab Rides in Miami for Just $5",
+      "https://www.notateslaapp.com/news/5177/tesla-launches-cybercab-rides-in-miami-for-just-5",
+      "Not a Tesla App",
+      "Dec 11, 2026"
+    ],
+    [
+      "Tesla expands driverless Cybercab Robotaxi rides to Miami",
+      "https://www.teslarati.com/tesla-expands-driverless-cybercab-robotaxi-miami/",
+      "Teslarati",
+      "Dec 10, 2026"
+    ],
+    [
+      "Tesla Cybercab is the most efficient EV ever at 165 Wh/mi",
+      "https://electrek.co/2026/05/22/tesla-cybercab-most-efficient-ev-ever-165-wh-mi/",
+      "Electrek",
+      "May 22, 2026"
+    ],
+    [
+      "Tesla Cybercab rider 'held hostage by a cat' during $5-per-ride Miami launch",
+      "https://www.tomshardware.com/tech-industry/robotics/tesla-cybercab-rider-held-hostage-by-a-cat-during-usd5-per-ride-miami-launch-elon-musk-promises-improvements-are-coming-after-two-minute-standoff",
+      "Tom's Hardware",
+      "Dec 13, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "Tesla releases Q3 2026 financial results",
+      "https://electrek.co/2026/10/21/tesla-tsla-q3-2026-financial-results/",
+      "Electrek",
+      "Oct 21, 2026"
+    ],
+    [
+      "Tesla Launches Cybercab Rides in Miami for Just $5",
+      "https://www.notateslaapp.com/news/5177/tesla-launches-cybercab-rides-in-miami-for-just-5",
+      "Not a Tesla App",
+      "Dec 11, 2026"
+    ]
+  ],
+  "why": "Tesla's Cybercab, the two-seater with no steering wheel or pedals, is now selling $5 rides in Miami, its first city outside Texas, with about 200 cars and 100 more coming. Tesla told Miami first responders it plans as many as 25,000 Robotaxi rides a week there.",
+  "topics": [
+    "tesla",
+    "robots"
+  ],
+  "connects": [
+    {
+      "slug": "2026-11-28-tesla-cybercab-orders-subscription",
+      "dir": "same",
+      "why": "The $299-a-month Cybercab only runs inside Tesla's Robotaxi zones; Miami's zone grew from about 20 to 125 square miles since July, widening where owners can drive it.",
+      "analysis": true
+    }
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">Tesla started Cybercab rides in Miami at 11 a.m. on Thursday, Dec 10, making Florida the second state after Texas for its two-seat robotaxi with no steering wheel or pedals (<a href=\"https://www.teslarati.com/tesla-expands-driverless-cybercab-robotaxi-miami/\">Teslarati</a>). All rides are priced at $5 (<a href=\"https://www.tomshardware.com/tech-industry/robotics/tesla-cybercab-rider-held-hostage-by-a-cat-during-usd5-per-ride-miami-launch-elon-musk-promises-improvements-are-coming-after-two-minute-standoff\">Tom's Hardware</a>). Tesla's Robotaxi lead, Eric Earley, said at the launch that Miami has about 200 Cybercabs in its active fleet, with about 100 more being added soon (<a href=\"https://www.notateslaapp.com/news/5177/tesla-launches-cybercab-rides-in-miami-for-just-5\">Not a Tesla App</a>). A rider's video posted the next day showed a two-minute standoff with a cat in the road; Elon Musk replied that \"improvements are coming\" (<a href=\"https://www.tomshardware.com/tech-industry/robotics/tesla-cybercab-rider-held-hostage-by-a-cat-during-usd5-per-ride-miami-launch-elon-musk-promises-improvements-are-coming-after-two-minute-standoff\">Tom's Hardware</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>The zone grew before the cars arrived.</strong> Tesla launched unsupervised Robotaxi rides in Miami in July using only Model Ys in a geofence of about 20 square miles. In mid-November it nearly doubled the area to about 59 square miles, into Downtown and Brickell, and the week of the launch it more than doubled it again to about 125 square miles, across Biscayne Bay to Miami Beach (<a href=\"https://www.teslarati.com/tesla-expands-driverless-cybercab-robotaxi-miami/\">Teslarati</a>; <a href=\"https://www.notateslaapp.com/news/5177/tesla-launches-cybercab-rides-in-miami-for-just-5\">Not a Tesla App</a>). Training slides Tesla showed Miami first responders planned for up to 250 Cybercabs, 300 Model Y Robotaxis and as many as 25,000 rides a week. Tesla cleans and maintains the Cybercabs at its existing Miami service centers, adding a second overnight shift (<a href=\"https://www.notateslaapp.com/news/5177/tesla-launches-cybercab-rides-in-miami-for-just-5\">Not a Tesla App</a>).</p>\n    <p><strong>Energy is the cheap part.</strong> The Cybercab is certified at 165 watt-hours (Wh) per mile, against 240 Wh per mile for a Model 3 or Model Y. At average US electricity rates of about $0.16 per kilowatt-hour, that is about $0.026 per mile in energy, against about $0.038 for a Model 3 (<a href=\"https://electrek.co/2026/05/22/tesla-cybercab-most-efficient-ev-ever-165-wh-mi/\">Electrek</a>).</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>$5</b><span>flat Cybercab fare in Miami, from Dec 10</span></div>\n      <div class=\"stat\"><b>~200</b><span>Cybercabs in Miami's active fleet, ~100 more coming</span></div>\n      <div class=\"stat\"><b>~125 sq mi</b><span>Miami service area, up from ~20 in July</span></div>\n      <div class=\"stat\"><b>$0.026</b><span>electricity per mile at $0.16/kWh</span></div>\n    </div>\n    <aside class=\"analysis\">\n      <p>Our analysis: at $0.026 a mile, a $5 fare buys about 190 miles of electricity, so energy sets almost none of the cost of a ride; the car's time does. Tesla's slide plan of 25,000 rides a week across up to 550 vehicles (250 Cybercabs plus 300 Model Ys) works out to about 45 rides per vehicle per week, or about 6.5 a day. Doubling the zone twice before the Cybercab arrived serves that number: a bigger area means more trips each car can pick up without driving empty across town to reach them.</p>\n    </aside>\n\n    <h2>The opportunity</h2>\n    <p><strong>Current revenue.</strong> Tesla reported $28.05 billion of revenue in the third quarter of 2026, flat from the third quarter of 2025. Its services and other segment grew 33% year over year to $4.61 billion in the quarter, and its Robotaxi service reached nearly 2 million cumulative unsupervised miles by the end of the quarter (<a href=\"https://electrek.co/2026/10/21/tesla-tsla-q3-2026-financial-results/\">Electrek</a>).</p>\n    <p><strong>When it adds up.</strong> This quarter, since paid rides began Dec 10, but at an introductory price: Not a Tesla App reads the $5 fare as a promotion likely to rise, and it appears to cover only Cybercab rides, not Model Y Robotaxi rides (<a href=\"https://www.notateslaapp.com/news/5177/tesla-launches-cybercab-rides-in-miami-for-just-5\">Not a Tesla App</a>). Tesla gives no Robotaxi revenue guidance in the sources we read.</p>\n    <p><strong>How much, and whether it recurs.</strong> Fares are recurring, paid ride by ride. Earley said thousands more Cybercabs will join the Miami fleet in the coming months (<a href=\"https://www.notateslaapp.com/news/5177/tesla-launches-cybercab-rides-in-miami-for-just-5\">Not a Tesla App</a>). No source gives Miami ride counts or revenue so far.</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: if all 25,000 planned weekly rides paid $5, Miami would bring in $125,000 a week, about $6.5 million a year. Tesla's services and other segment, at $4.61 billion a quarter, runs at about $18.4 billion a year, so Miami at the launch fare would add about 0.04%. The revenue case rests on the fleet growing into the thousands and the fare rising, which makes the launch a test of rides per car per day; at launch prices it is too small to show in revenue.</p>\n    </aside>\n"
+}
