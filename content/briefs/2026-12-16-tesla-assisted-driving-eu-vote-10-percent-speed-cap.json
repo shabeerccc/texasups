@@ -1,0 +1,74 @@
+{
+  "slug": "2026-12-16-tesla-assisted-driving-eu-vote-10-percent-speed-cap",
+  "date": "2026-12-16",
+  "title": "EU Countries Clear Tesla's Driver-Assist System for All 27 States After It Cut Its Speed Margin From 50% to 10%",
+  "dek": "A Dec 15 vote lets the Dutch approval cover the whole EU; Tesla needed Germany and France to pass 65% of the population, and rollout waits for a Commission decision expected by late January.",
+  "card": "EU states voted Dec 15 to extend the Dutch approval of Tesla Assisted Driving bloc-wide. Tesla capped its speed offset at 10%, down from 50%; rollout waits on a decision expected by late January.",
+  "mins": 4,
+  "layers": [
+    "regulation",
+    "tap"
+  ],
+  "maps": [
+    [
+      "regulation",
+      "An EU type-approval vote that needed 15 of 27 states and 65% of the population"
+    ],
+    [
+      "tap",
+      "A monthly driver-assist subscription for HW4 Teslas, capped at 10% over the limit"
+    ]
+  ],
+  "mech": [
+    [
+      "Tesla wins EU-wide approval vote for Assisted Driving, formerly 'FSD'",
+      "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/",
+      "Electrek",
+      "Dec 15, 2026"
+    ],
+    [
+      "Tesla FSD Approved Across the EU, Rollout Starts in January",
+      "https://www.notateslaapp.com/news/5204/tesla-fsd-approved-across-the-eu-rollout-starts-in-january",
+      "Not a Tesla App",
+      "Dec 15, 2026"
+    ],
+    [
+      "Tesla gets green light to sell its assisted-driving software across the EU",
+      "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
+      "TechCrunch",
+      "Dec 15, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "Tesla releases Q3 2026 financial results",
+      "https://electrek.co/2026/10/21/tesla-tsla-q3-2026-financial-results/",
+      "Electrek",
+      "Oct 21, 2026"
+    ],
+    [
+      "Tesla wins EU-wide approval vote for Assisted Driving, formerly 'FSD'",
+      "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/",
+      "Electrek",
+      "Dec 15, 2026"
+    ],
+    [
+      "Tesla FSD Approved Across the EU, Rollout Starts in January",
+      "https://www.notateslaapp.com/news/5204/tesla-fsd-approved-across-the-eu-rollout-starts-in-january",
+      "Not a Tesla App",
+      "Dec 15, 2026"
+    ],
+    [
+      "Tesla gets green light to sell its assisted-driving software across the EU",
+      "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
+      "TechCrunch",
+      "Dec 15, 2026"
+    ]
+  ],
+  "why": "EU member states voted on Dec 15 to extend the Dutch approval of Tesla Assisted Driving to all 27 countries, after Tesla cut its speed offset from 50% to 10% over the limit. It is not live yet: the Commission's formal decision is expected by the end of January 2027.",
+  "topics": [
+    "tesla"
+  ],
+  "connects": [],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">On Tuesday, Dec 15, EU member states voted at the European Commission's Technical Committee on Motor Vehicles (TCMV, the bloc's vehicle-rules committee) to let the Dutch regulator RDW extend its approval of Tesla Assisted Driving, the system Tesla sells in the US as \"Full Self-Driving (Supervised)\" (FSD), to all 27 EU countries (<a href=\"https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/\">Electrek</a>). No member state voted against, according to the Commission (<a href=\"https://www.notateslaapp.com/news/5204/tesla-fsd-approved-across-the-eu-rollout-starts-in-january\">Not a Tesla App</a>). Germany's transport ministry said the decision followed \"intensive technical consultations\" with Tesla and the RDW, and that Tesla agreed to speed limits, a new name and better driver monitoring (<a href=\"https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/\">TechCrunch</a>). It is not live yet: the Commission still has to formally adopt the decision, which an EU official expects by the end of January 2027 (<a href=\"https://www.notateslaapp.com/news/5204/tesla-fsd-approved-across-the-eu-rollout-starts-in-january\">Not a Tesla App</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>The vote needed people, not just countries.</strong> A qualified majority means at least 15 of the 27 member states, together holding at least 65% of the EU's population. When Italy became the 12th country to approve the system nationally in November, the approving countries held roughly 29% of the EU's population, based on Eurostat data, so without Germany and France there was no path to 65% (<a href=\"https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/\">Electrek</a>). Germany called the \"Full Self-Driving\" name misleading in October and made a rename and a speed cap conditions of its support; France's transport minister said on Dec 4 that France would vote yes after its own road tests (<a href=\"https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/\">Electrek</a>).</p>\n    <p><strong>The speed cap is the engineering change.</strong> Tesla cut the speed offset, how far above the detected limit the system will drive, from 50% to 10% (<a href=\"https://www.notateslaapp.com/news/5204/tesla-fsd-approved-across-the-eu-rollout-starts-in-january\">Not a Tesla App</a>), and the setting resets to 0% every time the car starts (<a href=\"https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/\">Electrek</a>). On a 130 km/h motorway, a 50% offset allowed a set speed of 195 km/h; 10% allows 143 km/h, a 52 km/h drop. The European version also gives earlier inattention warnings and requires hands on the wheel above 130 km/h (<a href=\"https://www.notateslaapp.com/news/5204/tesla-fsd-approved-across-the-eu-rollout-starts-in-january\">Not a Tesla App</a>). The approval covers cars with HW4 (AI4), Tesla's current self-driving computer, and newer, so owners of older HW3 cars are left out (<a href=\"https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/\">Electrek</a>).</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>15 of 27</b><span>member states needed, holding at least 65% of EU population</span></div>\n      <div class=\"stat\"><b>~29%</b><span>EU population covered by the 12 national approvals in November</span></div>\n      <div class=\"stat\"><b>50% → 10%</b><span>maximum speed offset over the detected limit</span></div>\n      <div class=\"stat\"><b>€99</b><span>monthly price reported in Italy</span></div>\n    </div>\n    <aside class=\"analysis\">\n      <p>Our analysis: the arithmetic explains the concessions. Twelve approvals got Tesla to about 29% of the population, so the remaining 36 or more points could only come from large countries, which gave Germany and France the deciding votes and let them set the price of a yes: a new name, a 10% speed cap and tighter monitoring. The cap is the change drivers will notice, since it removes 52 km/h of headroom at a 130 km/h limit.</p>\n    </aside>\n\n    <h2>The opportunity</h2>\n    <p><strong>Current revenue.</strong> Tesla reported $28.05 billion of revenue in the third quarter of 2026, flat from the third quarter of 2025, and credited part of its automotive margin to more FSD subscription revenue. It said active FSD subscriptions reached 1.74 million, up 67%, a count that includes upfront purchases (<a href=\"https://electrek.co/2026/10/21/tesla-tsla-q3-2026-financial-results/\">Electrek</a>).</p>\n    <p><strong>When it adds up.</strong> Not this quarter. Tesla says rollout starts once the Commission publishes the approval, and formal adoption is expected by the end of January 2027 (<a href=\"https://www.notateslaapp.com/news/5204/tesla-fsd-approved-across-the-eu-rollout-starts-in-january\">Not a Tesla App</a>). Tesla gave no rollout date and no revenue guidance for it. The vote also settles the 12 national approvals: Reuters had reported that an EU \"no\" would have voided them, including Italy's (<a href=\"https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/\">Electrek</a>).</p>\n    <p><strong>How much, and whether it recurs.</strong> Recurring: the system is sold as a monthly subscription (<a href=\"https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/\">TechCrunch</a>). Tesla charges $99 a month in the US, and Italian media reported €99 a month in Italy (<a href=\"https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/\">Electrek</a>). Twelve EU countries had already approved the system on their own; the vote extends it to all 27 (<a href=\"https://www.notateslaapp.com/news/5204/tesla-fsd-approved-across-the-eu-rollout-starts-in-january\">Not a Tesla App</a>), adding owners in the other 15. No source gives a European subscriber count or forecast.</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: with formal adoption expected by the end of January 2027, the first EU-wide subscription revenue can land in the first quarter of 2027 at the earliest. At €99 a month, every 100,000 European subscribers would bring in about €30 million a quarter, against $28.05 billion of total Tesla revenue in the third quarter of 2026: a different currency, but roughly a thousandth of the total. The vote's larger effect is access, since it opens the 15 countries without a national approval, including Germany and France, to HW4 owners and keeps the existing 12 approvals in force.</p>\n    </aside>\n"
+}
