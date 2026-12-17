@@ -1,0 +1,74 @@
+{
+  "slug": "2026-12-17-us-licences-backside-power-chip-design-tools",
+  "date": "2026-12-17",
+  "title": "US Requires Licences for Backside-Power Chip Design Tools Outside Close Allies, Catching TSMC's A16, Which Promises 15–20% Less Power vs N2P",
+  "dek": "A rule in force since Dec 15 covers the design software and process recipes for chips with power wiring underneath; finished chips stay unrestricted, and Taiwan and Israel get no ally exception.",
+  "card": "Since Dec 15, US design software and process recipes for backside-power chips need a licence outside the US and close allies. Taiwan and Israel are left out, just as TSMC's A16 nears production.",
+  "mins": 4,
+  "layers": [
+    "regulation",
+    "pumping-station"
+  ],
+  "maps": [
+    [
+      "regulation",
+      "Two new export classifications, 3D007 and 3E005, reviewed case by case"
+    ],
+    [
+      "pumping-station",
+      "Backside power on TSMC A16, Intel 18A and Samsung SF2Z, and the design tools they need"
+    ]
+  ],
+  "mech": [
+    [
+      "U.S. imposes worldwide export curbs on backside power delivery EDA tools and process node recipes",
+      "https://www.tomshardware.com/tech-industry/semiconductors/u-s-imposes-worldwide-export-curbs-on-backside-power-delivery-eda-tools-and-process-node-recipes-rules-hit-intels-overseas-fabs-and-tsmc-a16-customers",
+      "Tom's Hardware",
+      "Dec 14, 2026"
+    ],
+    [
+      "TSMC Is On Track for A16 Mass Production in Late 2026 with Advanced Backside Power Delivery",
+      "https://www.trendforce.com/news/2024/11/26/news-tsmc-is-on-track-for-a16-mass-production-in-late-2026-with-advanced-backside-power-delivery/",
+      "TrendForce",
+      "Nov 26, 2024"
+    ],
+    [
+      "U.S. Backside Power Delivery Export Curbs Take Effect Dec. 15, Raising EDA Access Concerns for TSMC A16",
+      "https://www.trendforce.com/news/2026/12/15/news-u-s-backside-power-delivery-export-curbs-take-effect-dec-15-raising-eda-access-concerns-for-tsmc-a16",
+      "TrendForce",
+      "Dec 15, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "TSMC 3Q26 Net Profit Surges 68.7% to Record NT$763B; 2nm Sales Share Climbs to 8%",
+      "https://www.trendforce.com/news/2026/10/15/news-tsmc-3q26-net-profit-surges-68-7-to-record-nt763b-eps-hits-nt29-43-2nm-sales-share-climbs-to-8/",
+      "TrendForce",
+      "Oct 15, 2026"
+    ],
+    [
+      "U.S. imposes worldwide export curbs on backside power delivery EDA tools and process node recipes",
+      "https://www.tomshardware.com/tech-industry/semiconductors/u-s-imposes-worldwide-export-curbs-on-backside-power-delivery-eda-tools-and-process-node-recipes-rules-hit-intels-overseas-fabs-and-tsmc-a16-customers",
+      "Tom's Hardware",
+      "Dec 14, 2026"
+    ],
+    [
+      "U.S. Backside Power Delivery Export Curbs Take Effect Dec. 15, Raising EDA Access Concerns for TSMC A16",
+      "https://www.trendforce.com/news/2026/12/15/news-u-s-backside-power-delivery-export-curbs-take-effect-dec-15-raising-eda-access-concerns-for-tsmc-a16",
+      "TrendForce",
+      "Dec 15, 2026"
+    ],
+    [
+      "TSMC Is On Track for A16 Mass Production in Late 2026 with Advanced Backside Power Delivery",
+      "https://www.trendforce.com/news/2024/11/26/news-tsmc-is-on-track-for-a16-mass-production-in-late-2026-with-advanced-backside-power-delivery/",
+      "TrendForce",
+      "Nov 26, 2024"
+    ]
+  ],
+  "why": "Since Dec 15, US chip-design software and process recipes for backside-power chips need a licence to go anywhere outside the US and close allies, and Taiwan and Israel get no exception. The chips themselves are not restricted, but TSMC's A16, which promises 15% to 20% less power than N2P at the same frequency, depends on those tools.",
+  "topics": [
+    "chips"
+  ],
+  "connects": [],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">On Friday, Dec 11, the US Commerce Department's Bureau of Industry and Security (BIS, the US export-control agency) announced worldwide licence requirements for the software and know-how used to design and make chips with backside power delivery networks (BSPDN, power wiring moved under the transistors), effective Dec 15 (<a href=\"https://www.trendforce.com/news/2026/12/15/news-u-s-backside-power-delivery-export-curbs-take-effect-dec-15-raising-eda-access-concerns-for-tsmc-a16\">TrendForce</a>). Taiwan and Israel are not eligible for the licence exception that covers close allies, so US design-software makers such as Cadence and Synopsys will generally need a licence to ship these tools there (<a href=\"https://www.tomshardware.com/tech-industry/semiconductors/u-s-imposes-worldwide-export-curbs-on-backside-power-delivery-eda-tools-and-process-node-recipes-rules-hit-intels-overseas-fabs-and-tsmc-a16-customers\">Tom's Hardware</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>What moved to the back.</strong> A conventional chip carries power and signals through the same stack of wires above the transistors. Backside power puts the power network underneath instead. In TSMC's version, Super Power Rail, a special contact connects that back-side network to each transistor's source and drain, which keeps power wires short and their resistance low (<a href=\"https://www.trendforce.com/news/2024/11/26/news-tsmc-is-on-track-for-a16-mass-production-in-late-2026-with-advanced-backside-power-delivery/\">TrendForce</a>). TSMC's numbers for its A16 (1.6nm-class) process against N2P, its enhanced 2nm process: 8% to 10% more speed at the same voltage, 15% to 20% less power at the same frequency and transistor count, and 1.07 to 1.10 times the chip density (<a href=\"https://www.trendforce.com/news/2024/11/26/news-tsmc-is-on-track-for-a16-mass-production-in-late-2026-with-advanced-backside-power-delivery/\">TrendForce</a>). BIS itself ties the controls to those gains, citing higher logic density, better transistor performance and lower power losses (<a href=\"https://www.tomshardware.com/tech-industry/semiconductors/u-s-imposes-worldwide-export-curbs-on-backside-power-delivery-eda-tools-and-process-node-recipes-rules-hit-intels-overseas-fabs-and-tsmc-a16-customers\">Tom's Hardware</a>).</p>\n    <p><strong>Why the rule targets the design software.</strong> Moving the power wiring changes the whole design flow. Hot spots now sit beneath a layer of wires, so designers need thermal-aware placement and routing software, new IR-drop analysis (checking voltage lost along power wires), new clock-tree methods and new thermal sign-off, all in updated design tools (<a href=\"https://www.trendforce.com/news/2024/11/26/news-tsmc-is-on-track-for-a16-mass-production-in-late-2026-with-advanced-backside-power-delivery/\">TrendForce</a>). The rule creates two new export classifications: 3D007 for electronic design automation (EDA, chip-design software) made for BSPDN chips, and 3E005 for the technology to develop or produce them, explicitly including process recipes (<a href=\"https://www.tomshardware.com/tech-industry/semiconductors/u-s-imposes-worldwide-export-curbs-on-backside-power-delivery-eda-tools-and-process-node-recipes-rules-hit-intels-overseas-fabs-and-tsmc-a16-customers\">Tom's Hardware</a>). It does not cover the bonding and wafer-thinning machines used to build the back side, and it adds no restriction on finished chips just because they use backside power (<a href=\"https://www.tomshardware.com/tech-industry/semiconductors/u-s-imposes-worldwide-export-curbs-on-backside-power-delivery-eda-tools-and-process-node-recipes-rules-hit-intels-overseas-fabs-and-tsmc-a16-customers\">Tom's Hardware</a>).</p>\n    <p><strong>Where the line falls.</strong> Shipments to Country Group A:5 (which includes Japan, South Korea, India and several European countries) can use the Strategic Trade Authorization exception; Group A:6, which includes Taiwan, Israel and Singapore, cannot (<a href=\"https://www.trendforce.com/news/2026/12/15/news-u-s-backside-power-delivery-export-curbs-take-effect-dec-15-raising-eda-access-concerns-for-tsmc-a16\">TrendForce</a>). BIS will review licence applications case by case (<a href=\"https://www.tomshardware.com/tech-industry/semiconductors/u-s-imposes-worldwide-export-curbs-on-backside-power-delivery-eda-tools-and-process-node-recipes-rules-hit-intels-overseas-fabs-and-tsmc-a16-customers\">Tom's Hardware</a>). That catches US firms too: Intel could use the exception to send its backside-power process recipes to Ireland, but would generally need an individual licence to run its 18A process in Israel (<a href=\"https://www.tomshardware.com/tech-industry/semiconductors/u-s-imposes-worldwide-export-curbs-on-backside-power-delivery-eda-tools-and-process-node-recipes-rules-hit-intels-overseas-fabs-and-tsmc-a16-customers\">Tom's Hardware</a>).</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>3D007, 3E005</b><span>new export classifications for BSPDN design software and technology</span></div>\n      <div class=\"stat\"><b>15–20%</b><span>less power for A16 vs N2P at the same frequency</span></div>\n      <div class=\"stat\"><b>Dec 15</b><span>date the licence requirement took effect</span></div>\n    </div>\n    <aside class=\"analysis\">\n      <p>Our analysis: the power figure shows why Washington treats the design tools as the choke point. At the same frequency and transistor count, a block of logic that draws 100 W on N2P would draw 80 W to 85 W on A16, and getting that 15 W to 20 W back depends on the new thermal and IR-drop analysis built into the design software. A chipmaker can own the fab and still not tape out a backside-power design without that software, which is why a licence on tools reaches chips that the rule itself leaves unrestricted.</p>\n    </aside>\n\n    <h2>The opportunity</h2>\n    <p><strong>Current revenue.</strong> TSMC reported third-quarter 2026 revenue of $46.72 billion, up 41.2% year over year in US dollars. Its 2nm-class processes made up 8% of wafer revenue in the third quarter, up from 3% in the second quarter (<a href=\"https://www.trendforce.com/news/2026/10/15/news-tsmc-3q26-net-profit-surges-68-7-to-record-nt763b-eps-hits-nt29-43-2nm-sales-share-climbs-to-8/\">TrendForce</a>). No cited source gives Cadence's or Synopsys's revenue from BSPDN tools.</p>\n    <p><strong>When it adds up.</strong> TSMC said in November 2024 that it was on track to start A16 mass production by the end of 2026; none of the 2026 reports we cite confirms that start date (<a href=\"https://www.trendforce.com/news/2024/11/26/news-tsmc-is-on-track-for-a16-mass-production-in-late-2026-with-advanced-backside-power-delivery/\">TrendForce</a>). The licence requirement took effect on Dec 15, with licence applications reviewed case by case (<a href=\"https://www.tomshardware.com/tech-industry/semiconductors/u-s-imposes-worldwide-export-curbs-on-backside-power-delivery-eda-tools-and-process-node-recipes-rules-hit-intels-overseas-fabs-and-tsmc-a16-customers\">Tom's Hardware</a>). TSMC's customers rely heavily on US design tools, so access to them could become a hurdle for customers outside the US and A:5 countries even though their finished chips are not restricted (<a href=\"https://www.tomshardware.com/tech-industry/semiconductors/u-s-imposes-worldwide-export-curbs-on-backside-power-delivery-eda-tools-and-process-node-recipes-rules-hit-intels-overseas-fabs-and-tsmc-a16-customers\">Tom's Hardware</a>). Samsung, which works with Synopsys and Cadence, targets mass production of its backside-power 2nm process, SF2Z, in 2027, according to South Korea's NewsPim (<a href=\"https://www.trendforce.com/news/2026/12/15/news-u-s-backside-power-delivery-export-curbs-take-effect-dec-15-raising-eda-access-concerns-for-tsmc-a16\">TrendForce</a>).</p>\n    <p><strong>How much, and whether it recurs.</strong> No source gives a revenue figure tied to the rule, and none says whether licence costs or delays would be one-time or recurring. BIS restricts tools and know-how; wafer sales are untouched, so the rule adds no TSMC revenue this quarter or next.</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: the rule changes who carries the paperwork more than who earns the wafer revenue. TSMC's 2nm share rose from 3% to 8% of wafer revenue in a quarter, and A16 is the next step on that ramp, so any delay would show up as a slower shift of designs onto A16 from late 2026, not as lost revenue in the fourth quarter of 2026. South Korea's place in Group A:5 lets Samsung's own SF2Z development in Korea use the exception, while TSMC's A16 work in Taiwan generally needs individual licences; how much that matters depends on how much of the toolset needs a licence and how fast BIS clears applications.</p>\n    </aside>\n"
+}

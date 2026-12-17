@@ -1,0 +1,82 @@
+{
+  "slug": "2026-12-17-tesla-robotaxi-only-superchargers-120-stalls",
+  "date": "2026-12-17",
+  "title": "Tesla Opens 120 Robotaxi-Only Supercharger Stalls in Austin for a Fleet of More Than 2,000 Driverless Cars",
+  "dek": "Two fenced sites, 96 and 24 stalls, give Cybercabs that can only DC fast-charge plugs of their own; if the whole fleet charged there daily, each stall would serve about 17 cars.",
+  "card": "Tesla's first Robotaxi-only Superchargers, 96 and 24 stalls in Austin, give its 2,000-plus Texas driverless fleet dedicated plugs. The aim: the lowest cost per mile.",
+  "mins": 4,
+  "layers": [
+    "tap",
+    "mains"
+  ],
+  "maps": [
+    [
+      "tap",
+      "A driverless ride-hailing fleet of 2,000-plus cars, mostly Cybercabs"
+    ],
+    [
+      "mains",
+      "Fleet-only charging sites with their own cabinets and transformers"
+    ]
+  ],
+  "mech": [
+    [
+      "Tesla opens two Robotaxi-only Superchargers in Austin totaling 120 stalls",
+      "https://www.teslarati.com/tesla-opens-two-robotaxi-only-superchargers-austin-totaling-120-stalls/",
+      "Teslarati",
+      "Dec 14, 2026"
+    ],
+    [
+      "Tesla announces 500 kW charging as it finally delivers V4 Supercharger cabinets",
+      "https://electrek.co/2024/11/14/tesla-announces-500-kw-charging-as-it-finally-delivers-v4-supercharger-cabinets/",
+      "Electrek",
+      "Nov 14, 2024"
+    ],
+    [
+      "Tesla Files Plans for New Robotaxi Charging Station in Texas",
+      "https://www.notateslaapp.com/news/5101/tesla-files-plans-for-new-robotaxi-charging-station-in-texas",
+      "Not a Tesla App",
+      "Nov 27, 2026"
+    ],
+    [
+      "Tesla Plans Charging Hub in Austin With 80 Wireless Chargers",
+      "https://www.notateslaapp.com/news/4589/tesla-plans-charging-hub-in-austin-with-80-wireless-chargers",
+      "Not a Tesla App",
+      "Aug 18, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "Tesla releases Q3 2026 financial results",
+      "https://electrek.co/2026/10/21/tesla-tsla-q3-2026-financial-results/",
+      "Electrek",
+      "Oct 21, 2026"
+    ],
+    [
+      "Tesla opens two Robotaxi-only Superchargers in Austin totaling 120 stalls",
+      "https://www.teslarati.com/tesla-opens-two-robotaxi-only-superchargers-austin-totaling-120-stalls/",
+      "Teslarati",
+      "Dec 14, 2026"
+    ],
+    [
+      "Tesla Files Plans for New Robotaxi Charging Station in Texas",
+      "https://www.notateslaapp.com/news/5101/tesla-files-plans-for-new-robotaxi-charging-station-in-texas",
+      "Not a Tesla App",
+      "Nov 27, 2026"
+    ]
+  ],
+  "why": "Tesla now has 120 Supercharger stalls in Austin that only its Robotaxis can use, for a Texas fleet of more than 2,000 driverless cars. Most are Cybercabs, which can only DC fast-charge, and Tesla says each Robotaxi needs a daily charge.",
+  "topics": [
+    "tesla",
+    "robots"
+  ],
+  "connects": [
+    {
+      "slug": "2026-12-15-tesla-cybercab-miami-5-dollar-rides",
+      "dir": "same",
+      "why": "Both turn on Cybercab cost per mile: Miami's $5 fares rest on about $0.026 of electricity per mile, and these hubs aim to cut what delivering that charge costs.",
+      "analysis": true
+    }
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">On Monday, Dec 14, Tesla's charging team announced two private Supercharger sites in Austin reserved for its Robotaxi fleet, one with 96 stalls and one with 24, for 120 dedicated chargers fenced off from regular Tesla owners (<a href=\"https://www.teslarati.com/tesla-opens-two-robotaxi-only-superchargers-austin-totaling-120-stalls/\">Teslarati</a>). Tesla's North America charging director, Max de Zegher, said Robotaxis \"need a daily charge\" and that the hubs will run \"like a charging factory line with back-to-back sessions\" (<a href=\"https://www.teslarati.com/tesla-opens-two-robotaxi-only-superchargers-austin-totaling-120-stalls/\">Teslarati</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>The fleet is bigger than the chargers.</strong> Austin is Tesla's largest Robotaxi market, with more than 2,000 registered autonomous vehicles in Texas, including well over 1,500 Cybercabs. Cybercabs charge only by DC (direct current) fast charging through the NACS (North American Charging Standard) plug and have no onboard AC (alternating current, home-outlet) charger (<a href=\"https://www.teslarati.com/tesla-opens-two-robotaxi-only-superchargers-austin-totaling-120-stalls/\">Teslarati</a>). Until now, Tesla employees have plugged the driverless cars in by hand at public Superchargers (<a href=\"https://www.notateslaapp.com/news/5101/tesla-files-plans-for-new-robotaxi-charging-station-in-texas\">Not a Tesla App</a>).</p>\n    <p><strong>What the sites are built from.</strong> A Supercharger has two parts: the stall with the cable, and a cabinet holding the power electronics. Tesla's V4 cabinet feeds 8 posts, twice as many as the older V3 cabinet, and is rated at up to 500 kW (kilowatts) for cars; Model S, 3, X and Y charge at up to 250 kW, enough for up to 200 miles in 15 minutes (<a href=\"https://electrek.co/2024/11/14/tesla-announces-500-kw-charging-as-it-finally-delivers-v4-supercharger-cabinets/\">Electrek</a>). The filings show how Tesla wires a fleet site. Teslarati ties the 96-stall site to a filing at 405 E. St. Elmo Road (<a href=\"https://www.teslarati.com/tesla-opens-two-robotaxi-only-superchargers-austin-totaling-120-stalls/\">Teslarati</a>), whose first phase lists 12 V3.5 cabinets feeding 48 V4 posts, with transformers in the site work and a V4 cabinet in a second phase to support 80 wireless chargers (<a href=\"https://www.notateslaapp.com/news/4589/tesla-plans-charging-hub-in-austin-with-80-wireless-chargers\">Not a Tesla App</a>); and a 16-stall Robotaxi site filed at Austin's Pond Springs service center uses two V4 cabinets for its 16 posts (<a href=\"https://www.notateslaapp.com/news/5101/tesla-files-plans-for-new-robotaxi-charging-station-in-texas\">Not a Tesla App</a>).</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>120</b><span>Robotaxi-only stalls across two Austin sites (96 + 24)</span></div>\n      <div class=\"stat\"><b>2,000+</b><span>registered autonomous Teslas in Texas</span></div>\n      <div class=\"stat\"><b>8</b><span>posts per V4 cabinet, rated up to 500 kW for cars</span></div>\n    </div>\n    <aside class=\"analysis\">\n      <p>Our analysis: if every one of the 2,000-plus vehicles took its daily charge at these 120 stalls, each stall would serve about 17 cars a day, leaving no more than about 85 minutes per car, plug-in and pull-out included. That is why de Zegher talks about back-to-back sessions, and why hand-plugging at public stations does not scale. If all 120 stalls drew the 250 kW that Model S, 3, X and Y cars take, the two sites would pull 30 MW (megawatts), which is why fleet sites come with their own cabinets and transformers.</p>\n    </aside>\n\n    <h2>The opportunity</h2>\n    <p><strong>Current revenue.</strong> Tesla reported $28.05 billion of revenue in the third quarter of 2026, flat from the third quarter of 2025. Its services and other segment, which includes charging, grew 33% year over year to $4.61 billion in the quarter, and its Robotaxi service reached nearly 2 million cumulative unsupervised miles by the end of the quarter (<a href=\"https://electrek.co/2026/10/21/tesla-tsla-q3-2026-financial-results/\">Electrek</a>).</p>\n    <p><strong>When it adds up.</strong> The two Austin sites are in service now (<a href=\"https://www.teslarati.com/tesla-opens-two-robotaxi-only-superchargers-austin-totaling-120-stalls/\">Teslarati</a>), but they are a cost line: they charge Tesla's own fleet, with no paying customer at the plug, so they add no revenue this quarter or next. De Zegher framed the goal as \"the lowest cost per mile\" from \"low capex, low opex infrastructure\" (<a href=\"https://www.teslarati.com/tesla-opens-two-robotaxi-only-superchargers-austin-totaling-120-stalls/\">Teslarati</a>). More are coming: the 16-stall Pond Springs site and earlier fleet-only filings in Chandler and Mesa, Arizona (<a href=\"https://www.notateslaapp.com/news/5101/tesla-files-plans-for-new-robotaxi-charging-station-in-texas\">Not a Tesla App</a>). No source gives a cost per session or a savings figure.</p>\n    <p><strong>How much, and whether it recurs.</strong> Robotaxi fares recur ride by ride; the hubs are one-time capital spending. No source gives the cost of the two sites. Tesla guided to more than $25 billion of capital spending for 2026 and had spent $13.01 billion through the first nine months (<a href=\"https://electrek.co/2026/10/21/tesla-tsla-q3-2026-financial-results/\">Electrek</a>).</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: moving the fleet's daily charge off public stalls frees those stalls for paying drivers, whose charging counts in the $4.61 billion services and other segment, while dedicated sites let Tesla schedule 2,000-plus cars around 120 plugs of its own. The return therefore shows up as Robotaxi margin and more hours a day on the road for each car, rather than as charging revenue.</p>\n    </aside>\n"
+}

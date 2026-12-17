@@ -39,6 +39,8 @@ Stage 2 pass. These lines are leads from the owner's research, not sources.
 - 2026-12-06-sk-hynix-mars-shared-memory-pool (queue #8: SK hynix MARS)
 - 2026-12-06-ciena-internet2-800g-2104-km (queue #9: Ciena + Internet2)
 - 2026-12-06-nvidia-amd-intel-qualcomm-ai-chips-compared (queue #10: AI chip comparison)
+- 2026-12-17-us-licences-backside-power-chip-design-tools (Daily Watch: BIS backside-power export rule)
+- 2026-12-17-tesla-robotaxi-only-superchargers-120-stalls (WebSearch: Tesla Robotaxi-only Superchargers)
 
 ## Dropped
 
