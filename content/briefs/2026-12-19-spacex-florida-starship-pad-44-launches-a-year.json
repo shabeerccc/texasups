@@ -1,0 +1,82 @@
+{
+  "slug": "2026-12-19-spacex-florida-starship-pad-44-launches-a-year",
+  "date": "2026-12-19",
+  "title": "SpaceX's First Florida Starship Booster Reaches a Pad Cleared for 44 Launches a Year, Against 25 in Texas",
+  "dek": "Booster 24 is on Launch Complex 39A for its first propellant test; each Starship V3 launch is expected to carry more than 20 times a Falcon 9's Starlink downlink.",
+  "card": "Booster 24 rolled onto pad 39A on Dec 17 for Starship's first propellant test outside Texas. The FAA allows 44 launches a year there, against 25 in Texas.",
+  "mins": 3,
+  "layers": [
+    "mains",
+    "regulation"
+  ],
+  "maps": [
+    [
+      "mains",
+      "Starship launches carry Starlink V3 satellites, each launch adding more than 20 times a Falcon 9's downlink"
+    ],
+    [
+      "regulation",
+      "The FAA allows 44 Starship launches a year from 39A and 25 in Texas"
+    ]
+  ],
+  "mech": [
+    [
+      "SpaceX moves its first Florida Starship booster onto pad 39A for a historic test",
+      "https://www.teslarati.com/spacex-starship-booster-24-florida-39a/",
+      "Teslarati",
+      "Dec 17, 2026"
+    ],
+    [
+      "SpaceX targets historic rocket recovery on next Starship flight",
+      "https://www.lightreading.com/satellite/spacex-targets-historic-rocket-recovery-on-next-starship-flight",
+      "Light Reading",
+      "Dec 16, 2026"
+    ],
+    [
+      "Starship launches could delay Florida flights up to 2 hours, FAA says",
+      "https://techcrunch.com/2025/08/20/starship-launches-could-delay-florida-flights-up-to-2-hours-faa-says/",
+      "TechCrunch",
+      "Aug 20, 2025"
+    ],
+    [
+      "FAA approves Starship launches from LC-39A",
+      "https://spacenews.com/faa-approves-starship-launches-from-lc-39a/",
+      "SpaceNews",
+      "Feb 6, 2026"
+    ],
+    [
+      "Starlink Reaches 13.6 Million Subscribers Globally as SpaceX Revenue Jumps 161%",
+      "https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/",
+      "Broadband Breakfast",
+      "Oct 20, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "Starlink Reaches 13.6 Million Subscribers Globally as SpaceX Revenue Jumps 161%",
+      "https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/",
+      "Broadband Breakfast",
+      "Oct 20, 2026"
+    ],
+    [
+      "SpaceX moves its first Florida Starship booster onto pad 39A for a historic test",
+      "https://www.teslarati.com/spacex-starship-booster-24-florida-39a/",
+      "Teslarati",
+      "Dec 17, 2026"
+    ]
+  ],
+  "why": "SpaceX's first Florida Starship booster is on pad 39A, where the FAA allows up to 44 Starship launches a year against 25 in Texas. Each Starship launch of V3 satellites is expected to carry more than 20 times the downlink capacity of a Falcon 9 launch.",
+  "topics": [
+    "spacex",
+    "starlink"
+  ],
+  "connects": [
+    {
+      "slug": "2026-11-29-spacex-direct-to-cell-vs-carriers",
+      "dir": "same",
+      "why": "That brief's next phone-satellite constellation launches on Starship through 2027; pad 39A's 44-launch-a-year cap, added to Texas's 25, limits how fast it can fly.",
+      "analysis": true
+    }
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">Overnight into Dec 17, SpaceX rolled Super Heavy Booster 24 from its Gigabay hangar at Kennedy Space Center to Launch Complex 39A, setting up the first propellant-loading test of a Starship vehicle outside Texas (<a href=\"https://www.teslarati.com/spacex-starship-booster-24-florida-39a/\">Teslarati</a>). The Federal Aviation Administration (FAA, the US aviation regulator) approved Starship launches from 39A in February (<a href=\"https://spacenews.com/faa-approves-starship-launches-from-lc-39a/\">SpaceNews</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>Test the pad before the engines.</strong> Booster 24 arrived by barge on Dec 12 without its 33 Raptor 3 engines, so SpaceX can check the new pad's plumbing first, then fit the engines and run a full 33-engine static fire (a hold-down engine test) at 39A. The upper stage ships to Florida in January to be loaded with Starlink V3 (third-generation) satellites (<a href=\"https://www.teslarati.com/spacex-starship-booster-24-florida-39a/\">Teslarati</a>). Kennedy director Brian Hughes said a late-January launch is possible if SpaceX's next Texas flight goes well (<a href=\"https://www.teslarati.com/spacex-starship-booster-24-florida-39a/\">Teslarati</a>). That flight, Flight 16, has a launch window opening Sunday, Dec 20, and aims to catch both stages at the tower and deploy 24 V3 satellites, bringing the total in orbit to 76 (<a href=\"https://www.lightreading.com/satellite/spacex-targets-historic-rocket-recovery-on-next-starship-flight\">Light Reading</a>).</p>\n    <p><strong>The launch-rate ceiling.</strong> The FAA's draft environmental review for 39A analyzed up to 44 Starship launches a year (<a href=\"https://techcrunch.com/2025/08/20/starship-launches-could-delay-florida-flights-up-to-2-hours-faa-says/\">TechCrunch</a>), and the approved figure is 44 a year against 25 currently allowed in Texas (<a href=\"https://www.teslarati.com/spacex-starship-booster-24-florida-39a/\">Teslarati</a>). Each of those launches carries far more network than a Falcon 9: SpaceX says each Starship launch of V3 satellites is expected to deliver more than 20 times the downlink capacity of a current Falcon 9 launch (<a href=\"https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/\">Broadband Breakfast</a>). SpaceX stopped flying Falcon 9 Starlink missions from Florida in August (<a href=\"https://www.teslarati.com/spacex-starship-booster-24-florida-39a/\">Teslarati</a>).</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>44</b><span>Starship launches a year approved at 39A</span></div>\n      <div class=\"stat\"><b>25</b><span>Starship launches a year currently allowed in Texas</span></div>\n      <div class=\"stat\"><b>&gt;20x</b><span>downlink per Starship V3 launch vs a Falcon 9 launch</span></div>\n    </div>\n    <aside class=\"analysis\">\n      <p>Our analysis: together the two caps allow 69 Starship launches a year, 2.76 times the Texas cap alone. The bigger effect is on network capacity: at more than 20 times a Falcon 9 launch's downlink each, a full year of 44 launches from 39A would add the downlink of more than 880 Falcon 9 Starlink launches. With Falcon 9 Starlink flights from Florida stopped since August, the rate at which new Starlink capacity reaches orbit now depends on how often Starship flies from both pads.</p>\n    </aside>\n\n    <h2>The opportunity</h2>\n    <p><strong>Current revenue.</strong> SpaceX reported $14.6 billion of revenue for the quarter ended Sept 30, 2026, up 161% year over year. Its connectivity business, which includes consumer broadband and enterprise and government services, earned $5.2 billion in the quarter, up 69% year over year, and Starlink added 1.6 million consumer subscribers in the quarter to reach 13.6 million (<a href=\"https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/\">Broadband Breakfast</a>).</p>\n    <p><strong>When it adds up.</strong> Kennedy's director says a first Florida launch is possible in late January, which falls in the first quarter of 2027, if the next Texas flight goes well (<a href=\"https://www.teslarati.com/spacex-starship-booster-24-florida-39a/\">Teslarati</a>); its payload is Starlink V3 satellites (<a href=\"https://www.teslarati.com/spacex-starship-booster-24-florida-39a/\">Teslarati</a>). SpaceX guided to total revenue of $33 billion to $37 billion in the first quarter of 2027 and said it remains on track for $100 billion of annualized revenue by the end of 2026; neither figure is broken out for Starlink or the Florida pad (<a href=\"https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/\">Broadband Breakfast</a>).</p>\n    <p><strong>How much, and whether it recurs.</strong> No source ties a revenue figure to the Florida pad. The connectivity business it would feed sells Starlink service to subscribers (<a href=\"https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/\">Broadband Breakfast</a>).</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: because the payload is SpaceX's own satellites, these launches earn no launch fees, and even a late-January launch is unlikely to add meaningful revenue before the first quarter ends on March 31, since the satellites must enter service and their capacity be sold. That capacity is sold as subscription service, which recurs. At the third-quarter pace, connectivity runs at about $20.8 billion a year ($5.2 billion × 4); the 39A pad raises the ceiling on how much satellite capacity SpaceX can put up to sell, and turning that into revenue depends on Flight 16 going well and 39A reaching a steady launch rate during 2027.</p>\n    </aside>\n"
+}

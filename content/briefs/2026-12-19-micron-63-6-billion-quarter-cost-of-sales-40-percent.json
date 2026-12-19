@@ -1,0 +1,81 @@
+{
+  "slug": "2026-12-19-micron-63-6-billion-quarter-cost-of-sales-40-percent",
+  "date": "2026-12-19",
+  "title": "Micron's Quarterly Revenue Rose 366% Year Over Year to $63.6 Billion; By Our Math, Cost of Sales Rose About 40% Over the Same Year",
+  "dek": "Micron's HBM is sold out for 2027, and each HBM bit takes 3 to over 5 bits' worth of ordinary DRAM wafer, so supply grows slowly and price carries the revenue.",
+  "card": "Micron booked $63.6B in fiscal Q1 2027, up 366% year over year, and guided to $68B next quarter. By our arithmetic, its cost of sales rose only about 40% year over year.",
+  "mins": 4,
+  "layers": [
+    "pumping-station",
+    "water-tower"
+  ],
+  "maps": [
+    [
+      "pumping-station",
+      "Micron makes the DRAM, HBM and NAND that go into AI processors and servers"
+    ],
+    [
+      "water-tower",
+      "Data-center buyers have locked up Micron's 2027 HBM supply"
+    ]
+  ],
+  "mech": [
+    [
+      "Micron fiscal Q1 2027 earnings call transcript",
+      "https://www.fool.com/earnings/call-transcripts/2026/12/18/micron-mu-q1-2027-earnings-call-transcript/",
+      "The Motley Fool",
+      "Dec 18, 2026"
+    ],
+    [
+      "Micron hits an eye-watering 86.7% gross margin after a 621% jump driven by increased memory pricing",
+      "https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028",
+      "Tom's Hardware",
+      "Dec 18, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "Micron fiscal Q1 2027 earnings call transcript",
+      "https://www.fool.com/earnings/call-transcripts/2026/12/18/micron-mu-q1-2027-earnings-call-transcript/",
+      "The Motley Fool",
+      "Dec 18, 2026"
+    ],
+    [
+      "Micron hits an eye-watering 86.7% gross margin after a 621% jump driven by increased memory pricing",
+      "https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028",
+      "Tom's Hardware",
+      "Dec 18, 2026"
+    ],
+    [
+      "Micron FY2026 Revenue Surges 256% to $133.2B, Locks In 35%+ of Revenue Through 2030",
+      "https://www.trendforce.com/news/2026/10/01/news-micron-fy2026-revenue-surges-256-to-133-2b-locks-in-35-of-revenue-through-2030/",
+      "TrendForce",
+      "Oct 1, 2026"
+    ],
+    [
+      "Micron Earnings Preview: Weakening NAND Prices Challenge Management's Tight-Supply Outlook for 2027–28",
+      "https://www.trendforce.com/news/2026/12/11/news-micron-earnings-preview-weakening-nand-prices-challenge-managements-tight-supply-outlook-for-2027-28/",
+      "TrendForce",
+      "Dec 11, 2026"
+    ]
+  ],
+  "why": "Micron's fiscal first-quarter 2027 revenue rose 366% year over year to $63.6 billion, and it guided to $68 billion next quarter. Its HBM is sold out for 2027, and each HBM bit takes about 3 to over 5 bits' worth of ordinary DRAM wafer, so bit supply grows slowly and price is doing the work.",
+  "topics": [
+    "memory"
+  ],
+  "connects": [
+    {
+      "slug": "2026-11-30-why-ram-is-so-expensive-hbm-wafers",
+      "dir": "same",
+      "why": "That brief's roughly 3x wafer area per HBM gigabyte is Micron's 3:1 trade ratio, rising past 5:1 with HBM5, which helps hold industry DRAM bit growth to the low 20s.",
+      "analysis": true
+    },
+    {
+      "slug": "2026-12-08-dell-132-billion-ai-backlog-memory-prices",
+      "dir": "downstream",
+      "why": "Memory drove Dell's server price rises, doubling or tripling memory-heavy CPU servers; Micron's 86.7% fiscal Q1 gross margin is that same price on the supplier side.",
+      "analysis": true
+    }
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">On its Dec 17 earnings call, Micron reported fiscal first-quarter 2027 revenue of $63.6 billion, up 366% from $13.6 billion a year earlier (<a href=\"https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028\">Tom's Hardware</a>), above the high end of its guidance, and said it is sold out of HBM (high-bandwidth memory, stacked chips for AI processors) for calendar 2027, with pricing and volumes finalized (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/12/18/micron-mu-q1-2027-earnings-call-transcript/\">Micron fiscal Q1 2027 call, via The Motley Fool</a>). Tom's Hardware reports that Micron has also sold about half of what it can supply in 2028 (<a href=\"https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028\">Tom's Hardware</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>HBM eats wafers.</strong> Micron's \"trade ratio\" is how many bits of standard DRAM (the main working memory in computers) a wafer gives up for each bit of HBM. CEO Sanjay Mehrotra put it at about 3:1 for today's HBM3E, near 4:1 for HBM4E and over 5:1 for HBM5, and said HBM will keep slowing DRAM bit supply growth in calendar 2027 and 2028. Micron expects industry DRAM bit shipments to grow in the low-20s percent range in each of those years (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/12/18/micron-mu-q1-2027-earnings-call-transcript/\">Micron call</a>).</p>\n    <p><strong>So price did the work.</strong> In fiscal Q1, Micron's DRAM revenue rose 17% from the previous quarter to $46.5 billion: bit shipments rose by a mid-single-digit percentage and prices rose about 10%, quarter over quarter. In NAND (flash storage chips), bit shipments fell by a low-single-digit percentage while prices rose in the low 20s percent, quarter over quarter (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/12/18/micron-mu-q1-2027-earnings-call-transcript/\">Micron call</a>). Year over year, gross profit rose 621% to $55.2 billion and gross margin rose 30.7 percentage points to 86.7% (<a href=\"https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028\">Tom's Hardware</a>).</p>\n    <p><strong>New space is slow.</strong> Mehrotra named clean rooms, the dust-free halls where chips are made, as a bottleneck, and Tom's Hardware reports it takes \"several quarters\" for a new one to reach scale (<a href=\"https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028\">Tom's Hardware</a>). Micron's Idaho fab ID1 is due to produce its first wafers in mid-2027, and its first New York fab in calendar 2030 (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/12/18/micron-mu-q1-2027-earnings-call-transcript/\">Micron call</a>).</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>3:1 → 5:1</b><span>standard DRAM bits given up per HBM bit, HBM3E to HBM5</span></div>\n      <div class=\"stat\"><b>~10%</b><span>DRAM price rise in fiscal Q1, quarter over quarter</span></div>\n      <div class=\"stat\"><b>86.7%</b><span>gross margin, up 30.7 points year over year</span></div>\n      <div class=\"stat\"><b>~$8.4B</b><span>cost of sales in the quarter, by our arithmetic</span></div>\n    </div>\n    <aside class=\"analysis\">\n      <p>Our analysis: the trade ratio explains why bits stay scarce. A wafer that would make 100 units of standard DRAM makes about 33 as HBM3E and fewer than 20 as HBM5, so every step up the HBM roadmap shrinks the bits a fixed fab can ship. The margin figures show the result. Revenue of $63.6 billion minus gross profit of $55.2 billion leaves about $8.4 billion of cost of sales this quarter; a year earlier, $13.6 billion of revenue at a 56.0% gross margin (86.7% minus 30.7 points) left about $6.0 billion. Cost of sales rose about 40% year over year while revenue rose 366% year over year, so most of the gain came from a higher price per bit, as the quarter-over-quarter split also shows.</p>\n    </aside>\n\n    <h2>The opportunity</h2>\n    <p><strong>Current revenue.</strong> $63.6 billion in fiscal Q1 2027, up 17% from the previous quarter (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/12/18/micron-mu-q1-2027-earnings-call-transcript/\">Micron call</a>) and up 366% year over year (<a href=\"https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028\">Tom's Hardware</a>). For all of fiscal 2026, Micron earned $133.2 billion (<a href=\"https://www.trendforce.com/news/2026/10/01/news-micron-fy2026-revenue-surges-256-to-133-2b-locks-in-35-of-revenue-through-2030/\">TrendForce</a>).</p>\n    <p><strong>When it adds up.</strong> Micron guided fiscal Q2 revenue to a record $68 billion, plus or minus $1.5 billion, with gross margin of about 87% on the adjusted basis Micron uses on the call, the same as Q1's adjusted 87% (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/12/18/micron-mu-q1-2027-earnings-call-transcript/\">Micron call</a>). HBM prices reset on Jan 1, 2027, and Micron says 2027 pricing is significantly higher than 2026's (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/12/18/micron-mu-q1-2027-earnings-call-transcript/\">Micron call</a>). One warning sign sits in flash: the November contract price of a mainstream NAND part fell 8.0% from October to $28.20, its first monthly drop since late 2024, according to DRAMeXchange data (<a href=\"https://www.trendforce.com/news/2026/12/11/news-micron-earnings-preview-weakening-nand-prices-challenge-managements-tight-supply-outlook-for-2027-28/\">TrendForce</a>).</p>\n    <p><strong>How much, and whether it recurs.</strong> Micron had 29 strategic customer agreements (multi-year supply deals) at the end of fiscal Q1, up from 26 in September (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/12/18/micron-mu-q1-2027-earnings-call-transcript/\">Micron call</a>); in October the 26 were estimated to cover more than 35% of revenue through 2030 (<a href=\"https://www.trendforce.com/news/2026/10/01/news-micron-fy2026-revenue-surges-256-to-133-2b-locks-in-35-of-revenue-through-2030/\">TrendForce</a>). Commitments under all of its sales agreements reached $41 billion, mostly cash deposits (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/12/18/micron-mu-q1-2027-earnings-call-transcript/\">Micron call</a>). Micron is reported to plan at least $50 billion of capital spending in fiscal 2027, up more than 80% year over year (<a href=\"https://www.trendforce.com/news/2026/12/11/news-micron-earnings-preview-weakening-nand-prices-challenge-managements-tight-supply-outlook-for-2027-28/\">TrendForce</a>).</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: at the fiscal Q1 pace, Micron's revenue annualizes to about $254 billion ($63.6 billion × 4), nearly twice fiscal 2026's $133.2 billion, and the $68 billion Q2 guide would annualize to $272 billion. More than a third of revenue is contracted through 2030, so much of that recurs, but with bits growing in the low 20s a year, future growth rests on price. HBM's 2027 prices are already fixed, so the falling NAND contract price is the first place that turn could show.</p>\n    </aside>\n"
+}

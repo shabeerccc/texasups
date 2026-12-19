@@ -41,6 +41,8 @@ Stage 2 pass. These lines are leads from the owner's research, not sources.
 - 2026-12-06-nvidia-amd-intel-qualcomm-ai-chips-compared (queue #10: AI chip comparison)
 - 2026-12-17-us-licences-backside-power-chip-design-tools (Daily Watch: BIS backside-power export rule)
 - 2026-12-17-tesla-robotaxi-only-superchargers-120-stalls (WebSearch: Tesla Robotaxi-only Superchargers)
+- 2026-12-19-micron-63-6-billion-quarter-cost-of-sales-40-percent (Daily Watch: Micron fiscal Q1 2027 results)
+- 2026-12-19-spacex-florida-starship-pad-44-launches-a-year (Daily Watch: first Florida Starship booster on pad 39A)
 
 ## Dropped
 
