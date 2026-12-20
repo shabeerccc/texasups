@@ -1,0 +1,59 @@
+{
+  "slug": "2026-12-20-starship-flight-16-24-satellites-booster-propellant",
+  "date": "2026-12-20",
+  "title": "SpaceX Cuts Starship Flight 16 to 24 Starlink Satellites After Flight 15's Booster Ran Low on Propellant",
+  "dek": "Main-engine cutoff moves one second earlier after Flight 15's booster ran low on propellant; the lighter load gives up about 2 terabits of designed capacity.",
+  "card": "SpaceX moved Flight 16's engine cutoff one second earlier and cut the load to 24 V3 satellites after Flight 15's booster ran low on propellant on its way back.",
+  "mins": 3,
+  "layers": [
+    "mains"
+  ],
+  "maps": [
+    [
+      "mains",
+      "Starship carries Starlink V3 satellites, each designed to add about 1 terabit of capacity"
+    ]
+  ],
+  "mech": [
+    [
+      "SpaceX confirms Starship Flight 16 launch date and double catch attempt",
+      "https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date-double-catch-attempt/",
+      "Teslarati",
+      "Dec 17, 2026"
+    ],
+    [
+      "SpaceX targets historic rocket recovery on next Starship flight",
+      "https://www.lightreading.com/satellite/spacex-targets-historic-rocket-recovery-on-next-starship-flight",
+      "Light Reading",
+      "Dec 16, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "Starlink Reaches 13.6 Million Subscribers Globally as SpaceX Revenue Jumps 161%",
+      "https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/",
+      "Broadband Breakfast",
+      "Oct 20, 2026"
+    ],
+    [
+      "SpaceX confirms Starship Flight 16 launch date and double catch attempt",
+      "https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date-double-catch-attempt/",
+      "Teslarati",
+      "Dec 17, 2026"
+    ]
+  ],
+  "why": "After Flight 15's booster ran low on propellant and diverted offshore, SpaceX moved Flight 16's engine cutoff one second earlier and cut its load to 24 Starlink V3 satellites, two fewer. Each is designed to add about 1 terabit of capacity, so the flight gives up about 2 terabits.",
+  "topics": [
+    "spacex",
+    "starlink"
+  ],
+  "connects": [
+    {
+      "slug": "2026-12-19-spacex-florida-starship-pad-44-launches-a-year",
+      "dir": "same",
+      "why": "Launches per year times satellites per launch sets V3 capacity growth: that brief's caps allow 44 Florida and 25 Texas launches yearly; this Texas flight carries 24, down from 26.",
+      "analysis": true
+    }
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">SpaceX has a 75-minute launch window opening at 3 p.m. Central time on Sunday, Dec 20, for Starship Flight 16, pending regulatory approval, with backups on Dec 21 and 22 (<a href=\"https://www.lightreading.com/satellite/spacex-targets-historic-rocket-recovery-on-next-starship-flight\">Light Reading</a>). It will try to catch both the Super Heavy booster and the Ship upper stage at the Texas launch tower, and it is flying 24 Starlink V3 (third-generation) satellites, two fewer than on each of the previous two flights (<a href=\"https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date-double-catch-attempt/\">Teslarati</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>What went wrong on Flight 15.</strong> In November, Flight 15 caught the Ship at the tower for the first time, but the booster's boostback burn (the engine firing that reverses its path after stage separation so it can fly back to the pad) ended early because of low propellant. That triggered an automated abort and a diversion to an offshore landing (<a href=\"https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date-double-catch-attempt/\">Teslarati</a>), in the Gulf of Mexico (<a href=\"https://www.lightreading.com/satellite/spacex-targets-historic-rocket-recovery-on-next-starship-flight\">Light Reading</a>). No V3 booster has yet been caught at the pad; earlier V1 boosters were caught three times (<a href=\"https://www.lightreading.com/satellite/spacex-targets-historic-rocket-recovery-on-next-starship-flight\">Light Reading</a>).</p>\n    <p><strong>Two changes, both about propellant.</strong> SpaceX moved main-engine cutoff on the climb one second earlier, to about T+2:18, and raised the propellant held in reserve for the boostback and landing burns (<a href=\"https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date-double-catch-attempt/\">Teslarati</a>). Elon Musk said on X in November that the fix was to adjust engine cutoff by one second (<a href=\"https://www.lightreading.com/satellite/spacex-targets-historic-rocket-recovery-on-next-starship-flight\">Light Reading</a>). Light Reading calls the two-satellite cut an apparent fix for Flight 15's problem, and reports that Ars Technica expects the lighter payload to add to the booster's reserve (<a href=\"https://www.lightreading.com/satellite/spacex-targets-historic-rocket-recovery-on-next-starship-flight\">Light Reading</a>). Booster 23 is due back in the tower's arms about six and a half minutes after liftoff, and Ship 43 about 22 hours and 32 minutes after launch, the ship only if controllers confirm its reentry and landing systems are healthy (<a href=\"https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date-double-catch-attempt/\">Teslarati</a>).</p>\n    <p><strong>What the lighter load costs.</strong> Each V3 satellite is designed to add about 1 terabit of capacity to the constellation (<a href=\"https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date-double-catch-attempt/\">Teslarati</a>). Twenty-four satellites carry about 24 terabits against 26 for the 26-satellite loads on the two flights before, so this flight gives up about 2 terabits, or 7.7% of its capacity. Three of the 24 carry cameras to image the ship's heat shield in orbit (<a href=\"https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date-double-catch-attempt/\">Teslarati</a>). If all 24 deploy, Starlink will have 76 V3 satellites in orbit (<a href=\"https://www.lightreading.com/satellite/spacex-targets-historic-rocket-recovery-on-next-starship-flight\">Light Reading</a>). SpaceX President Gwynne Shotwell has said a \"few hundred\" V3 satellites are needed before customers \"really feel the impact\" on speeds (<a href=\"https://www.lightreading.com/satellite/spacex-targets-historic-rocket-recovery-on-next-starship-flight\">Light Reading</a>).</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>1 s</b><span>earlier main-engine cutoff, at about T+2:18</span></div>\n      <div class=\"stat\"><b>24</b><span>V3 satellites, two fewer than the previous two flights</span></div>\n      <div class=\"stat\"><b>~2 Tb</b><span>of designed capacity left on the ground</span></div>\n    </div>\n    <aside class=\"analysis\">\n      <p>Our analysis: SpaceX is spending payload to buy booster margin. A booster that shuts its engines a second sooner on the way up carries that second's propellant into the boostback, and a reusable booster is worth far more to the launch rate than two satellites. The \"few hundred\" figure sets the scale: taking 300 as an example, getting from 76 to 300 takes about 9.3 flights at 24 satellites each and about 8.6 at 26, so the trade costs roughly one extra flight if it becomes the norm, and less if catching the booster lets it fly again sooner.</p>\n    </aside>\n\n    <h2>The opportunity</h2>\n    <p><strong>Current revenue.</strong> SpaceX reported $14.6 billion of revenue for the quarter ended Sept 30, 2026, up 161% year over year. Its connectivity business, which includes consumer broadband and enterprise and government services, generated $5.2 billion of revenue in the quarter, up 69% year over year, and Starlink reached 13.6 million consumer subscribers (<a href=\"https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/\">Broadband Breakfast</a>). SpaceX says each Starship launch of V3 satellites is expected to deliver more than 20 times the downlink capacity of a current Falcon 9 launch (<a href=\"https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/\">Broadband Breakfast</a>).</p>\n    <p><strong>When it adds up.</strong> No source ties revenue to Flight 16. SpaceX guided to total revenue of $33 billion to $37 billion for the first quarter of 2027; the report gives no split by business (<a href=\"https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/\">Broadband Breakfast</a>).</p>\n    <p><strong>How much, and whether it recurs.</strong> No source gives a figure for this flight. The satellites are SpaceX's own, and the connectivity business they feed sells Starlink service to subscribers (<a href=\"https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/\">Broadband Breakfast</a>).</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: a Dec 20 launch of SpaceX's own satellites earns no launch fee, and its 24 terabits must enter service before they can be sold, so it adds nothing to fourth-quarter revenue and little in the first quarter of 2027. The capacity is sold as subscription service, which recurs; at the third-quarter pace, connectivity runs at about $20.8 billion a year ($5.2 billion × 4). A caught booster is a reused booster, which lowers the cost of every later V3 launch, so Flight 16's payoff is mainly lower cost per later launch, with any revenue from 2027 onward.</p>\n    </aside>\n"
+}
