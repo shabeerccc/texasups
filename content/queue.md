@@ -43,6 +43,7 @@ Stage 2 pass. These lines are leads from the owner's research, not sources.
 - 2026-12-17-tesla-robotaxi-only-superchargers-120-stalls (WebSearch: Tesla Robotaxi-only Superchargers)
 - 2026-12-19-micron-63-6-billion-quarter-cost-of-sales-40-percent (Daily Watch: Micron fiscal Q1 2027 results)
 - 2026-12-19-spacex-florida-starship-pad-44-launches-a-year (Daily Watch: first Florida Starship booster on pad 39A)
+- 2026-12-21-huawei-2-million-ai-chips-800000-hbm (WebSearch: Huawei asks customers to bring their own HBM)
 
 ## Dropped
 
@@ -52,3 +53,4 @@ Stage 2 pass. These lines are leads from the owner's research, not sources.
 - Tesla–SpaceX merger committees; JPMorgan S&P 500 note (investment framing)
 - Starshield speed cap in Ukraine (military topic, partisan sourcing)
 - From the AI Hardware Supply Chain PDF: ETF list, analyst targets, six-stock comparison, hedge-fund flows, P/E and earnings guidance (investment content, banned)
+- Tesla Austin R&D chip fab projected at $8B (Dec 19): failed Stage 2 twice on source attribution; the Governor's release and other outlets weren't reachable to spread sourcing
