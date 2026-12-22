@@ -1,0 +1,105 @@
+{
+  "slug": "2026-12-22-louisiana-meta-hyperion-seven-gas-plants-5278-mw",
+  "date": "2026-12-22",
+  "title": "Louisiana Approves Seven More Gas Plants for Meta, Bringing One Data Center Campus to 7,540 MW",
+  "dek": "At full output the ten plants would burn at least 1 billion cubic feet of gas a day, by our arithmetic. Entergy says Meta pays the full cost of the seven new ones, under a 20-year agreement.",
+  "card": "State regulators voted 4-1 for seven more gas plants for Meta's Hyperion data center. All ten would burn at least 1 billion cubic feet of gas a day at full output, by our arithmetic.",
+  "mins": 4,
+  "layers": [
+    "reservoir",
+    "water-tower",
+    "regulation"
+  ],
+  "maps": [
+    [
+      "reservoir",
+      "Seven new gas plants and three battery installations built to supply one customer"
+    ],
+    [
+      "water-tower",
+      "Meta's Hyperion campus in Richland Parish, planned at 5 GW of computing"
+    ],
+    [
+      "regulation",
+      "The Louisiana Public Service Commission's 4-1 vote"
+    ]
+  ],
+  "mech": [
+    [
+      "Louisiana Approves Seven Generation Units for Meta Data Center Expansion",
+      "https://broadbandbreakfast.com/louisiana-approves-seven-generation-units-for-meta-data-center-expansion/",
+      "Broadband Breakfast",
+      "Dec 21, 2026"
+    ],
+    [
+      "Louisiana PSC Approves 5,278MW Of Gas Plants For Meta's Hyperion Campus",
+      "https://baxtel.com/news/louisiana-psc-approves-5-278mw-of-gas-plants-for-meta-s-hyperion-campus",
+      "Baxtel",
+      "Dec 17, 2026"
+    ],
+    [
+      "Louisiana PSC Approves $16B Power Plan For Meta's Hyperion Data Center",
+      "https://baxtel.com/news/louisiana-psc-approves-16b-power-plan-for-meta-s-hyperion-data-center",
+      "Baxtel",
+      "Dec 17, 2026"
+    ],
+    [
+      "Meta to fund seven new natural gas power plants to fuel AI data centers",
+      "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-will-fund-seven-new-gas-plants-to-power-its-7gw-louisiana-data-center",
+      "Tom's Hardware",
+      "Mar 28, 2026"
+    ],
+    [
+      "7HA gas turbine (product page)",
+      "https://www.gevernova.com/gas-power/products/gas-turbines/7ha",
+      "GE Vernova",
+      "accessed Dec 22, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "Meta wants to pay for its broad AI buildout with a newly created class of stock",
+      "https://techcrunch.com/2026/10/21/meta-wants-to-pay-for-its-broad-ai-buildout-with-a-newly-created-class-of-stock/",
+      "TechCrunch",
+      "Oct 21, 2026"
+    ],
+    [
+      "Cracks are emerging in the AI spending boom",
+      "https://techcrunch.com/2026/10/30/cracks-are-emerging-in-the-ai-spending-boom/",
+      "TechCrunch",
+      "Oct 30, 2026"
+    ],
+    [
+      "Louisiana PSC Approves 5,278MW Of Gas Plants For Meta's Hyperion Campus",
+      "https://baxtel.com/news/louisiana-psc-approves-5-278mw-of-gas-plants-for-meta-s-hyperion-campus",
+      "Baxtel",
+      "Dec 17, 2026"
+    ],
+    [
+      "Louisiana PSC Approves $16B Power Plan For Meta's Hyperion Data Center",
+      "https://baxtel.com/news/louisiana-psc-approves-16b-power-plan-for-meta-s-hyperion-data-center",
+      "Baxtel",
+      "Dec 17, 2026"
+    ],
+    [
+      "Meta to fund seven new natural gas power plants to fuel AI data centers",
+      "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-will-fund-seven-new-gas-plants-to-power-its-7gw-louisiana-data-center",
+      "Tom's Hardware",
+      "Mar 28, 2026"
+    ]
+  ],
+  "why": "Louisiana has cleared seven more gas plants, 5,278 MW in all, to power one Meta data center campus. Entergy says Meta pays the full cost, under a 20-year agreement; opponents question the long-term risk to other customers.",
+  "topics": [
+    "ai-power",
+    "gas-turbines"
+  ],
+  "connects": [
+    {
+      "slug": "2026-12-01-gas-turbines-sold-out-through-2030",
+      "dir": "related",
+      "why": "Hyperion's ten plants total 7.5 GW, steam turbines included, and need large gas turbines; GE Vernova builds about 20 GW a year and is mostly sold out through 2030.",
+      "analysis": true
+    }
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">On Dec 16, Louisiana's Public Service Commission voted 4-1 to let the utility Entergy Louisiana build seven more gas power plants for Meta's Hyperion data center (<a href=\"https://baxtel.com/news/louisiana-psc-approves-5-278mw-of-gas-plants-for-meta-s-hyperion-campus\">Baxtel</a>). The Richland Parish project also gets three battery installations, and approval doesn't mean any of the new capacity is running yet (<a href=\"https://broadbandbreakfast.com/louisiana-approves-seven-generation-units-for-meta-data-center-expansion/\">Broadband Breakfast</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>Ten plants for one campus.</strong> Filings put the seven new combined-cycle units at 5,278 MW (megawatts). Three plants approved in August 2025 add 2,262 MW, for about 7,540 MW in total (<a href=\"https://baxtel.com/news/louisiana-psc-approves-5-278mw-of-gas-plants-for-meta-s-hyperion-campus\">Baxtel</a>). In March, Tom's Hardware reported the ten-plant plan as delivering more than 7 GW (gigawatts, 1,000 MW each) (<a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-will-fund-seven-new-gas-plants-to-power-its-7gw-louisiana-data-center\">Tom's Hardware</a>). About 5 GW of the campus's draw will go to computing and the rest to wider campus operations, a Meta spokesperson said in March (<a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-will-fund-seven-new-gas-plants-to-power-its-7gw-louisiana-data-center\">Tom's Hardware</a>).</p>\n    <p><strong>How gas becomes power here.</strong> The seven units are combined-cycle plants: a gas turbine makes electricity, then its hot exhaust boils water to drive a steam turbine. GE Vernova rates its large 7HA turbine at 64% efficiency in that setup (<a href=\"https://www.gevernova.com/gas-power/products/gas-turbines/7ha\">GE Vernova</a>), so even a top machine loses 36% of the fuel's energy as heat. The coverage we opened doesn't say whose turbines Entergy will use.</p>\n    <p><strong>Some of the power has to travel.</strong> Four of the new plants are planned in Richland Parish and three in Pointe Coupee Parish, with new lines carrying power to Richland Parish (<a href=\"https://baxtel.com/news/louisiana-psc-approves-16b-power-plan-for-meta-s-hyperion-data-center\">Baxtel</a>). Meta is paying for 240 miles of transmission lines linking south Louisiana to north Louisiana and Arkansas (<a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-will-fund-seven-new-gas-plants-to-power-its-7gw-louisiana-data-center\">Tom's Hardware</a>).</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>5,278 MW</b><span>seven gas plants approved Dec 16</span></div>\n      <div class=\"stat\"><b>7,540 MW</b><span>all ten Hyperion plants combined</span></div>\n      <div class=\"stat\"><b>64%</b><span>best-case efficiency of a large combined-cycle turbine</span></div>\n    </div>\n    <aside class=\"analysis\">\n      <p>Our analysis: take 64% as a best case. The seven new plants would need 5,278 ÷ 0.64 = about 8,250 MW of fuel energy at full output. A kilowatt-hour is 3,412 British thermal units (Btu), and turbine makers rate efficiency on the usable heat in gas, about 935 Btu per cubic foot. That gives about 0.72 billion cubic feet a day for the seven and 1.03 billion for all ten, assuming the three earlier plants are the same type. Both are minimums, since real plants run below the best case. The plant count also buys backup. The new units average 754 MW, so with one shut for repair the other nine still supply about 6,790 MW. That has to cover about 5,000 MW of computing plus the rest of the campus's load, which the coverage doesn't quantify.</p>\n    </aside>\n\n    <h2>The opportunity</h2>\n    <p><strong>Current revenue.</strong> Meta, the customer, made $64 billion of revenue in the third quarter of 2026, up 26% from a year earlier (<a href=\"https://techcrunch.com/2026/10/21/meta-wants-to-pay-for-its-broad-ai-buildout-with-a-newly-created-class-of-stock/\">TechCrunch</a>). It has guided to as much as $145 billion of capital spending in 2026 (<a href=\"https://techcrunch.com/2026/10/30/cracks-are-emerging-in-the-ai-spending-boom/\">TechCrunch</a>). None of the sources we opened gives Entergy's revenue.</p>\n    <p><strong>When it adds up.</strong> Nothing this quarter or next. The coverage we opened gives no start date for the seven new plants. The three approved in 2025 are due first, two in late 2028 and one by the end of 2029 (<a href=\"https://baxtel.com/news/louisiana-psc-approves-5-278mw-of-gas-plants-for-meta-s-hyperion-campus\">Baxtel</a>).</p>\n    <p><strong>How much, and whether it recurs.</strong> Published estimates for the seven plants run from about $10 billion (<a href=\"https://baxtel.com/news/louisiana-psc-approves-5-278mw-of-gas-plants-for-meta-s-hyperion-campus\">Baxtel</a>) to more than $13 billion, plus about $3 billion for transmission lines (<a href=\"https://baxtel.com/news/louisiana-psc-approves-16b-power-plan-for-meta-s-hyperion-data-center\">Baxtel</a>). Entergy will own them, and a Meta subsidiary buys the power under a 20-year agreement with minimum bills for the full term (<a href=\"https://baxtel.com/news/louisiana-psc-approves-5-278mw-of-gas-plants-for-meta-s-hyperion-campus\">Baxtel</a>). Entergy says Meta pays its full cost of service; Meta declined in March to say how much it would spend (<a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-will-fund-seven-new-gas-plants-to-power-its-7gw-louisiana-data-center\">Tom's Hardware</a>).</p>\n    <p><strong>Who carries the risk.</strong> Entergy projects savings for its other customers, while opponents question the long-term risk to them (<a href=\"https://broadbandbreakfast.com/louisiana-approves-seven-generation-units-for-meta-data-center-expansion/\">Broadband Breakfast</a>). Commissioner Davante Lewis, the only no vote, said the package has \"too many unknowns and outstanding risks\" (<a href=\"https://baxtel.com/news/louisiana-psc-approves-16b-power-plan-for-meta-s-hyperion-data-center\">Baxtel</a>).</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: for Entergy this is recurring revenue, because the 20-year agreement pays back the plants over time. Spreading $10 billion to $13 billion evenly over 20 years gives $500 million to $650 million a year for construction cost alone, before fuel, operations and Entergy's return. That works out to about $1,900 to $2,460 per kilowatt built. For Meta, $650 million a year is about 0.4% of the $145 billion it may spend on capital projects in 2026. The open question for other customers is year 21, when the minimum bills end and the plants may still have working life left.</p>\n    </aside>\n"
+}

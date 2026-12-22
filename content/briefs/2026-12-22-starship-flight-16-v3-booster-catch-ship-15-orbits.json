@@ -1,0 +1,107 @@
+{
+  "slug": "2026-12-22-starship-flight-16-v3-booster-catch-ship-15-orbits",
+  "date": "2026-12-22",
+  "title": "SpaceX Catches Its First V3 Starship Booster; the Ship Must Circle Earth About 15 Times Before Its Turn",
+  "dek": "The booster was back about seven minutes after liftoff. The ship has to wait roughly 22.5 hours for Earth to turn Texas back toward its path, which limits how fast the ship can refly.",
+  "card": "The booster was back at the pad about seven minutes after liftoff on Dec 21. The ship needs about 22.5 hours, or roughly 15 laps of Earth, before it can try the same tower.",
+  "mins": 3,
+  "layers": [
+    "mains"
+  ],
+  "maps": [
+    [
+      "mains",
+      "Starship carries the Starlink V3 satellites that add broadband capacity in orbit"
+    ]
+  ],
+  "mech": [
+    [
+      "SpaceX completes Starship booster catch on Flight 16 as Ship 43 reaches orbit",
+      "https://www.teslarati.com/spacex-starship-flight-16-booster-catch/",
+      "Teslarati",
+      "Dec 21, 2026"
+    ],
+    [
+      "Starship launches on Flight 16, catches booster",
+      "https://spacenews.com/starship-launches-on-flight-16-catches-booster/",
+      "SpaceNews",
+      "Dec 21, 2026"
+    ],
+    [
+      "SpaceX targets historic rocket recovery on next Starship flight",
+      "https://www.lightreading.com/satellite/spacex-targets-historic-rocket-recovery-on-next-starship-flight",
+      "Light Reading",
+      "Dec 16, 2026"
+    ],
+    [
+      "SpaceX tees up Starship tower catch attempt as Starlink adds subs",
+      "https://www.lightreading.com/satellite/spacex-eyes-full-starship-recovery-as-starlink-subs-miss-estimates",
+      "Light Reading",
+      "Oct 21, 2026"
+    ],
+    [
+      "SpaceX confirms Starship Flight 16 launch date and double catch attempt",
+      "https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date-double-catch-attempt/",
+      "Teslarati",
+      "Dec 17, 2026"
+    ],
+    [
+      "SpaceX moves its first Florida Starship booster onto pad 39A for a historic test",
+      "https://www.teslarati.com/spacex-starship-booster-24-florida-39a/",
+      "Teslarati",
+      "Dec 17, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "SpaceX tees up Starship tower catch attempt as Starlink adds subs",
+      "https://www.lightreading.com/satellite/spacex-eyes-full-starship-recovery-as-starlink-subs-miss-estimates",
+      "Light Reading",
+      "Oct 21, 2026"
+    ],
+    [
+      "SpaceX's AI business is beating expectations",
+      "https://techcrunch.com/2026/10/20/spacexs-ai-business-is-beating-expectations/",
+      "TechCrunch",
+      "Oct 20, 2026"
+    ],
+    [
+      "SpaceX targets historic rocket recovery on next Starship flight",
+      "https://www.lightreading.com/satellite/spacex-targets-historic-rocket-recovery-on-next-starship-flight",
+      "Light Reading",
+      "Dec 16, 2026"
+    ],
+    [
+      "SpaceX's Starship program advances as Amazon Leo suffers another setback",
+      "https://www.lightreading.com/satellite/spacex-s-starship-program-advances-as-amazon-leo-suffers-another-setback",
+      "Light Reading",
+      "Nov 16, 2026"
+    ],
+    [
+      "SpaceX confirms Starship Flight 16 launch date and double catch attempt",
+      "https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date-double-catch-attempt/",
+      "Teslarati",
+      "Dec 17, 2026"
+    ]
+  ],
+  "why": "SpaceX has now caught a V3 Starship booster, after catching a ship for the first time in November. It has yet to catch both on one flight, which would be the first full recovery of an orbital launch system.",
+  "topics": [
+    "spacex",
+    "starlink"
+  ],
+  "connects": [
+    {
+      "slug": "2026-12-20-starship-flight-16-24-satellites-booster-propellant",
+      "dir": "same",
+      "why": "That brief covers the fix, an engine cutoff one second earlier and two fewer satellites to save propellant; this one reports the booster made it back.",
+      "analysis": true
+    },
+    {
+      "slug": "2026-12-19-spacex-florida-starship-pad-44-launches-a-year",
+      "dir": "same",
+      "why": "The 44 Florida launches a year in that brief, plus 25 in Texas, make the 69-a-year limit that Musk's twice-weekly goal would exceed.",
+      "analysis": true
+    }
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">On Monday, Dec 21, SpaceX launched Starship Flight 16 from Texas and caught its Super Heavy booster at the launch site (<a href=\"https://spacenews.com/starship-launches-on-flight-16-catches-booster/\">SpaceNews</a>). It was the first catch of a V3 (third-generation) booster, and the first booster catch of any kind since Flight 8 in March 2025 (<a href=\"https://www.teslarati.com/spacex-starship-flight-16-booster-catch/\">Teslarati</a>). Flight 15 in November caught a ship for the first time, but not the booster; catching both on one flight would be the first full recovery of an orbital launch system (<a href=\"https://www.lightreading.com/satellite/spacex-targets-historic-rocket-recovery-on-next-starship-flight\">Light Reading</a>). This flight's ship, Ship 43, reached orbit; its own catch attempt was scheduled for Tuesday, Dec 22, and had not happened when this brief was published (<a href=\"https://www.teslarati.com/spacex-starship-flight-16-booster-catch/\">Teslarati</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>The booster turns straight back.</strong> Liftoff was at about 1:14 p.m. Pacific and SpaceX confirmed the catch at 1:21 p.m. The two stages separated about two and a half minutes into the flight, and the booster then fired its engines to reverse course toward the tower (<a href=\"https://www.teslarati.com/spacex-starship-flight-16-booster-catch/\">Teslarati</a>). On Flight 15 the booster ran low on propellant and diverted to an offshore landing in the Gulf of Mexico (<a href=\"https://www.lightreading.com/satellite/spacex-targets-historic-rocket-recovery-on-next-starship-flight\">Light Reading</a>). For Flight 16 SpaceX held more propellant in reserve (<a href=\"https://www.teslarati.com/spacex-starship-flight-16-booster-catch/\">Teslarati</a>).</p>\n    <p><strong>The ship goes all the way around.</strong> Ship 43 entered an orbit of about 275 km (<a href=\"https://www.teslarati.com/spacex-starship-flight-16-booster-catch/\">Teslarati</a>), with its return planned about 22 hours and 32 minutes after launch (<a href=\"https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date-double-catch-attempt/\">Teslarati</a>). It comes back only if controllers confirm that the systems for reentry, the landing burn and the tower approach are healthy. Three of the 24 Starlink V3 satellites on board carry cameras to scan the ship's heat shield, and those images feed that decision (<a href=\"https://www.lightreading.com/satellite/spacex-targets-historic-rocket-recovery-on-next-starship-flight\">Light Reading</a>).</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>~7 min</b><span>from liftoff to SpaceX's booster catch confirmation</span></div>\n      <div class=\"stat\"><b>~22.5 h</b><span>planned from liftoff to the ship's catch attempt</span></div>\n      <div class=\"stat\"><b>69 a year</b><span>Starship launches now approved: 44 in Florida, 25 in Texas</span></div>\n    </div>\n    <p><strong>The launch-rate target.</strong> Elon Musk said in October that he expects Starship to fly weekly at some point in the first half of 2027 and twice weekly by the end of that year, with some refurbishment between flights (<a href=\"https://www.lightreading.com/satellite/spacex-eyes-full-starship-recovery-as-starlink-subs-miss-estimates\">Light Reading</a>). The Federal Aviation Administration (FAA) has approved up to 44 Starship launches a year from Florida's pad 39A, against 25 currently allowed in Texas (<a href=\"https://www.teslarati.com/spacex-starship-booster-24-florida-39a/\">Teslarati</a>).</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: the wait is mostly orbital geometry. At 275 km a ship moves at about 7.7 km a second and laps Earth in about 90 minutes, so 22 hours and 32 minutes is about 15 laps. Earth turns about 22.5 degrees during each lap, so after one lap Texas has moved out from under the path. Over the full wait Earth turns about 339 degrees, almost a full rotation, which carries Texas back around toward the ship's path. A ship flying this profile is therefore away for about a day per flight, while a booster is back in minutes. One booster could in principle serve several ships, so at high launch rates SpaceX would need more ships than boosters. Permits bind too: twice a week is about 104 flights a year, 35 more than the 69 now approved across both states.</p>\n    </aside>\n\n    <h2>The opportunity</h2>\n    <p><strong>Current revenue.</strong> SpaceX reported $14.6 billion of revenue for the third quarter of 2026, up 161% year over year. Its connectivity unit, which includes Starlink, brought in $5.24 billion of that, and its space unit $1.76 billion (<a href=\"https://www.lightreading.com/satellite/spacex-eyes-full-starship-recovery-as-starlink-subs-miss-estimates\">Light Reading</a>).</p>\n    <p><strong>When it adds up.</strong> SpaceX forecast total revenue of $33 billion to $37 billion for the first quarter of 2027 (<a href=\"https://techcrunch.com/2026/10/20/spacexs-ai-business-is-beating-expectations/\">TechCrunch</a>), a company-wide figure that the report doesn't tie to Starship. Flight 16's payload is SpaceX's own Starlink satellites, each designed to add 1 terabit of capacity (<a href=\"https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date-double-catch-attempt/\">Teslarati</a>), and a full deployment brings the V3 total to 76. President Gwynne Shotwell has said a \"few hundred\" are needed before customers \"really feel the impact\" on speeds (<a href=\"https://www.lightreading.com/satellite/spacex-targets-historic-rocket-recovery-on-next-starship-flight\">Light Reading</a>), and suggested that could come by mid-2027 (<a href=\"https://www.lightreading.com/satellite/spacex-s-starship-program-advances-as-amazon-leo-suffers-another-setback\">Light Reading</a>).</p>\n    <p><strong>How much, and whether it recurs.</strong> No source we found puts a revenue figure on this flight. Of the connectivity unit's third-quarter revenue, $3.12 billion came from consumers and $2.12 billion from businesses and governments (<a href=\"https://www.lightreading.com/satellite/spacex-eyes-full-starship-recovery-as-starlink-subs-miss-estimates\">Light Reading</a>).</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: the catch itself adds no revenue this quarter or next, because SpaceX is launching its own satellites and pays itself no launch fee. What it can change is how soon the capacity arrives. Taking 300 satellites as an example of a few hundred, SpaceX needs 224 more, or about 9.3 flights at 24 each. At one flight a week that is a little over two months; at the 25 a year Texas allows today it is about four and a half months. The payoff would come as Starlink service, which is billed on a recurring basis, from 2027 onward.</p>\n    </aside>\n"
+}
