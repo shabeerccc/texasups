@@ -1,0 +1,83 @@
+{
+  "slug": "2026-12-23-spacex-recovers-whole-starship-first-time",
+  "date": "2026-12-23",
+  "title": "SpaceX Recovers an Entire Orbital Rocket for the First Time, 22.5 Hours After Launch",
+  "dek": "Ship 43 came back to the Texas tower 22.5 hours after launch, a day after its booster. By our arithmetic the air did nearly all of the braking, which makes the heat shield a likely limit on how soon a ship can fly again.",
+  "card": "Ship 43 was caught 22.5 hours after launch, completing the first full recovery of an orbital rocket. Next comes reflying it: Musk expects weekly flights in the first half of 2027, and the last two ship catches were 38 days apart.",
+  "mins": 4,
+  "layers": [
+    "mains"
+  ],
+  "maps": [
+    [
+      "mains",
+      "Starship carries the Starlink V3 satellites that add broadband capacity in orbit"
+    ]
+  ],
+  "mech": [
+    [
+      "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+      "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+      "Ars Technica",
+      "Dec 22, 2026"
+    ],
+    [
+      "SpaceX completes first-ever double catch of Starship and Booster",
+      "https://www.teslarati.com/spacex-completes-first-ever-double-catch-starship-booster-16/",
+      "Teslarati",
+      "Dec 22, 2026"
+    ],
+    [
+      "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+      "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+      "Ars Technica",
+      "Dec 21, 2026"
+    ],
+    [
+      "SpaceX targets historic rocket recovery on next Starship flight",
+      "https://www.lightreading.com/satellite/spacex-targets-historic-rocket-recovery-on-next-starship-flight",
+      "Light Reading",
+      "Dec 16, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "SpaceX tees up Starship tower catch attempt as Starlink adds subs",
+      "https://www.lightreading.com/satellite/spacex-eyes-full-starship-recovery-as-starlink-subs-miss-estimates",
+      "Light Reading",
+      "Oct 21, 2026"
+    ],
+    [
+      "SpaceX's AI business is beating expectations",
+      "https://techcrunch.com/2026/10/20/spacexs-ai-business-is-beating-expectations/",
+      "TechCrunch",
+      "Oct 20, 2026"
+    ],
+    [
+      "SpaceX targets historic rocket recovery on next Starship flight",
+      "https://www.lightreading.com/satellite/spacex-targets-historic-rocket-recovery-on-next-starship-flight",
+      "Light Reading",
+      "Dec 16, 2026"
+    ],
+    [
+      "SpaceX confirms Starship Flight 16 launch date and double catch attempt",
+      "https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date-double-catch-attempt/",
+      "Teslarati",
+      "Dec 17, 2026"
+    ]
+  ],
+  "why": "SpaceX has now brought back both stages of an orbital rocket from one flight, the first time anyone has done so. Musk says both will fly again, and he expects Starship to fly weekly at some point in the first half of 2027.",
+  "topics": [
+    "spacex",
+    "starlink"
+  ],
+  "connects": [
+    {
+      "slug": "2026-12-22-starship-flight-16-v3-booster-catch-ship-15-orbits",
+      "dir": "same",
+      "why": "That brief explains why the ship had to wait about 22.5 hours in orbit; this one reports the catch at the end of that wait.",
+      "analysis": true
+    }
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">On Tuesday, Dec 22, the launch tower at Starbase, Texas, caught Starship's upper stage, Ship 43, at 2:45 p.m. Eastern, 22.5 hours after it lifted off. The booster had been caught at the same tower minutes after Monday's launch, so this is the first time anyone has recovered every piece of an orbital-class rocket (<a href=\"https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/\">Ars Technica</a>). Elon Musk said both stages are \"in good shape and will be re-flown\" (<a href=\"https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/\">Ars Technica</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>The booster comes home on propellant.</strong> Flight 16's booster shut down most of its engines one second earlier than on the previous flight, to keep enough propellant for the trip back. With 33 engines at full throttle, one second is about 25 metric tons (<a href=\"https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/\">Ars Technica</a>). It was back at the tower six and a half minutes after liftoff (<a href=\"https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/\">Ars Technica</a>).</p>\n    <p><strong>The ship comes home on its heat shield.</strong> Starship is a stainless steel vehicle with a ceramic heat shield (<a href=\"https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/\">Ars Technica</a>). Ship 43 was in an orbit of roughly 275 km. At 1:49 p.m. Eastern it fired one engine briefly to drop out of orbit, then flew belly-first through the atmosphere, steering with its flaps. Three engines lit at the end to flip it upright, and the tower arms closed at 2:46 p.m. by Teslarati's timeline, 57 minutes after the first burn (<a href=\"https://www.teslarati.com/spacex-completes-first-ever-double-catch-starship-booster-16/\">Teslarati</a>). Before the return, cameras on three of the Starlink satellites it had carried were there to scan the heat shield for damage (<a href=\"https://www.lightreading.com/satellite/spacex-targets-historic-rocket-recovery-on-next-starship-flight\">Light Reading</a>).</p>\n    <p><strong>Recovery isn't reflight yet.</strong> The Space Shuttle's orbiter needed months of refurbishment between flights, and a Falcon 9 booster takes weeks (<a href=\"https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/\">Ars Technica</a>). SpaceX first caught a ship on Nov 14, on the flight before this one (<a href=\"https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/\">Ars Technica</a>). Musk said in October that he expects Starship to fly weekly at some point in the first half of 2027, with some refurbishment between flights (<a href=\"https://www.lightreading.com/satellite/spacex-eyes-full-starship-recovery-as-starlink-subs-miss-estimates\">Light Reading</a>). Kiko Dontchev, SpaceX's vice president of launch, says that once reusability works, \"infrastructure starts to become your gate, or your limiting factor\" (<a href=\"https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/\">Ars Technica</a>).</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>22.5 h</b><span>from liftoff to the ship's catch</span></div>\n      <div class=\"stat\"><b>57 min</b><span>from the deorbit burn to the tower</span></div>\n      <div class=\"stat\"><b>38 days</b><span>between the first ship catch and this one</span></div>\n    </div>\n    <aside class=\"analysis\">\n      <p>Our analysis: at 275 km a ship moves at about 7.7 km a second, so each kilogram carries about 30 megajoules of motion energy. Heating a kilogram of steel to its melting point and melting it takes about 1 megajoule. The ship arrives with roughly 30 times the energy needed to melt its own steel, and nearly all of it has to go into the air instead of the vehicle. The engines barely help at the start: dropping the path from 275 km into the atmosphere takes a slowdown of about 70 meters a second, roughly 1% of orbital speed. Drag does nearly all the rest until the landing burn. That makes the heat shield the part of the ship most likely to need work between flights, and so a likely limit on turnaround, though launch pads could limit the pace too. Weekly flights are 5.4 times as frequent as one every 38 days. If a ship took four weeks to turn around, a weekly schedule would need at least four of them.</p>\n    </aside>\n\n    <h2>The opportunity</h2>\n    <p><strong>Current revenue.</strong> SpaceX reported $14.6 billion of revenue for the third quarter of 2026, up 161% year over year. The connectivity unit, which includes Starlink, brought in $5.24 billion of that and the space unit $1.76 billion (<a href=\"https://www.lightreading.com/satellite/spacex-eyes-full-starship-recovery-as-starlink-subs-miss-estimates\">Light Reading</a>).</p>\n    <p><strong>When it adds up.</strong> SpaceX forecast $33 billion to $37 billion of total revenue for the first quarter of 2027 (<a href=\"https://techcrunch.com/2026/10/20/spacexs-ai-business-is-beating-expectations/\">TechCrunch</a>), without tying any of it to Starship in that report. Flight 16 released 24 Starlink V3 (third-generation) satellites (<a href=\"https://www.teslarati.com/spacex-completes-first-ever-double-catch-starship-booster-16/\">Teslarati</a>), each designed to add 1 terabit of capacity (<a href=\"https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date-double-catch-attempt/\">Teslarati</a>), which was set to bring the V3 total to 76 (<a href=\"https://www.lightreading.com/satellite/spacex-targets-historic-rocket-recovery-on-next-starship-flight\">Light Reading</a>). President Gwynne Shotwell has said a \"few hundred\" are needed before customers \"really feel the impact\" on speeds, and suggested that could come by mid-2027 (<a href=\"https://www.lightreading.com/satellite/spacex-eyes-full-starship-recovery-as-starlink-subs-miss-estimates\">Light Reading</a>). Starship's next flight, its first from Florida, could come as soon as late January (<a href=\"https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/\">Ars Technica</a>).</p>\n    <p><strong>How much, and whether it recurs.</strong> No source we opened gives the cost of a ship, the saving from reusing one, or a revenue figure for this flight. The satellites feed a subscription business: Starlink's consumer customers accounted for $3.12 billion of third-quarter connectivity revenue, and businesses and governments for $2.12 billion (<a href=\"https://www.lightreading.com/satellite/spacex-eyes-full-starship-recovery-as-starlink-subs-miss-estimates\">Light Reading</a>).</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: the catch adds no revenue this quarter or next, because SpaceX was carrying its own satellites and 76 of them is still well short of a \"few hundred\". Its value is in the schedule. Take 300 as an example: SpaceX needs 224 more V3 satellites, or 10 flights at 24 each. At one flight every 38 days that takes about a year, well past mid-2027. At one a week it takes 10 weeks. Ten flights by the end of June means one about every 19 days, twice the pace of the last two flights. Reusing ships is one way to get there without building a new one for every launch. The payoff would be recurring Starlink revenue, most likely from the second half of 2027 if the pace picks up.</p>\n    </aside>\n"
+}

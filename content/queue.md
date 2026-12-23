@@ -46,6 +46,8 @@ Stage 2 pass. These lines are leads from the owner's research, not sources.
 - 2026-12-21-huawei-2-million-ai-chips-800000-hbm (WebSearch: Huawei asks customers to bring their own HBM)
 - 2026-12-22-louisiana-meta-hyperion-seven-gas-plants-5278-mw (WebSearch: Louisiana approves seven gas plants for Meta's Hyperion)
 - 2026-12-22-starship-flight-16-v3-booster-catch-ship-15-orbits (Daily Watch: Starship Flight 16 booster catch)
+- 2026-12-23-spacex-recovers-whole-starship-first-time (Daily Watch: Starship Flight 16 ship catch)
+- 2026-12-23-congress-chip-export-bill-331-0-location-checks (Daily Watch: chip export-control package passes Congress)
 
 ## Dropped
 

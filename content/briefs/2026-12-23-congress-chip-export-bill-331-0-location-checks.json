@@ -1,0 +1,117 @@
+{
+  "slug": "2026-12-23-congress-chip-export-bill-331-0-location-checks",
+  "date": "2026-12-23",
+  "title": "House Votes 331-0 to Bar Top AI Chips From China; Nvidia's $130 Billion Forecast Already Assumes None",
+  "dek": "The House voted 331-0. One way to track a chip is to time its reply to a server: each millisecond of round trip over fiber allows at most about 100 km of distance, so a chip in Shenzhen can't answer a Singapore server as fast as one next door.",
+  "card": "The House voted 331-0 for a bill that keeps top AI chips from China and requires tracking of chips shipped abroad. Nvidia's $130 billion quarterly forecast already assumes no China AI chip revenue.",
+  "mins": 4,
+  "layers": [
+    "regulation",
+    "pumping-station"
+  ],
+  "maps": [
+    [
+      "regulation",
+      "The Export Controls Modernization Act, now awaiting the president's decision"
+    ],
+    [
+      "pumping-station",
+      "AI chips from Nvidia and chipmaking tools from ASML"
+    ]
+  ],
+  "mech": [
+    [
+      "Congress unanimously passes three-bill China AI chip crackdown",
+      "https://www.tomshardware.com/tech-industry/artificial-intelligence/congress-unanimously-passes-three-bill-china-ai-chip-crackdown-package-targets-asml-chipmaking-tools-adds-smuggling-safeguards-and-curbs-trumps-license-power",
+      "Tom's Hardware",
+      "Dec 22, 2026"
+    ],
+    [
+      "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+      "Ars Technica",
+      "Dec 22, 2026"
+    ],
+    [
+      "Near-Term Verification Methods for AI Chip Exports",
+      "https://arxiv.org/html/2609.07637",
+      "arXiv",
+      "Sep 7, 2026"
+    ],
+    [
+      "US Senate passes new chip export controls",
+      "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "TechCrunch",
+      "Dec 20, 2026"
+    ],
+    [
+      "U.S. Senate Clears Semiconductor Export Curbs in Surprise Move",
+      "https://www.trendforce.com/news/2026/12/21/news-u-s-senate-clears-sweeping-semiconductor-export-control-package-in-surprise-breakthrough-house-vote-expected-monday/",
+      "TrendForce",
+      "Dec 21, 2026"
+    ],
+    [
+      "U.S. NDAA Heads for House Vote, Eyes 18-Month Blackwell Ban on China",
+      "https://www.trendforce.com/news/2026/12/10/news-u-s-ndaa-heads-for-house-vote-eyes-18-month-blackwell-ban-on-china-and-tighter-curbs-on-asml/",
+      "TrendForce",
+      "Dec 10, 2026"
+    ],
+    [
+      "China's HBM Push Faces New Hurdles as U.S. Senate Backs MATCH Act",
+      "https://www.trendforce.com/news/2026/12/21/news-chinas-hbm-push-faces-new-hurdles-as-u-s-senate-backs-match-act-targeting-tc-and-hybrid-bonders/",
+      "TrendForce",
+      "Dec 21, 2026"
+    ],
+    [
+      "U.S. House Passes Chip Export Bill",
+      "https://www.trendforce.com/news/2026/12/22/news-u-s-house-passes-chip-export-bill-taiwans-asic-ai-server-and-foundry-orders-face-potential-shifts",
+      "TrendForce",
+      "Dec 22, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+      "Nvidia",
+      "Nov 17, 2026"
+    ],
+    [
+      "NVIDIA's Delayed 10-Q: H200 China Shipments Halted",
+      "https://www.trendforce.com/news/2026/12/10/news-nvidias-delayed-10-q-h200-china-shipments-halted-successor-licenses-not-being-pursued-key-takeaways/",
+      "TrendForce",
+      "Dec 10, 2026"
+    ],
+    [
+      "U.S. Senate Clears Semiconductor Export Curbs in Surprise Move",
+      "https://www.trendforce.com/news/2026/12/21/news-u-s-senate-clears-sweeping-semiconductor-export-control-package-in-surprise-breakthrough-house-vote-expected-monday/",
+      "TrendForce",
+      "Dec 21, 2026"
+    ],
+    [
+      "ASML Warns of 2027–28 Supply Shortfall Despite 30% Annual Capacity Hikes",
+      "https://www.trendforce.com/news/2026/10/14/news-asml-warns-of-2027-28-supply-shortfall-despite-planned-30-annual-capacity-hikes-pricing-impact-starts-in-2027/",
+      "TrendForce",
+      "Oct 14, 2026"
+    ],
+    [
+      "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+      "Ars Technica",
+      "Dec 22, 2026"
+    ]
+  ],
+  "why": "A bill that would keep the most advanced AI chips out of China, and require tracking of those shipped elsewhere, now needs only the president's signature. Nvidia already forecasts no China AI chip revenue this quarter; analysts put €5 billion to €7 billion of toolmaker ASML's China sales at stake.",
+  "topics": [
+    "chips"
+  ],
+  "connects": [
+    {
+      "slug": "2026-12-21-huawei-2-million-ai-chips-800000-hbm",
+      "dir": "downstream",
+      "why": "The bill targets the bonders that stack HBM; Morgan Stanley estimates China's own HBM3E covers only about 800,000 of Huawei's 2 million planned chips.",
+      "analysis": true
+    }
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">On Monday, Dec 21, the US House voted 331-0 to pass a package of three chip export bills that the Senate had approved unanimously a day earlier, sending it to President Trump (<a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/congress-unanimously-passes-three-bill-china-ai-chip-crackdown-package-targets-asml-chipmaking-tools-adds-smuggling-safeguards-and-curbs-trumps-license-power\">Tom's Hardware</a>). The Export Controls Modernization Act isn't law yet, and nobody knows whether he will sign it: his trade truce with China, which expires on Jan 10, rests on Washington adding no new technology restrictions (<a href=\"https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/\">Ars Technica</a>). He could also let it lapse unsigned if the 10-day review period runs past Jan 3, when this Congress ends (<a href=\"https://www.trendforce.com/news/2026/12/22/news-u-s-house-passes-chip-export-bill-taiwans-asic-ai-server-and-foundry-orders-face-potential-shifts\">TrendForce</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>Three bills, three choke points.</strong> The AI Overwatch Act writes existing limits on selling the fastest AI processors to China, Cuba, Iran and North Korea into federal law, and lets Congress review and reject individual export licenses (<a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/congress-unanimously-passes-three-bill-china-ai-chip-crackdown-package-targets-asml-chipmaking-tools-adds-smuggling-safeguards-and-curbs-trumps-license-power\">Tom's Hardware</a>). It is aimed at Nvidia's Blackwell generation and its equals (<a href=\"https://www.trendforce.com/news/2026/12/21/news-u-s-senate-clears-sweeping-semiconductor-export-control-package-in-surprise-breakthrough-house-vote-expected-monday/\">TrendForce</a>). In the version written into the defense bill earlier this month, slower chips such as Nvidia's H200 could still be sold to China, capped at 50% of the volume sold to US customers and with 15 days' notice to Congress (<a href=\"https://www.trendforce.com/news/2026/12/10/news-u-s-ndaa-heads-for-house-vote-eyes-18-month-blackwell-ban-on-china-and-tighter-curbs-on-asml/\">TrendForce</a>). The Chip Security Act requires businesses to track where their advanced chips are (<a href=\"https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/\">TechCrunch</a>). The MATCH Act pushes allies such as the EU and Japan to align their export controls with Washington's or lose access to US-made chips (<a href=\"https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/\">Ars Technica</a>). It covers immersion DUV (deep ultraviolet) lithography, which prints fine chip patterns, and the bonders that join stacked memory dies into HBM (high-bandwidth memory, used beside AI chips) (<a href=\"https://www.trendforce.com/news/2026/12/21/news-chinas-hbm-push-faces-new-hurdles-as-u-s-senate-backs-match-act-targeting-tc-and-hybrid-bonders/\">TrendForce</a>).</p>\n    <p><strong>How you check where a chip is.</strong> The bill directs the Commerce Department to mandate location tracking or inventory monitoring (<a href=\"https://www.trendforce.com/news/2026/12/21/news-u-s-senate-clears-sweeping-semiconductor-export-control-package-in-surprise-breakthrough-house-vote-expected-monday/\">TrendForce</a>). A September paper on export checks describes one near-term method: a trusted server at a known place sends the chip a challenge, the chip signs its reply with a unique built-in key, and the server times the round trip. A rough version has been prototyped on Nvidia's H100, and Nvidia is developing its own (<a href=\"https://arxiv.org/html/2609.07637\">arXiv</a>).</p>\n    <p><strong>What it costs, and how it fails.</strong> The paper puts the method at under $1 million for firmware and $2.5 million to $12.5 million a year for a network of servers. It can't see chips in transit or in a warehouse, since they have to be powered and networked to answer. Cheats could slow their replies to blur a location, or use private fiber to speed them up, so the authors suggest dense servers near high-risk places and a registry of where each chip belongs (<a href=\"https://arxiv.org/html/2609.07637\">arXiv</a>).</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>331-0</b><span>House vote on Dec 21</span></div>\n      <div class=\"stat\"><b>$2.5M–$12.5M</b><span>estimated yearly cost of a server network to locate chips</span></div>\n      <div class=\"stat\"><b>$0</b><span>China data center compute revenue in Nvidia's current-quarter forecast</span></div>\n    </div>\n    <aside class=\"analysis\">\n      <p>Our analysis: the ping test works because nothing outruns light. In glass fiber light covers about 200,000 km a second, so each millisecond of round trip allows at most 100 km of distance. A chip that answers a Singapore server in 5 milliseconds is within 500 km of it. Shenzhen is about 2,600 km from Singapore, so a chip there needs at least 26 milliseconds over ordinary glass fiber. Delay can make a chip look farther away than it is, but never closer, provided its key and the server are secure. Real internet routes wander and add delay, so an honest chip far from any server looks as suspicious as a smuggled one. That is why the number of servers matters more than the software.</p>\n    </aside>\n\n    <h2>The opportunity</h2>\n    <p><strong>Current revenue.</strong> Nvidia reported $115.8 billion of revenue for the quarter ended Oct 25, 2026, up 103% year over year (<a href=\"https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027\">Nvidia</a>). Data center sales of its older Hopper chips to China were $2.4 billion of that. Nvidia said in November it had halted shipments to China of the H200, the Hopper chip it was licensed to sell there (<a href=\"https://www.trendforce.com/news/2026/12/10/news-nvidias-delayed-10-q-h200-china-shipments-halted-successor-licenses-not-being-pursued-key-takeaways/\">TrendForce</a>). ASML, the Dutch maker of lithography machines, had record sales of €11.66 billion in the third quarter of 2026 and forecasts €44 billion to €45 billion for the full year (<a href=\"https://www.trendforce.com/news/2026/10/14/news-asml-warns-of-2027-28-supply-shortfall-despite-planned-30-annual-capacity-hikes-pricing-impact-starts-in-2027/\">TrendForce</a>).</p>\n    <p><strong>When it adds up.</strong> The bill restricts sales, so it adds no revenue for Nvidia. The company's forecast for the current quarter is $130 billion, plus or minus 3%, and assumes no data center compute revenue from China (<a href=\"https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027\">Nvidia</a>). The toolmakers' exposure begins only if the bill becomes law, and the EU says it wants to engage with Washington before the MATCH Act takes effect (<a href=\"https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/\">Ars Technica</a>).</p>\n    <p><strong>How much, and whether it recurs.</strong> Analysts cited by the Associated Press, as relayed by TrendForce, put €5 billion to €7 billion of ASML's China sales at stake, though strong demand elsewhere could offset most of that. Servicing the restricted tools would need US approval too (<a href=\"https://www.trendforce.com/news/2026/12/21/news-u-s-senate-clears-sweeping-semiconductor-export-control-package-in-surprise-breakthrough-house-vote-expected-monday/\">TrendForce</a>). JPMorgan analysts estimated in November that a sudden cutoff from China could cost ASML 10% of its revenue (<a href=\"https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/\">Ars Technica</a>). No source we opened puts a revenue figure on chip tracking.</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: Hopper sales to China were 2.1% of Nvidia's quarter ($2.4 billion of $115.8 billion), and Nvidia has already halted H200 shipments. The bill's ban falls on Blackwell-class chips, so it closes off future sales more than current ones. ASML has more to lose: €5 billion to €7 billion is about 11% to 16% of its 2026 sales forecast, if the estimate describes a year of business. Machine sales are one-time, but servicing recurs for as long as a tool runs, so the approval rule reaches revenue from machines already installed in China. Tracking looks like a compliance cost: even $12.5 million a year is about $3.1 million a quarter, or roughly 0.003% of Nvidia's latest quarterly revenue.</p>\n    </aside>\n"
+}
