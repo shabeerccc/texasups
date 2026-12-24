@@ -48,6 +48,7 @@ Stage 2 pass. These lines are leads from the owner's research, not sources.
 - 2026-12-22-starship-flight-16-v3-booster-catch-ship-15-orbits (Daily Watch: Starship Flight 16 booster catch)
 - 2026-12-23-spacex-recovers-whole-starship-first-time (Daily Watch: Starship Flight 16 ship catch)
 - 2026-12-23-congress-chip-export-bill-331-0-location-checks (Daily Watch: chip export-control package passes Congress)
+- 2026-12-24-amazon-beaver-valley-1872-mw-nuclear-12-reactors-fuel (WebSearch: Amazon-Vistra Beaver Valley nuclear deal)
 
 ## Dropped
 
@@ -58,3 +59,4 @@ Stage 2 pass. These lines are leads from the owner's research, not sources.
 - Starshield speed cap in Ukraine (military topic, partisan sourcing)
 - From the AI Hardware Supply Chain PDF: ETF list, analyst targets, six-stock comparison, hedge-fund flows, P/E and earnings guidance (investment content, banned)
 - Tesla Austin R&D chip fab projected at $8B (Dec 19): failed Stage 2 twice on source attribution; the Governor's release and other outlets weren't reachable to spread sourcing
+- Ibiden chip substrates nearly booked through 2035 (Dec 24): failed Stage 2 twice; Ibiden's latest reported sales and forecast weren't on any reachable page (ibiden.com, digitimes.com, quartr.com blocked by the session's network settings)

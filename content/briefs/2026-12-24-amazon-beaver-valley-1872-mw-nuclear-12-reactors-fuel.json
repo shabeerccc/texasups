@@ -1,0 +1,93 @@
+{
+  "slug": "2026-12-24-amazon-beaver-valley-1872-mw-nuclear-12-reactors-fuel",
+  "date": "2026-12-24",
+  "title": "Amazon Contracts All 1,872 MW of Beaver Valley Nuclear; 12 Proposed Reactors Would Outrun X-energy's First Fuel Factory",
+  "dek": "The existing Beaver Valley plant starts supplying Amazon on Jan 1. The 960 MW of new reactors proposed beside it would need about 2.4 million fuel pebbles to fill, more than three years of the first factory's planned output.",
+  "card": "Amazon signed for all 1,872 MW of Pennsylvania's Beaver Valley nuclear plant from Jan 1. The 12 new reactors it is backing next door would need over three years of X-energy's first fuel factory's output to fill.",
+  "mins": 4,
+  "layers": [
+    "reservoir",
+    "water-tower"
+  ],
+  "maps": [
+    [
+      "reservoir",
+      "1,872 MW of existing nuclear output, plus up to 960 MW of proposed reactors"
+    ],
+    [
+      "water-tower",
+      "Amazon, buying the power for its data center business"
+    ]
+  ],
+  "mech": [
+    [
+      "Amazon Signs 20-Year Nuclear PPA for Pennsylvania's Beaver Valley, Backs 960-MW Xe-100 Project",
+      "https://www.powermag.com/vistra-x-energy-confirm-amazon-backed-960-mw-nuclear-smr-plans-at-beaver-valley",
+      "POWER",
+      "Dec 21, 2026"
+    ],
+    [
+      "Amazon goes nuclear with deal for 12 small modular reactors for AI data centers",
+      "https://www.tomshardware.com/tech-industry/data-centers/amazon-goes-nuclear-with-deal-for-12-small-modular-reactors-for-ai-data-centers-up-to-960-mw-project-is-amazons-third-nuclear-deal-toward-its-5-gw-goal",
+      "Tom's Hardware",
+      "Dec 22, 2026"
+    ],
+    [
+      "X-Energy Q3 2026 Earnings Call Transcript",
+      "https://www.fool.com/earnings/call-transcripts/2026/11/12/x-energy-xe-q3-2026-earnings-call-transcript/",
+      "The Motley Fool",
+      "Nov 12, 2026"
+    ],
+    [
+      "Amazon jumps on nuclear power bandwagon by investing in X-energy and promising small reactors",
+      "https://techcrunch.com/2024/10/16/amazon-jumps-on-nuclear-power-bandwagon-by-investing-in-x-energy-and-promising-small-reactors/",
+      "TechCrunch",
+      "Oct 16, 2024"
+    ]
+  ],
+  "opp": [
+    [
+      "Vistra company profile: operating revenues for the quarter ended Sept 30, 2026",
+      "https://www.fool.com/quote/nyse/vst/",
+      "The Motley Fool",
+      "read Dec 24, 2026"
+    ],
+    [
+      "Vistra Q3 2026 Earnings Call Transcript",
+      "https://www.fool.com/earnings/call-transcripts/2026/11/06/vistra-vst-q3-2026-earnings-call-transcript/",
+      "The Motley Fool",
+      "Nov 6, 2026"
+    ],
+    [
+      "X-Energy Q3 2026 Earnings Call Transcript",
+      "https://www.fool.com/earnings/call-transcripts/2026/11/12/x-energy-xe-q3-2026-earnings-call-transcript/",
+      "The Motley Fool",
+      "Nov 12, 2026"
+    ],
+    [
+      "Talen, Amazon Launch $18B Nuclear PPA: A Grid-Connected IPP Model for the Data Center Era",
+      "https://www.powermag.com/talen-amazon-launch-18b-nuclear-ppa-a-grid-connected-ipp-model-for-the-data-center-era/",
+      "POWER",
+      "Jun 12, 2025"
+    ],
+    [
+      "Amazon Signs 20-Year Nuclear PPA for Pennsylvania's Beaver Valley, Backs 960-MW Xe-100 Project",
+      "https://www.powermag.com/vistra-x-energy-confirm-amazon-backed-960-mw-nuclear-smr-plans-at-beaver-valley",
+      "POWER",
+      "Dec 21, 2026"
+    ]
+  ],
+  "why": "Amazon will buy the full output of a nuclear plant that already runs, so the deal adds no new electricity yet. The new supply is 12 proposed reactors that still need a feasibility study, permits, fuel and a decision to build.",
+  "topics": [
+    "ai-power"
+  ],
+  "connects": [
+    {
+      "slug": "2026-12-02-data-centers-electric-bill-pjm-capacity",
+      "dir": "same",
+      "why": "PJM's December 2025 auction cleared only 774 MW of new supply; Amazon's contract claims 1,872 MW already on that grid and adds none unless the 960 MW is built.",
+      "analysis": true
+    }
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">On Monday, Dec 21, Amazon and power producer Vistra announced a 20-year agreement covering all 1,872 megawatts (MW) of the Beaver Valley nuclear plant in Shippingport, Pennsylvania. Alongside it, Vistra and reactor developer X-energy signed a joint development agreement, with funding from Amazon, for 12 proposed small modular reactors at the site, up to 960 MW (<a href=\"https://www.powermag.com/vistra-x-energy-confirm-amazon-backed-960-mw-nuclear-smr-plans-at-beaver-valley\">POWER</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>The first deal buys power that already exists.</strong> Supply to Amazon begins Jan 1, 2027 and reaches the full contracted amount by Jan 1, 2029. The electricity keeps flowing onto the grid run by PJM, the operator covering Pennsylvania, and Amazon says the contract supports the plant's long-term operation. The plant was slated to close in 2021 before its then owner reversed course in March 2020. Its Unit 1 license expires in January 2036 and Unit 2's in May 2047, so regulators expect Vistra to apply in 2028 for 20 more years on each (<a href=\"https://www.powermag.com/vistra-x-energy-confirm-amazon-backed-960-mw-nuclear-smr-plans-at-beaver-valley\">POWER</a>).</p>\n    <p><strong>The second deal pays to find out whether to build.</strong> It covers feasibility work and permit applications, which would let Amazon and Vistra make a final investment decision before construction starts (<a href=\"https://www.tomshardware.com/tech-industry/data-centers/amazon-goes-nuclear-with-deal-for-12-small-modular-reactors-for-ai-data-centers-up-to-960-mw-project-is-amazons-third-nuclear-deal-toward-its-5-gw-goal\">Tom's Hardware</a>). No operating date has been announced for the new reactors (<a href=\"https://www.powermag.com/vistra-x-energy-confirm-amazon-backed-960-mw-nuclear-smr-plans-at-beaver-valley\">POWER</a>).</p>\n    <p><strong>How the new reactors work.</strong> Each Xe-100 makes 80 MW of electricity. Its uranium is packed into billiard-ball-sized pebbles, about 200,000 per reactor. Helium flows between them, heats to 750°C and passes that heat to water, making steam for a turbine (<a href=\"https://techcrunch.com/2024/10/16/amazon-jumps-on-nuclear-power-bandwagon-by-investing-in-x-energy-and-promising-small-reactors/\">TechCrunch</a>). Each reactor produces 200 MW of heat (<a href=\"https://www.powermag.com/vistra-x-energy-confirm-amazon-backed-960-mw-nuclear-smr-plans-at-beaver-valley\">POWER</a>), so 40% of it becomes electricity.</p>\n    <p><strong>Fuel is a factory problem.</strong> X-energy's first commercial fuel plant, TX-1 in Oak Ridge, Tennessee, is designed to make 700,000 pebbles a year, enough to fuel up to 11 reactors. The building shell is finished, interior work and equipment installation come next, and a second plant, TX-2, is in design (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/11/12/x-energy-xe-q3-2026-earnings-call-transcript/\">X-energy call transcript, Motley Fool</a>). X-energy has also reserved factory slots for 16 sets of reactor and steam generator vessels, which cover its Dow project in Texas and a potential 12-reactor site in Washington state (<a href=\"https://www.powermag.com/vistra-x-energy-confirm-amazon-backed-960-mw-nuclear-smr-plans-at-beaver-valley\">POWER</a>).</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>1,872 MW</b><span>existing output Amazon has contracted for 20 years</span></div>\n      <div class=\"stat\"><b>960 MW</b><span>proposed new reactors, 12 × 80 MW</span></div>\n      <div class=\"stat\"><b>700,000</b><span>fuel pebbles a year from X-energy's first factory, as designed</span></div>\n    </div>\n    <aside class=\"analysis\">\n      <p>Our analysis: filling 12 reactors at 200,000 pebbles each takes 2.4 million pebbles, about 3.4 years of TX-1's full output. Keeping them running is tight too. A factory that supports 11 reactors on 700,000 pebbles a year implies about 64,000 per reactor, so 12 would use roughly 764,000 a year, 9% more than TX-1 is designed to make. The Texas and Washington projects would need fuel as well, and they already account for all 16 reserved vessel sets. If those two go ahead, Beaver Valley's reactors would need fuel beyond TX-1's design output, most likely from TX-2, and another vessel order.</p>\n    </aside>\n\n    <h2>The opportunity</h2>\n    <p><strong>Current revenue.</strong> Vistra's operating revenue was $6.35 billion in the third quarter of 2026 and $20.59 billion over the 12 months to Sept 30 (<a href=\"https://www.fool.com/quote/nyse/vst/\">Motley Fool</a>). X-energy's revenue and grant income was $66.3 million in the same quarter, up 118% year over year, mostly for engineering work under a federal program; it calls fuel a potential long-term source of recurring revenue (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/11/12/x-energy-xe-q3-2026-earnings-call-transcript/\">X-energy call transcript, Motley Fool</a>).</p>\n    <p><strong>When it adds up.</strong> Next quarter at the earliest, and gradually, because supply starts Jan 1, 2027 and ramps for two years (<a href=\"https://www.powermag.com/vistra-x-energy-confirm-amazon-backed-960-mw-nuclear-smr-plans-at-beaver-valley\">POWER</a>). Vistra had already hedged 98% of its expected 2027 generation as of Oct 30. Its 2027 forecast is $7.7 billion to $8.5 billion of adjusted EBITDA (earnings before interest, taxes, depreciation and amortization). That was issued on Nov 6, when an executive told analysts, \"We still have not contracted Beaver Valley\" (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/11/06/vistra-vst-q3-2026-earnings-call-transcript/\">Vistra call transcript, Motley Fool</a>). We found no revenue forecast from Vistra in these sources. X-energy expects its first project, in Texas, to be commissioned in the early 2030s (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/11/12/x-energy-xe-q3-2026-earnings-call-transcript/\">X-energy call transcript, Motley Fool</a>).</p>\n    <p><strong>How much, and whether it recurs.</strong> The contract recurs for 20 years, but the companies haven't disclosed a price. One comparison is public: Talen Energy expects up to $1.4 billion a year from its Amazon contract once deliveries from Pennsylvania's Susquehanna nuclear plant reach the full 1,920 MW, no later than 2032 (<a href=\"https://www.powermag.com/talen-amazon-launch-18b-nuclear-ppa-a-grid-connected-ipp-model-for-the-data-center-era/\">POWER</a>). None of these sources gives a value for X-energy's work at Beaver Valley.</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: Talen's figure works out to about $730,000 per megawatt a year at full volume. At that rate Beaver Valley's 1,872 MW would bring Vistra up to about $1.37 billion a year once fully ramped in 2029, equal to roughly 7% of its revenue over the past 12 months. Most of that would replace sales the plant already makes, so the gain is the difference between Amazon's price and the market's. With 98% of 2027 output hedged before the deal, little of it is likely to show in 2027. X-energy's revenue from the site is further off: reactor sales only if Vistra and Amazon decide to build, then fuel for as long as the reactors run.</p>\n    </aside>\n"
+}
