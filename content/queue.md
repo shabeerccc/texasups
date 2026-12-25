@@ -49,6 +49,8 @@ Stage 2 pass. These lines are leads from the owner's research, not sources.
 - 2026-12-23-spacex-recovers-whole-starship-first-time (Daily Watch: Starship Flight 16 ship catch)
 - 2026-12-23-congress-chip-export-bill-331-0-location-checks (Daily Watch: chip export-control package passes Congress)
 - 2026-12-24-amazon-beaver-valley-1872-mw-nuclear-12-reactors-fuel (WebSearch: Amazon-Vistra Beaver Valley nuclear deal)
+- 2026-12-25-pjm-capacity-shortfall-16-3-gw-price-cap (news scan: PJM 2029/30 capacity auction)
+- 2026-12-25-ai-firms-seek-seven-year-memory-contracts (news scan: seven-year memory supply contracts)
 
 ## Dropped
 

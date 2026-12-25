@@ -1,0 +1,117 @@
+{
+  "slug": "2026-12-25-pjm-capacity-shortfall-16-3-gw-price-cap",
+  "date": "2026-12-25",
+  "title": "PJM's Capacity Shortfall More Than Doubles to 16.3 GW; Paying Twice as Much Would Have Added 0.5 GW",
+  "dek": "The largest US grid secured 89.7% of the capacity it wants for 2029/30. In PJM's own simulation, removing the price cap doubles the bill to $32.4 billion and barely moves the gap.",
+  "card": "PJM's December auction fell 16.3 GW short for 2029/30, up from 6.8 GW in July. Without the price cap the cost would have doubled to $32.4 billion for about 0.5 GW more.",
+  "mins": 4,
+  "layers": [
+    "reservoir",
+    "regulation"
+  ],
+  "maps": [
+    [
+      "reservoir",
+      "131,466 MW of power plant capacity bought for 2029/30, 16,313 MW short of the target once utilities' own supply is counted"
+    ],
+    [
+      "regulation",
+      "A federally approved price cap set the price, and federal regulators have been asked to rule on PJM's one-time purchase by Jan 29"
+    ]
+  ],
+  "mech": [
+    [
+      "PJM Capacity Shortfall Surges to 16.3 GW in Third Consecutive Auction to Miss Reliability Target",
+      "https://www.powermag.com/pjm-capacity-shortfall-surges-to-16-3-gw-in-third-consecutive-auction-to-miss-reliability-target/",
+      "POWER",
+      "Dec 23, 2026"
+    ],
+    [
+      "PJM's 2028/2029 Capacity Auction Falls Short of Reliability Standard for Second Straight Year",
+      "https://www.powermag.com/pjms-2028-2029-capacity-auction-falls-short-of-reliability-standard-for-second-straight-year/",
+      "POWER",
+      "Jul 17, 2026"
+    ],
+    [
+      "GE Vernova third-quarter 2026 results release",
+      "https://www.gevernova.com/sites/default/files/gev_webcast_pressrelease_10282026.pdf",
+      "GE Vernova",
+      "Oct 28, 2026"
+    ],
+    [
+      "Ansaldo Returns to U.S. Gas Turbine Market as Equipment Crunch Widens Supplier Field",
+      "https://www.powermag.com/ansaldo-us-gas-turbine-market-equipment-crunch/",
+      "POWER",
+      "Sep 1, 2026"
+    ],
+    [
+      "Data centers may face temporary power cuts to prevent blackouts on largest US grid",
+      "https://techcrunch.com/2026/07/28/data-centers-may-face-temporary-power-cuts-to-prevent-blackouts-on-largest-us-grid/",
+      "TechCrunch",
+      "Jul 28, 2026"
+    ],
+    [
+      "America's largest grid wants to cut power to new data centers first during shortages",
+      "https://www.tomshardware.com/tech-industry/data-centers/new-data-centers-on-americas-largest-grid-face-first-in-line-blackouts-unless-they-bring-their-own-power",
+      "Tom's Hardware",
+      "Aug 17, 2026"
+    ],
+    [
+      "Exelon Q3 2026 Earnings Call Transcript",
+      "https://www.fool.com/earnings/call-transcripts/2026/10/30/exelon-exc-q3-2026-earnings-call-transcript/",
+      "The Motley Fool",
+      "Oct 30, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "PJM Capacity Shortfall Surges to 16.3 GW in Third Consecutive Auction to Miss Reliability Target",
+      "https://www.powermag.com/pjm-capacity-shortfall-surges-to-16-3-gw-in-third-consecutive-auction-to-miss-reliability-target/",
+      "POWER",
+      "Dec 23, 2026"
+    ],
+    [
+      "Constellation Energy company profile: revenue for the nine months ended Sept 30, 2026",
+      "https://www.fool.com/quote/nasdaq/ceg/",
+      "The Motley Fool",
+      "read Dec 25, 2026"
+    ],
+    [
+      "Talen Energy company profile: revenue for the quarter ended Sept 30, 2026",
+      "https://www.fool.com/quote/nasdaq/tln/",
+      "The Motley Fool",
+      "read Dec 25, 2026"
+    ],
+    [
+      "Talen Energy Q3 2026 Earnings Call Transcript",
+      "https://www.fool.com/earnings/call-transcripts/2026/11/03/talen-energy-tln-q3-2026-earnings-call-transcript/",
+      "The Motley Fool",
+      "Nov 3, 2026"
+    ]
+  ],
+  "why": "The grid serving 13 states has bought less capacity than it says it needs for 2029/30, and its simulation suggests a higher price would have added little in this auction. This was the last auction scheduled under the price cap.",
+  "topics": [
+    "ai-power"
+  ],
+  "connects": [
+    {
+      "slug": "2026-12-24-amazon-beaver-valley-1872-mw-nuclear-12-reactors-fuel",
+      "dir": "same",
+      "why": "Amazon's contract takes 1,872 MW of existing nuclear output on PJM's grid, the kind of deal PJM says adds load without supply while it is 16,313 MW short.",
+      "analysis": true
+    },
+    {
+      "slug": "2026-12-01-gas-turbines-sold-out-through-2030",
+      "dir": "same",
+      "why": "PJM's 16.3 GW gap opens in June 2029, but GE Vernova, holding 122 GW of turbine orders and reservations, is mostly sold out through 2030.",
+      "analysis": true
+    },
+    {
+      "slug": "2026-12-02-data-centers-electric-bill-pjm-capacity",
+      "dir": "same",
+      "why": "PJM's previous two auctions cost $16.4 billion each at the cap; this one costs $16.2 billion, so the capacity charge behind household bills barely moves.",
+      "analysis": true
+    }
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">On Dec 22, PJM Interconnection, the grid operator for 13 states and Washington, DC, said its latest auction left it 16.3 gigawatts (GW) short of the power plant capacity it wants for the year starting June 1, 2029 (<a href=\"https://www.powermag.com/pjm-capacity-shortfall-surges-to-16-3-gw-in-third-consecutive-auction-to-miss-reliability-target/\">POWER</a>). The auction before it, in July, fell about 6.8 GW short (<a href=\"https://www.powermag.com/pjms-2028-2029-capacity-auction-falls-short-of-reliability-standard-for-second-straight-year/\">POWER, July</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>PJM pays plants to be available.</strong> A capacity auction buys a promise to run when the grid is stressed. Each plant is credited for what it can be counted on to deliver, and across PJM that credit averages 76.7 megawatts (MW) for every 100 MW installed, down from 78.3 in July. PJM wanted 158,712 MW of credited capacity. It counted 142,399 MW: 131,466 MW bought in the auction plus 10,933 MW that some utilities supply for themselves (<a href=\"https://www.powermag.com/pjm-capacity-shortfall-surges-to-16-3-gw-in-third-consecutive-auction-to-miss-reliability-target/\">POWER</a>).</p>\n    <p><strong>What the gap means.</strong> PJM's spare margin over peak demand comes out at 8%, against a target of 20.4%. Its chief operating officer said 8% corresponds to roughly three supply shortfalls a year under the auction's assumptions; the standard is one in 10 years. He added that this does not necessarily mean customers will lose power (<a href=\"https://www.powermag.com/pjm-capacity-shortfall-surges-to-16-3-gw-in-third-consecutive-auction-to-miss-reliability-target/\">POWER</a>). Exelon, a large utility owner in the region, told analysts in October that the gap could reach about 11.5 GW by 2030 (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/10/30/exelon-exc-q3-2026-earnings-call-transcript/\">Exelon call transcript, Motley Fool</a>). PJM is already past that.</p>\n    <p><strong>Where the extra 9.5 GW came from.</strong> The target rose 2,699 MW, largely on expected data centers and other large users. Total capacity committed fell 2,779 MW, and lower credit ratings tied to winter risk were a major cause. Utilities that supply themselves also set aside about 4,004 MW more than in July for demand beyond PJM's forecast, and PJM doesn't count that toward the target. PJM's operating chief added that when large new users contract with existing plants, the grid gains load without new supply (<a href=\"https://www.powermag.com/pjm-capacity-shortfall-surges-to-16-3-gw-in-third-consecutive-auction-to-miss-reliability-target/\">POWER</a>).</p>\n    <p><strong>Why a higher price would have added little this time.</strong> The auction cleared (sold) at its cap, $337.83 per MW per day, and only 2,067 MW of the 133,534 MW offered went unsold. PJM re-ran it without the cap. Prices rose to between $594 and $892 depending on the area, and the total bill doubled from $16.2 billion to $32.4 billion, yet only 499 MW more cleared. The re-run used only offers already submitted, so it can't show whether higher prices would draw new plants later; PJM warns that a cap can reduce investment (<a href=\"https://www.powermag.com/pjm-capacity-shortfall-surges-to-16-3-gw-in-third-consecutive-auction-to-miss-reliability-target/\">POWER</a>). New plants also need equipment that is hard to get: GE Vernova had 122 GW of gas turbines on order or reserved at the end of September and shipped 5 GW in the third quarter (<a href=\"https://www.gevernova.com/sites/default/files/gev_webcast_pressrelease_10282026.pdf\">GE Vernova</a>). In July it was mostly sold out through 2030 (<a href=\"https://www.powermag.com/ansaldo-us-gas-turbine-market-equipment-crunch/\">POWER</a>). New plants and upgrades in this auction came to 1,344 MW (<a href=\"https://www.powermag.com/pjm-capacity-shortfall-surges-to-16-3-gw-in-third-consecutive-auction-to-miss-reliability-target/\">POWER</a>).</p>\n    <p><strong>What else PJM is trying.</strong> In July it said it would cut power first to new data centers of 50 MW or more from June 2027 (<a href=\"https://techcrunch.com/2026/07/28/data-centers-may-face-temporary-power-cuts-to-prevent-blackouts-on-largest-us-grid/\">TechCrunch</a>), unless they bring their own supply (<a href=\"https://www.tomshardware.com/tech-industry/data-centers/new-data-centers-on-americas-largest-grid-face-first-in-line-blackouts-unless-they-bring-their-own-power\">Tom's Hardware</a>). Federal regulators rejected key parts of that plan on Oct 9, and PJM is aiming to file a revised version around the end of January. Separately, it wants a one-time purchase of new capacity, sized to the earlier 2028/29 gap, and has asked regulators to rule by Jan 29 so buying can start March 1, 2027 (<a href=\"https://www.powermag.com/pjm-capacity-shortfall-surges-to-16-3-gw-in-third-consecutive-auction-to-miss-reliability-target/\">POWER</a>).</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>16.3 GW</b><span>short of PJM's target for 2029/30, against 6.8 GW for 2028/29</span></div>\n      <div class=\"stat\"><b>8%</b><span>projected spare margin, against a 20.4% target</span></div>\n      <div class=\"stat\"><b>499 MW</b><span>extra capacity in PJM's simulation without the price cap</span></div>\n    </div>\n    <aside class=\"analysis\">\n      <p>Our analysis: at the cap, a megawatt earns about $123,000 a year ($337.83 × 365). In the simulation, $16.2 billion more buys 499 MW, or about $32 million per extra megawatt a year, roughly 260 times as much. The gap is that wide because a higher clearing price goes to every plant, including the 131,466 MW already sold at the cap, while only 2,067 MW of offers went unsold. The gap's growth splits into 28% higher target, 29% less capacity and 42% capacity set aside for other demand. At this auction's 1,344 MW of new supply, closing 16.3 GW would take about 12 auctions, even if the target stopped rising. With turbines mostly sold out through 2030, higher prices would mainly bring plants after this delivery year; in 2029 the quicker lever is how much new load connects.</p>\n    </aside>\n\n    <h2>The opportunity</h2>\n    <p><strong>Current revenue.</strong> Constellation Energy, which cleared 18,625 MW, the most of the three producers named here (<a href=\"https://www.powermag.com/pjm-capacity-shortfall-surges-to-16-3-gw-in-third-consecutive-auction-to-miss-reliability-target/\">POWER</a>), had operating revenue of $28.2 billion in the nine months to Sept 30, 2026, up 44.8% from the same period of 2025 (<a href=\"https://www.fool.com/quote/nasdaq/ceg/\">Motley Fool</a>). Talen Energy had $1.3 billion in the third quarter of 2026, of which $323 million was capacity revenue (<a href=\"https://www.fool.com/quote/nasdaq/tln/\">Motley Fool</a>).</p>\n    <p><strong>When it adds up.</strong> Not this quarter or next. These payments cover the year from June 1, 2029. Producers can raise cash against such payments early, though: Talen sold $1.5 billion of its 2027/28 and 2028/29 capacity payments for $1.3 billion in net proceeds. Its 2027 guidance is $2.5 billion to $2.85 billion of adjusted EBITDA (earnings before interest, taxes, depreciation and amortization) (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/11/03/talen-energy-tln-q3-2026-earnings-call-transcript/\">Talen call transcript, Motley Fool</a>). We found no revenue guidance in these sources.</p>\n    <p><strong>How much, and whether it recurs.</strong> Talen expects about $965 million for 2029/30 from the 7,827 MW it cleared, not counting about 2.9 GW it had already sold separately; Vistra cleared about 12,529 MW at the same price. Each auction covers one year, so the payment recurs only at whatever the next auction pays. This was the fourth and last auction scheduled under the temporary price cap and floor. The next is scheduled for May 2027. PJM wants to defer it about three years, and state regulators have asked it to keep the date and extend the cap (<a href=\"https://www.powermag.com/pjm-capacity-shortfall-surges-to-16-3-gw-in-third-consecutive-auction-to-miss-reliability-target/\">POWER</a>).</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: Constellation's 18,625 MW at $337.83 a day comes to about $2.3 billion for the year, and Vistra's 12,529 MW to about $1.5 billion. Constellation's figure equals roughly 6% of its 2026 revenue, annualized from nine months. Without a cap, PJM's simulation prices of $594 to $892 would raise payments to existing plants by 76% to 164% if the next auction were as tight. Whether the cap is extended therefore matters more to these companies' revenue than this result does, and customers would carry the cost.</p>\n    </aside>\n"
+}
