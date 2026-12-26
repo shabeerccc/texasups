@@ -51,6 +51,8 @@ Stage 2 pass. These lines are leads from the owner's research, not sources.
 - 2026-12-24-amazon-beaver-valley-1872-mw-nuclear-12-reactors-fuel (WebSearch: Amazon-Vistra Beaver Valley nuclear deal)
 - 2026-12-25-pjm-capacity-shortfall-16-3-gw-price-cap (news scan: PJM 2029/30 capacity auction)
 - 2026-12-25-ai-firms-seek-seven-year-memory-contracts (news scan: seven-year memory supply contracts)
+- 2026-12-26-doe-foreign-grid-equipment-rule-2805-mw (news scan: DOE proposed rule on foreign grid equipment)
+- 2026-12-26-laptop-ai-models-16-months-behind-frontier (news scan: Epoch AI laptop model lag)
 
 ## Dropped
 

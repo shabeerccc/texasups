@@ -1,0 +1,111 @@
+{
+  "slug": "2026-12-26-doe-foreign-grid-equipment-rule-2805-mw",
+  "date": "2026-12-26",
+  "title": "DOE Proposes a Review That Could Block Foreign Grid Equipment; About 3,000 Hacked Batteries Could Match Texas's Worst Planned Loss",
+  "dek": "The proposed rule bans nothing yet. It would let DOE judge equipment by how much capacity shares the same software, which matters when a grid's fast reserves can have under half a second to catch a sudden loss.",
+  "card": "DOE's Dec 23 proposal would let it review and block foreign grid equipment deals. By our math, about 3,000 large battery units failing together would equal the biggest sudden loss Texas plans for.",
+  "mins": 4,
+  "layers": [
+    "regulation",
+    "mains",
+    "reservoir"
+  ],
+  "maps": [
+    [
+      "regulation",
+      "A proposed DOE process to review, license or block foreign equipment deals started after August 26, 2026"
+    ],
+    [
+      "mains",
+      "Transformers, breakers and lines of 69 kilovolts and up"
+    ],
+    [
+      "reservoir",
+      "Turbines, generators, grid batteries and inverters that supply power"
+    ]
+  ],
+  "mech": [
+    [
+      "Energy Department Implements President Trump's Executive Order to Protect America's Electric Grid from Foreign Threats",
+      "https://www.energy.gov/node/4862027",
+      "US Department of Energy",
+      "Dec 23, 2026"
+    ],
+    [
+      "Securing the United States Bulk-Power System (notice of proposed rulemaking)",
+      "https://www.energy.gov/sites/default/files/2026-12/Securing_the_US_Bulk-Power_System.pdf",
+      "US Department of Energy",
+      "Dec 23, 2026"
+    ],
+    [
+      "DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System",
+      "https://www.powermag.com/doe-proposes-targeted-foreign-equipment-restrictions-to-secure-u-s-bulk-power-system/",
+      "POWER",
+      "Dec 24, 2026"
+    ],
+    [
+      "Executive Order 14421: Managing the Risk of a Ban on Chinese Grid Equipment",
+      "https://www.powermag.com/executive-order-14421-managing-the-risk-of-a-ban-on-chinese-grid-equipment/",
+      "POWER (commentary)",
+      "Oct 27, 2026"
+    ],
+    [
+      "Inertia: Basic Concepts and Impacts on the ERCOT Grid",
+      "https://www.ercot.com/files/docs/2018/04/04/Inertia_Basic%20Concepts%20and%20Impacts%20on%20the%20ERCOT%20Grid_2024.docx",
+      "ERCOT",
+      "Dec 2, 2024"
+    ],
+    [
+      "Tesla is installing 372 Megapacks in a 1.4 GWh Dutch grid battery",
+      "https://electrek.co/2026/12/09/tesla-megapack-netherlands-mufasa-1-4-gwh-battery/",
+      "Electrek",
+      "Dec 9, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "GE Vernova 3Q 2026 Results & Acquisition of Trench Group (call transcript)",
+      "https://www.gevernova.com/sites/default/files/gev_webcast_transcript_10282026.pdf",
+      "GE Vernova",
+      "Oct 28, 2026"
+    ],
+    [
+      "Transformers in 2026: Shortage, Scramble, or Self-Inflicted Crisis?",
+      "https://www.powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/",
+      "POWER",
+      "Jan 2, 2026"
+    ],
+    [
+      "DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System",
+      "https://www.powermag.com/doe-proposes-targeted-foreign-equipment-restrictions-to-secure-u-s-bulk-power-system/",
+      "POWER",
+      "Dec 24, 2026"
+    ],
+    [
+      "Energy Department Implements President Trump's Executive Order to Protect America's Electric Grid from Foreign Threats",
+      "https://www.energy.gov/node/4862027",
+      "US Department of Energy",
+      "Dec 23, 2026"
+    ]
+  ],
+  "why": "DOE has proposed how it would review, and could block, foreign-made transformers, batteries and other high-voltage grid equipment it judges a security risk. Nothing is banned yet, but deals started after August 26, 2026 could be reviewed.",
+  "topics": [
+    "transformers",
+    "ai-power"
+  ],
+  "connects": [
+    {
+      "slug": "2026-12-06-transformer-waits-160-weeks-tesla-powercore",
+      "dir": "related",
+      "why": "A blocked transformer purchase would send the buyer back into a queue that passed 160 weeks for US step-up units by early 2026.",
+      "analysis": true
+    },
+    {
+      "slug": "2026-12-09-ai-data-center-batteries-61-gwh-2027",
+      "dir": "related",
+      "why": "Batteries that only back up a data center fall outside DOE's proposal; any US share of the projected 61 GWh for 2027 that also serves the grid could be reviewed.",
+      "analysis": true
+    }
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">On Dec 23 the US Department of Energy (DOE) proposed a process for reviewing, and if needed blocking, purchases of foreign-made equipment for the high-voltage grid (<a href=\"https://www.energy.gov/node/4862027\">DOE</a>). The proposal bans no specific product. It applies to deals started after August 26, 2026, the date of the executive order behind it (<a href=\"https://www.powermag.com/doe-proposes-targeted-foreign-equipment-restrictions-to-secure-u-s-bulk-power-system/\">POWER</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>What is covered.</strong> The list includes substation transformers, high-voltage breakers, turbines, grid-connected inverters (which turn battery or solar power into grid power) and battery storage. Lines of 69 kilovolts and up count; local distribution does not (<a href=\"https://www.energy.gov/sites/default/files/2026-12/Securing_the_US_Bulk-Power_System.pdf\">proposed rule</a>). Backup batteries and generators that only serve a data center or hospital on site stay outside (<a href=\"https://www.powermag.com/doe-proposes-targeted-foreign-equipment-restrictions-to-secure-u-s-bulk-power-system/\">POWER</a>).</p>\n    <p><strong>Being foreign is not enough.</strong> DOE must also tie the deal to a covered foreign entity and find an undue or unacceptable risk. A supplier's nationality or headquarters alone does not settle it (<a href=\"https://www.powermag.com/doe-proposes-targeted-foreign-equipment-restrictions-to-secure-u-s-bulk-power-system/\">POWER</a>). The covered category at its core includes Chinese entities, according to two Vinson &amp; Elkins lawyers writing about the order in October (<a href=\"https://www.powermag.com/executive-order-14421-managing-the-risk-of-a-ban-on-chinese-grid-equipment/\">POWER commentary</a>).</p>\n    <p><strong>Why shared software matters.</strong> One factor DOE would weigh is the combined capacity of sites that could be affected through a shared product, cloud service, remote-access path or update (<a href=\"https://www.energy.gov/sites/default/files/2026-12/Securing_the_US_Bulk-Power_System.pdf\">proposed rule</a>). Texas shows why the total matters. Its grid operator, ERCOT, plans for losing 2,805 megawatts (MW) at once, the size of its two largest units, both at the South Texas nuclear plant. At the lowest level of spinning generation ERCOT considers safe, frequency would then fall from 59.7 to 59.3 hertz (Hz) in 0.416 seconds, just long enough for its fast reserves to respond. With less spinning mass, frequency could reach 59.3 Hz first, where the grid starts cutting off customers automatically (<a href=\"https://www.ercot.com/files/docs/2018/04/04/Inertia_Basic%20Concepts%20and%20Impacts%20on%20the%20ERCOT%20Grid_2024.docx\">ERCOT, December 2024</a>).</p>\n    <p><strong>How big one battery site is.</strong> A 350 MW project in the Netherlands uses 372 Tesla Megapacks (<a href=\"https://electrek.co/2026/12/09/tesla-megapack-netherlands-mufasa-1-4-gwh-battery/\">Electrek</a>). By our arithmetic that is about 0.94 MW per unit.</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>2,805 MW</b><span>sudden loss ERCOT plans for, its two largest units</span></div>\n      <div class=\"stat\"><b>0.416 s</b><span>for frequency to fall from 59.7 to 59.3 Hz at ERCOT's critical inertia level</span></div>\n      <div class=\"stat\"><b>128 weeks</b><span>average US power transformer lead time, Q2 2025</span></div>\n    </div>\n    <aside class=\"analysis\">\n      <p>Our analysis: 2,805 MW divided by 0.94 MW is about 3,000 battery units, or eight sites the size of the Dutch one. If that many units shared one faulty or hostile update and stopped while discharging at full power, the loss would match the largest one Texas plans for. One battery site that size is only an eighth of the total, so checking battery sites one at a time would miss the problem. That is the logic behind counting combined capacity. A transformer carries a different risk: with less software to hijack, the bigger danger is waiting years for a replacement if supply is cut off.</p>\n    </aside>\n\n    <h2>The opportunity</h2>\n    <p><strong>Supply is already short.</strong> US power transformers took an average of 128 weeks to arrive in the second quarter of 2025, and generator step-up units, which raise a plant's output to grid voltage, took 144, according to Wood Mackenzie. Power transformer prices were up 77% since 2019 (<a href=\"https://www.powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/\">POWER, January 2026</a>).</p>\n    <p><strong>Current revenue.</strong> GE Vernova is one large supplier of this equipment. Its Electrification segment, which sells transformers, switchgear and substations, grew revenue 51% year over year in the third quarter of 2026, or 16% without acquisitions and currency effects. Orders were $5.4 billion in the quarter, down 9% year over year against a period with one unusually large Saudi order, and roughly 1.4 times revenue. The segment expects $14.5 billion to $15 billion of revenue for 2026 (<a href=\"https://www.gevernova.com/sites/default/files/gev_webcast_transcript_10282026.pdf\">GE Vernova call transcript</a>).</p>\n    <p><strong>When it adds up.</strong> The proposal is due in the Federal Register on Dec 29 (<a href=\"https://www.powermag.com/doe-proposes-targeted-foreign-equipment-restrictions-to-secure-u-s-bulk-power-system/\">POWER</a>), and comments stay open for 60 days after that (<a href=\"https://www.energy.gov/node/4862027\">DOE</a>). By our count that runs to Feb 27, 2027. Neither DOE nor POWER gives a date for a final rule.</p>\n    <p><strong>How much, and whether it recurs.</strong> No source we opened puts a dollar value on orders that might move between suppliers. Equipment sales are one-time, though backlogs spread them over years: the segment's total backlog is $46 billion. GE Vernova has also booked $900 million of US transformer orders in 2026 that its factories worldwide will fill (<a href=\"https://www.gevernova.com/sites/default/files/gev_webcast_transcript_10282026.pdf\">GE Vernova call transcript</a>).</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: orders of $5.4 billion at 1.4 times revenue imply about $3.9 billion of segment revenue in the third quarter. A final rule can't add to that this quarter and is unlikely to next quarter, because comments run to Feb 27, 2027 and large transformers take years to arrive. Orders could move sooner, since deals started after August 26, 2026 would be open to review. At the midpoint of the 2026 forecast, $14.75 billion, a $46 billion backlog is about 3.1 years of work. A buyer turned away from one supplier therefore joins a line that is already years long, and the likelier early effect is higher prices and longer waits at suppliers buyers see as safe. Foreign factories don't lose out automatically, since a transformer built abroad is blocked only if DOE also finds a covered entity and a risk. Sellers of batteries and inverters face the sharper question, because their products carry the remote access and updates that DOE wants to examine.</p>\n    </aside>\n"
+}
