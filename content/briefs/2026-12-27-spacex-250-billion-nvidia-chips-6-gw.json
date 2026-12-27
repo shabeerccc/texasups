@@ -1,0 +1,106 @@
+{
+  "slug": "2026-12-27-spacex-250-billion-nvidia-chips-6-gw",
+  "date": "2026-12-27",
+  "title": "SpaceX's Reported $250 Billion Nvidia Bill for 2027 Buys About 6 GW at Nvidia's Own Math; Musk Wants 10",
+  "dek": "Nvidia puts its newest systems at about $40 billion per gigawatt of data center. At that rate, 10 gigawatts would cost $400 billion.",
+  "card": "SpaceX is reportedly on track to buy $250 billion of Nvidia chips in 2027. At Nvidia's $40 billion per gigawatt, that covers about 6 of the 10 gigawatts Elon Musk wants to add.",
+  "mins": 4,
+  "layers": [
+    "water-tower",
+    "pumping-station",
+    "financial-plumbing"
+  ],
+  "maps": [
+    [
+      "water-tower",
+      "SpaceX's plan to add 10 gigawatts of AI computing in 2027"
+    ],
+    [
+      "pumping-station",
+      "Nvidia's Vera Rubin systems, at about $40 billion per gigawatt"
+    ],
+    [
+      "financial-plumbing",
+      "A reported $250 billion of purchases against $25.6 billion of firm 2027 commitments"
+    ]
+  ],
+  "mech": [
+    [
+      "SpaceX Reportedly Emerges as NVIDIA's Top Customer, with $250B in Chip Spending Expected in 2027",
+      "https://www.trendforce.com/news/2026/12/24/news-spacex-reportedly-emerges-as-nvidias-top-customer-with-250b-in-chip-spending-expected-in-2027/",
+      "TrendForce News",
+      "Dec 24, 2026"
+    ],
+    [
+      "Nvidia Q2 fiscal 2027 earnings call transcript",
+      "https://www.fool.com/earnings/call-transcripts/2026/08/31/nvidia-nvda-q2-2027-earnings-call-transcript/",
+      "Motley Fool",
+      "Aug 31, 2026"
+    ],
+    [
+      "SpaceX Could Become Nvidia's Biggest Customer in 2027",
+      "https://www.fool.com/investing/2026/12/26/spacex-could-become-nvidias-biggest-customer-in-2027-heres-what-it-means-for-the-chipmaker/",
+      "Motley Fool",
+      "Dec 26, 2026"
+    ],
+    [
+      "Starlink Reaches 13.6 Million Subscribers Globally as SpaceX Revenue Jumps 161%",
+      "https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/",
+      "Broadband Breakfast",
+      "Oct 20, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+      "Nvidia",
+      "Nov 17, 2026"
+    ],
+    [
+      "Starlink Reaches 13.6 Million Subscribers Globally as SpaceX Revenue Jumps 161%",
+      "https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/",
+      "Broadband Breakfast",
+      "Oct 20, 2026"
+    ],
+    [
+      "SpaceX locks in $40B GPU financing deal with Apollo",
+      "https://techcrunch.com/2026/10/26/spacex-locks-in-40b-gpu-financing-deal-with-apollo/",
+      "TechCrunch",
+      "Oct 26, 2026"
+    ],
+    [
+      "Elon Musk's Tesla-SpaceX mega-merger was never going to add up",
+      "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "TechCrunch",
+      "Dec 8, 2026"
+    ],
+    [
+      "SpaceX Reportedly Emerges as NVIDIA's Top Customer, with $250B in Chip Spending Expected in 2027",
+      "https://www.trendforce.com/news/2026/12/24/news-spacex-reportedly-emerges-as-nvidias-top-customer-with-250b-in-chip-spending-expected-in-2027/",
+      "TrendForce News",
+      "Dec 24, 2026"
+    ]
+  ],
+  "why": "SpaceX is reportedly on track to buy about $250 billion of Nvidia chips in 2027, more than a third of Nvidia's projected sales for the year. The figure comes from one unnamed source, and only $25.6 billion of SpaceX's 2027 spending was locked in at the end of September.",
+  "topics": [
+    "spacex",
+    "ai-cloud",
+    "chips"
+  ],
+  "connects": [
+    {
+      "slug": "2026-12-12-spacex-apollo-gpu-lease-8-28-percent",
+      "dir": "related",
+      "why": "The lease covers up to $51 billion of chips; at Nvidia's $40 billion per gigawatt, that would fill about 1.3 gigawatts.",
+      "analysis": true
+    },
+    {
+      "slug": "2026-12-06-spacex-ai-campuses-10-gw-december-9",
+      "dir": "related",
+      "why": "Those two campus plans list 10.3 gigawatts of power; $250 billion of chips would fill about 6.3 gigawatts at Nvidia's $40 billion rate.",
+      "analysis": true
+    }
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">SpaceX is on track to buy about $250 billion of Nvidia chips in 2027, The New York Times reported on Dec 23, citing one person familiar with the matter. That would be more than a third of the roughly $700 billion Nvidia is projected to sell in the year (<a href=\"https://www.trendforce.com/news/2026/12/24/news-spacex-reportedly-emerges-as-nvidias-top-customer-with-250b-in-chip-spending-expected-in-2027/\">TrendForce News</a>). The figure rests on that one source and is \"far from guaranteed\": SpaceX had only $25.6 billion of spending it couldn't cancel lined up for 2027 at the end of September (<a href=\"https://www.fool.com/investing/2026/12/26/spacex-could-become-nvidias-biggest-customer-in-2027-heres-what-it-means-for-the-chipmaker/\">Motley Fool</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>What a gigawatt of Nvidia costs.</strong> AI data centers are measured by the power they draw, in gigawatts (GW, a billion watts). On its August earnings call Nvidia said its revenue opportunity per gigawatt had grown from about $18 billion with its Hopper chips to $25 billion with Blackwell and $40 billion with Vera Rubin, its newest system. The jump comes from selling more of the building's contents: processors, networking gear and a separate chip for running AI models. The whole gigawatt, with everything else in it, is about a $60 billion investment (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/08/31/nvidia-nvda-q2-2027-earnings-call-transcript/\">Nvidia call transcript</a>).</p>\n    <p><strong>What SpaceX wants.</strong> It had 1.7 GW of computing at the end of September and expected 2.5 to 3 GW by year end (<a href=\"https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/\">Broadband Breakfast</a>). For 2027, Elon Musk thinks it can add another 10 GW (<a href=\"https://www.fool.com/investing/2026/12/26/spacex-could-become-nvidias-biggest-customer-in-2027-heres-what-it-means-for-the-chipmaker/\">Motley Fool</a>).</p>\n    <p><strong>The two numbers don't match at Nvidia's rate.</strong> By our arithmetic, $250 billion at $40 billion per gigawatt is 6.25 GW. Ten gigawatts would be $400 billion of Nvidia equipment.</p>\n    <p><strong>Discounts could close some of the gap.</strong> The Times also reported that SpaceX's rebates on chips and other products were larger than those of all other Nvidia customers combined in recent quarters (<a href=\"https://www.fool.com/investing/2026/12/26/spacex-could-become-nvidias-biggest-customer-in-2027-heres-what-it-means-for-the-chipmaker/\">Motley Fool</a>). No source we opened gives the size of the rebate.</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>$250B</b><span>SpaceX's reported 2027 spending on Nvidia chips, unconfirmed</span></div>\n      <div class=\"stat\"><b>$40B</b><span>Nvidia's revenue opportunity per gigawatt with Vera Rubin</span></div>\n      <div class=\"stat\"><b>6.25 GW</b><span>what $250 billion buys at that rate, by our arithmetic</span></div>\n    </div>\n    <aside class=\"analysis\">\n      <p>Our analysis: for $250 billion to buy the full 10 GW, SpaceX would have to pay $25 billion per gigawatt, 37.5% less than Nvidia's Vera Rubin figure. That happens to be the Blackwell rate, so either a very large rebate or a mix heavy in older chips would get there. Two other explanations need no discount: SpaceX adds closer to 6 GW in 2027, or some of the chips are bought by leasing companies and never appear in its own total. Until the rebate is known, about 6 GW is what the money clearly supports. The other 4 GW needs a discount, older chips or someone else's balance sheet.</p>\n    </aside>\n\n    <h2>The opportunity</h2>\n    <p><strong>Current revenue.</strong> Nvidia reported $115.8 billion for the quarter that ended Oct 25, up 103% year over year, and expects $130 billion, plus or minus 3%, for the current one (<a href=\"https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027\">Nvidia</a>). SpaceX reported $14.6 billion for the third quarter, up 161% year over year. Its AI and computing segment brought in $7.6 billion of that, from cloud computing agreements and AI products (<a href=\"https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/\">Broadband Breakfast</a>). Much of the segment's growth came from renting data center capacity to AI developers such as Anthropic and Google (<a href=\"https://www.trendforce.com/news/2026/12/24/news-spacex-reportedly-emerges-as-nvidias-top-customer-with-250b-in-chip-spending-expected-in-2027/\">TrendForce News</a>). SpaceX also uses its computing to run its own Grok models (<a href=\"https://techcrunch.com/2026/10/26/spacex-locks-in-40b-gpu-financing-deal-with-apollo/\">TechCrunch, October</a>).</p>\n    <p><strong>When it adds up.</strong> The reported purchases are for 2027, so they fall outside SpaceX's current quarter, which ends Dec 31. Nvidia says Vera Rubin systems have started shipping and will come online at SpaceX soon (<a href=\"https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027\">Nvidia</a>). SpaceX expects $33 billion to $37 billion of total revenue in the first quarter of 2027 (<a href=\"https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/\">Broadband Breakfast</a>).</p>\n    <p><strong>How much, and whether it recurs.</strong> No source we opened describes a multi-year purchase contract. On SpaceX's side, finance chief Bret Johnsen said new computing pays for itself in less than a year at current prices. Total capital spending was expected to reach $35 billion to $40 billion in the fourth quarter of 2026 (<a href=\"https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/\">Broadband Breakfast</a>). Part of the money comes from outside. Under a financing deal, an Apollo-managed entity buys chips and leases them to SpaceX, starting in the first half of 2027. It was announced in October at about $40 billion (<a href=\"https://techcrunch.com/2026/10/26/spacex-locks-in-40b-gpu-financing-deal-with-apollo/\">TechCrunch, October</a>) and closed as a lease of up to $51 billion (<a href=\"https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/\">TechCrunch, December</a>).</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: spread evenly, $250 billion is $62.5 billion a quarter for Nvidia alone, about 1.6 to 1.8 times what SpaceX planned to spend on everything in the fourth quarter. The $25.6 billion of firm 2027 commitments at the end of September, for all suppliers, was about a tenth of the reported total. Even adding the whole $51 billion lease, most of the plan can still shrink. For Nvidia these would be one-time equipment sales; for SpaceX the chips bring in rent for as long as customers stay, so rent is the test. The AI segment's $7.6 billion quarter, annualized and divided by 1.7 GW, is about $18 billion per gigawatt a year. That is a rough average, because 1.7 GW is an end-of-quarter figure and the segment also sells AI products. It also understates what a rented gigawatt earns, because SpaceX runs Grok on part of the fleet. Still, paying back a $60 billion gigawatt within a year would take more than three times $18 billion, which only works if nearly all the new capacity is rented out at well above today's fleet average. Neither company could book much of this before calendar 2027.</p>\n    </aside>\n"
+}

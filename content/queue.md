@@ -53,6 +53,8 @@ Stage 2 pass. These lines are leads from the owner's research, not sources.
 - 2026-12-25-ai-firms-seek-seven-year-memory-contracts (news scan: seven-year memory supply contracts)
 - 2026-12-26-doe-foreign-grid-equipment-rule-2805-mw (news scan: DOE proposed rule on foreign grid equipment)
 - 2026-12-26-laptop-ai-models-16-months-behind-frontier (news scan: Epoch AI laptop model lag)
+- 2026-12-27-sk-hynix-hbm4e-8-high-50-percent-more-stacks (WebSearch: SK hynix starts HBM4E mass production)
+- 2026-12-27-spacex-250-billion-nvidia-chips-6-gw (Daily Watch: reported SpaceX-Nvidia $250B chip purchases)
 
 ## Dropped
 
