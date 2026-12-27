@@ -1,0 +1,53 @@
+{
+ "slug": "2026-12-27-state-of-the-pipe",
+ "date": "2026-12-27",
+ "title": "State of the pipe: PJM Falls 16.3 GW Short for 2029/30, and Twice the Money Would Have Added Just 0.5 GW",
+ "week_label": "Week of Dec 21",
+ "dek": "Amazon and Meta have 20-year power agreements, but the first of ten gas plants for Meta's campus is due in late 2028, and Micron's New York memory factory won't make its first wafers until 2030.",
+ "thread_html": "    <p>Much of the week was about buyers trying to secure power, chips and memory ahead of time. Amazon contracted a whole nuclear plant that already runs. Louisiana regulators cleared more gas plants for a single Meta data center campus. AI companies reportedly asked Samsung and SK hynix for longer memory contracts, and SpaceX was reported to be on track for a very large order of Nvidia chips. On the supply side, PJM Interconnection, the grid operator for 13 states and Washington, DC, reported the result of its latest capacity auction, which pays power plants to be available when the grid is stressed.</p>\n    <aside class=\"analysis\"><strong>Our analysis:</strong> the thread is that money can reserve supply much faster than anyone can build it. A long contract settles who gets the output, and adds to it only if something new gets built. The stages also depend on one another: a data center needs power before its chips can run, and each AI chip needs its memory stacks before it can ship, so a shortage at one stage strands money spent at the next. Two of this week's stories are about stretching what can already be made: SK hynix's shorter memory stacks, and a Starship that SpaceX has recovered whole and plans to fly again. The week's power briefs showed no comparable shortcut for adding supply. Until new plants and factories open, the buyers who signed early get served first, and a higher price mostly changes who waits.</aside>",
+ "sections": [
+  {
+   "layer": "reservoir",
+   "html": "        <p>PJM wants 158,712 MW of credited capacity (what plants can be counted on to deliver) for the year starting June 1, 2029, and counted 142,399 MW, 16.3 GW short. The previous auction, in July, fell about 6.8 GW short for 2028/29. When PJM re-ran the new auction without its price cap, the total bill doubled from $16.2 billion to $32.4 billion and 499 MW more cleared. The re-run used only offers already submitted, so it can't show whether higher prices would draw new plants later (<a href=\"../briefs/2026-12-25-pjm-capacity-shortfall-16-3-gw-price-cap.html\">PJM brief</a>). On the same grid, Amazon's contract covers all 1,872 MW of the Beaver Valley nuclear plant in Pennsylvania. Supply starts Jan 1, 2027 and reaches the full amount by Jan 1, 2029. The 12 small reactors proposed beside it, up to 960 MW, have no announced operating date (<a href=\"../briefs/2026-12-24-amazon-beaver-valley-1872-mw-nuclear-12-reactors-fuel.html\">Beaver Valley brief</a>). In Louisiana, the seven plants approved on Dec 16 total 5,278 MW and bring Meta's Hyperion campus to about 7,540 MW across ten. Entergy will own the seven, and a Meta subsidiary buys the power under a 20-year agreement with minimum bills for the full term. The three plants approved in 2025 come first, two in late 2028 and one by the end of 2029 (<a href=\"../briefs/2026-12-22-louisiana-meta-hyperion-seven-gas-plants-5278-mw.html\">Hyperion brief</a>).</p>"
+  },
+  {
+   "layer": "pumping-station",
+   "html": "        <p>SK hynix said on Dec 27 it has started mass production of HBM4E, the next generation of high-bandwidth memory (HBM, memory chips stacked beside an AI processor). It began with 8-layer, 32 GB stacks. By the brief's arithmetic, the same memory dies fill 50% more of these than 12-layer, 48 GB stacks, before counting defects. TrendForce expects 8-layer products to cost roughly 10% to 20% more per gigabit than 12-layer ones in 2027 (<a href=\"../briefs/2026-12-27-sk-hynix-hbm4e-8-high-50-percent-more-stacks.html\">HBM4E brief</a>). Huawei is targeting 2 million AI chip shipments in 2027, but a Morgan Stanley estimate puts China's own output of HBM3E, an earlier generation, at enough for about 800,000. Huawei is asking some customers to bring their own memory (<a href=\"../briefs/2026-12-21-huawei-2-million-ai-chips-800000-hbm.html\">Huawei brief</a>). The longer contracts AI companies are reportedly seeking would run seven years, against a typical five, though some want 10. None of the brief's sources shows a signed seven-year deal. New factories are slow: Micron expects first wafers from one Idaho plant in mid-2027 and from New York in 2030 (<a href=\"../briefs/2026-12-25-ai-firms-seek-seven-year-memory-contracts.html\">memory contracts brief</a>).</p>"
+  },
+  {
+   "layer": "mains",
+   "html": "        <p>On Dec 22 the launch tower at Starbase, Texas, caught Starship's upper stage 22.5 hours after liftoff, a day after catching its booster. It was the first time anyone has recovered every piece of an orbital-class rocket, and Elon Musk says both stages will fly again. The flight released 24 Starlink V3 (third-generation) satellites, which was set to bring the V3 total to 76; SpaceX's president has said a \"few hundred\" are needed before customers \"really feel the impact\" on speeds (<a href=\"../briefs/2026-12-23-spacex-recovers-whole-starship-first-time.html\">Starship recovery brief</a>). Musk expects two flights a week by the end of 2027. That is about 104 a year, by the brief's arithmetic, against 69 a year now approved across Florida and Texas (<a href=\"../briefs/2026-12-22-starship-flight-16-v3-booster-catch-ship-15-orbits.html\">booster catch brief</a>). On the ground, US power transformers took an average of 128 weeks to arrive in the second quarter of 2025, according to Wood Mackenzie (<a href=\"../briefs/2026-12-26-doe-foreign-grid-equipment-rule-2805-mw.html\">grid equipment brief</a>).</p>"
+  },
+  {
+   "layer": "water-tower",
+   "html": "        <p>SpaceX is on track to buy about $250 billion of Nvidia chips in 2027, The New York Times reported, citing one person familiar with the matter. Nvidia puts its revenue opportunity at $40 billion per gigawatt with Vera Rubin, its newest system, so by the brief's arithmetic $250 billion buys about 6 GW. Musk thinks SpaceX can add 10 GW in 2027; it had 1.7 GW at the end of September. At that date only $25.6 billion of its 2027 spending couldn't be canceled (<a href=\"../briefs/2026-12-27-spacex-250-billion-nvidia-chips-6-gw.html\">SpaceX chips brief</a>). At Hyperion, about 5 GW of the campus's draw will go to computing, a Meta spokesperson said in March (<a href=\"../briefs/2026-12-22-louisiana-meta-hyperion-seven-gas-plants-5278-mw.html\">Hyperion brief</a>).</p>"
+  },
+  {
+   "layer": "treatment",
+   "html": "        <p>The best open AI models that fit on a 48GB laptop would need about 16.2 months at their current pace to reach today's leading models, up from 6.3 months in January 2024, according to Epoch AI. The gap depends on the job. Small models now match what a leading model first scored 6.4 months ago on command-line work, and 28.5 months ago on recalling facts from memory (<a href=\"../briefs/2026-12-26-laptop-ai-models-16-months-behind-frontier.html\">laptop AI brief</a>).</p>"
+  },
+  {
+   "layer": "regulation",
+   "html": "        <p>The House voted 331-0 on Dec 21 to pass three chip export bills the Senate had already approved unanimously, sending them to President Trump. The package would write limits on selling the fastest AI chips to China into federal law and require businesses to track where their advanced chips are. It isn't law yet, and nobody knows whether he will sign. Nvidia's forecast for the current quarter, $130 billion plus or minus 3%, already assumes no data center compute revenue from China (<a href=\"../briefs/2026-12-23-congress-chip-export-bill-331-0-location-checks.html\">chip export brief</a>). On Dec 23 the Department of Energy proposed a process for reviewing, and if needed blocking, foreign-made equipment for the high-voltage grid. It bans no specific product, but it would apply to deals started after Aug 26, 2026 (<a href=\"../briefs/2026-12-26-doe-foreign-grid-equipment-rule-2805-mw.html\">grid equipment brief</a>). PJM's auction was the last one scheduled under its temporary price cap, and state regulators have asked it to extend the cap (<a href=\"../briefs/2026-12-25-pjm-capacity-shortfall-16-3-gw-price-cap.html\">PJM brief</a>).</p>"
+  },
+  {
+   "layer": "financial-plumbing",
+   "html": "        <p>Micron says its committed future sales total about $172 billion, counting volumes at minimum prices. That is about eight months of sales at last quarter's pace of $63.6 billion, by the brief's arithmetic, spread over contracts that last years (<a href=\"../briefs/2026-12-25-ai-firms-seek-seven-year-memory-contracts.html\">memory contracts brief</a>). Part of SpaceX's chip money comes from outside: an Apollo-managed entity will buy chips and lease them to SpaceX, starting in the first half of 2027, in a deal that closed at up to $51 billion (<a href=\"../briefs/2026-12-27-spacex-250-billion-nvidia-chips-6-gw.html\">SpaceX chips brief</a>).</p>"
+  }
+ ],
+ "briefs": [
+  "2026-12-27-spacex-250-billion-nvidia-chips-6-gw",
+  "2026-12-27-sk-hynix-hbm4e-8-high-50-percent-more-stacks",
+  "2026-12-26-laptop-ai-models-16-months-behind-frontier",
+  "2026-12-26-doe-foreign-grid-equipment-rule-2805-mw",
+  "2026-12-25-pjm-capacity-shortfall-16-3-gw-price-cap",
+  "2026-12-25-ai-firms-seek-seven-year-memory-contracts",
+  "2026-12-24-amazon-beaver-valley-1872-mw-nuclear-12-reactors-fuel",
+  "2026-12-23-spacex-recovers-whole-starship-first-time",
+  "2026-12-23-congress-chip-export-bill-331-0-location-checks",
+  "2026-12-22-starship-flight-16-v3-booster-catch-ship-15-orbits",
+  "2026-12-22-louisiana-meta-hyperion-seven-gas-plants-5278-mw",
+  "2026-12-21-huawei-2-million-ai-chips-800000-hbm"
+ ],
+ "take_html": ""
+}
