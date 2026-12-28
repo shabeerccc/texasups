@@ -55,6 +55,8 @@ Stage 2 pass. These lines are leads from the owner's research, not sources.
 - 2026-12-26-laptop-ai-models-16-months-behind-frontier (news scan: Epoch AI laptop model lag)
 - 2026-12-27-sk-hynix-hbm4e-8-high-50-percent-more-stacks (WebSearch: SK hynix starts HBM4E mass production)
 - 2026-12-27-spacex-250-billion-nvidia-chips-6-gw (Daily Watch: reported SpaceX-Nvidia $250B chip purchases)
+- 2026-12-28-square-panels-ai-chip-packaging-121-vs-18 (news scan: panel-level chip packaging)
+- 2026-12-28-asus-acer-msi-645-billion-inventory (news scan: Taiwan PC makers' inventories)
 
 ## Dropped
 

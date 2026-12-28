@@ -1,0 +1,82 @@
+{
+  "slug": "2026-12-28-square-panels-ai-chip-packaging-121-vs-18",
+  "date": "2026-12-28",
+  "title": "One Square Panel Holds 121 AI Chip Packages; a Round Wafer Fits About 18",
+  "dek": "AI chips are now so large that few fit on a round wafer. TSMC is reportedly choosing tools to assemble them on square panels, with volume production expected in 2028 at the earliest.",
+  "card": "Rapidus fits 121 AI chip packages on one 600 mm square panel. By our layout, a round wafer holds about 18. TSMC is reportedly picking tools for its own panel line.",
+  "mins": 4,
+  "layers": [
+    "pumping-station"
+  ],
+  "maps": [
+    [
+      "pumping-station",
+      "Assembling processors and memory into one AI chip package, on square panels instead of round wafers"
+    ]
+  ],
+  "mech": [
+    [
+      "Panel-Level Packaging May Accelerate in 2027 as TSMC Eyes CoPoS Tools",
+      "https://www.trendforce.com/news/2026/12/28/news-panel-level-packaging-may-accelerate-in-2027-as-tsmc-eyes-copos-tools-samsung-intel-advance-plans/",
+      "TrendForce News",
+      "Dec 28, 2026"
+    ],
+    [
+      "TSMC details next-gen CoWoS roadmap: over 14-reticle packages",
+      "https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-details-next-gen-cowos-roadmap-over-14-reticle-packages-and-48x-leap-in-compute-power-expected-by-2029-massive-size-enables-24-hbm5e-stacks-and-additional-memory-bandwidth-jump",
+      "Tom's Hardware",
+      "Apr 27, 2026"
+    ],
+    [
+      "TSMC says panel packaging won't replace CoWoS anytime soon",
+      "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-says-panel-packaging-wont-replace-cowos-anytime-soon-for-the-largest-future-ai-processors-wafer-level-tech-can-scale-to-58-massive-dies-in-one-package",
+      "Tom's Hardware",
+      "Jun 16, 2026"
+    ],
+    [
+      "TSMC Advances Panel-Level Packaging, CoPoS Pilot Line Reportedly Set for June Completion",
+      "https://www.trendforce.com/news/2026/04/13/news-tsmc-advances-panel-level-packaging-copos-pilot-line-reportedly-set-for-june-completion-2028-29-ramp-eyed/",
+      "TrendForce News",
+      "Apr 13, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "TSMC Q3 2026 earnings call transcript",
+      "https://www.fool.com/earnings/call-transcripts/2026/10/15/tsmc-tsm-q3-2026-earnings-call-transcript/",
+      "Motley Fool",
+      "Oct 15, 2026"
+    ],
+    [
+      "ASE Q3 2026 earnings call transcript",
+      "https://www.fool.com/earnings/call-transcripts/2026/10/29/ase-asx-q3-2026-earnings-call-transcript/",
+      "Motley Fool",
+      "Oct 29, 2026"
+    ],
+    [
+      "TSMC Reportedly Targets CoWoS to Double by 2028",
+      "https://www.trendforce.com/news/2026/09/14/news-tsmc-reportedly-targets-22-2nm-16-3nm-capacity-boost-by-mid-2027-cowos-to-double-by-2028/",
+      "TrendForce News",
+      "Sep 14, 2026"
+    ],
+    [
+      "TSMC Advances Panel-Level Packaging, CoPoS Pilot Line Reportedly Set for June Completion",
+      "https://www.trendforce.com/news/2026/04/13/news-tsmc-advances-panel-level-packaging-copos-pilot-line-reportedly-set-for-june-completion-2028-29-ramp-eyed/",
+      "TrendForce News",
+      "Apr 13, 2026"
+    ]
+  ],
+  "why": "The biggest AI chips are now so large that a standard round wafer reportedly carries only seven of them, and sometimes as few as four. Square panels fit more per sheet, but TSMC's version isn't expected in volume until 2028 at the earliest.",
+  "topics": [
+    "chips"
+  ],
+  "connects": [
+    {
+      "slug": "2026-12-27-sk-hynix-hbm4e-8-high-50-percent-more-stacks",
+      "dir": "same",
+      "why": "At eight memory stacks per package, that brief's 960 memory dies would equip 15 packages with short stacks, or 10 with tall ones.",
+      "analysis": true
+    }
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">TSMC is choosing equipment for a line that assembles AI chips on square panels instead of round wafers, and could step up spending on it in 2027, Korea's ETNews reported, as relayed on Dec 28. Volume production is widely expected around 2028 (<a href=\"https://www.trendforce.com/news/2026/12/28/news-panel-level-packaging-may-accelerate-in-2027-as-tsmc-eyes-copos-tools-samsung-intel-advance-plans/\">TrendForce News</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>What gets assembled.</strong> An AI processor is several chips working as one: logic chips and stacks of high-bandwidth memory (HBM) sit side by side on a thin wiring layer called an interposer. TSMC's method, CoWoS (chip on wafer on substrate), builds that layer on a round wafer. Its panel version is called CoPoS (chip on panel on substrate).</p>\n    <p><strong>The chips keep growing.</strong> Interposers are measured in reticles, the largest area a chipmaking machine can print in one step: 26 by 33 mm, or 858 square mm. TSMC makes 5.5-reticle packages in volume today. It plans 9.5 reticles in 2027 and 14 in 2028, when one interposer would cover about 12,000 square mm and carry 20 HBM stacks (<a href=\"https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-details-next-gen-cowos-roadmap-over-14-reticle-packages-and-48x-leap-in-compute-power-expected-by-2029-massive-size-enables-24-hbm5e-stacks-and-additional-memory-bandwidth-jump\">Tom's Hardware, April</a>).</p>\n    <p><strong>Big rectangles waste a circle.</strong> At Nvidia's 5.5-reticle Rubin size, a standard 12-inch (300 mm) wafer holds just seven units, and in some cases as few as four, Commercial Times reported (<a href=\"https://www.trendforce.com/news/2026/04/13/news-tsmc-advances-panel-level-packaging-copos-pilot-line-reportedly-set-for-june-completion-2028-29-ramp-eyed/\">TrendForce News, April</a>). By our arithmetic, seven of them cover 47% of the wafer. The rest goes unused.</p>\n    <p><strong>What a square does.</strong> At a trade show this month, Japan's Rapidus showed a prototype built on a 600 by 600 mm panel. One panel carries 121 packages of 50 by 52 mm, each with two logic chips and eight HBM stacks (<a href=\"https://www.trendforce.com/news/2026/12/28/news-panel-level-packaging-may-accelerate-in-2027-as-tsmc-eyes-copos-tools-samsung-intel-advance-plans/\">TrendForce News</a>). By our arithmetic those packages cover 87% of the panel. Laying the same rectangle out on a 300 mm wafer with a 3 mm unusable edge and 2 mm between packages, we fit 18, or 66% of the wafer. The panel has 5.1 times the area but holds 6.7 times as many.</p>\n    <p><strong>Why it isn't here yet.</strong> The first panels are expected to measure 310 by 310 mm. CoWoS reuses the precise tools built for making logic chips. Panel tools are less advanced, and at first panels won't match the wiring density of wafers. TSMC's Kevin Zhang said in June that wafer-based processing is \"far more advanced than panel,\" and that wafers can still reach 14 reticles. Tom's Hardware expects the first CoPoS products in 2029 or 2030, with larger volumes later (<a href=\"https://www.tomshardware.com/tech-industry/semiconductors/tsmc-says-panel-packaging-wont-replace-cowos-anytime-soon-for-the-largest-future-ai-processors-wafer-level-tech-can-scale-to-58-massive-dies-in-one-package\">Tom's Hardware, June</a>). Larger sheets also warp more, which suppliers call one of the biggest hurdles to mass production (<a href=\"https://www.trendforce.com/news/2026/04/13/news-tsmc-advances-panel-level-packaging-copos-pilot-line-reportedly-set-for-june-completion-2028-29-ramp-eyed/\">TrendForce News, April</a>).</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>4–7</b><span>Rubin-size packages reported per 300 mm wafer</span></div>\n      <div class=\"stat\"><b>121</b><span>smaller 50 × 52 mm packages on Rapidus's 600 mm panel</span></div>\n      <div class=\"stat\"><b>~18</b><span>of those same packages on a 300 mm wafer, by our layout</span></div>\n    </div>\n    <aside class=\"analysis\">\n      <p>Our analysis: on the first panels, the gain depends on the package's shape. A 310 by 310 mm panel has only 1.36 times a wafer's area. If a 14-reticle interposer is shaped 100 by 120 mm, we can fit three on a wafer and six on that panel, twice the output. If it is square, about 110 mm a side, the panel fits only four, against three on the wafer. Either way, the gain counts only if panel defect rates come close to wafer ones, because each spoiled package also wastes the logic chips and memory already mounted on it.</p>\n    </aside>\n\n    <h2>The opportunity</h2>\n    <p><strong>Current revenue.</strong> TSMC reported $46.7 billion for the third quarter of 2026, up 41% year over year (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/10/15/tsmc-tsm-q3-2026-earnings-call-transcript/\">TSMC call transcript</a>). Advanced packaging was roughly 8% of its 2025 revenue and was expected to pass 10% in 2026 (<a href=\"https://www.trendforce.com/news/2026/04/13/news-tsmc-advances-panel-level-packaging-copos-pilot-line-reportedly-set-for-june-completion-2028-29-ramp-eyed/\">TrendForce News, April</a>). ASE, a large packaging contractor, reported NT$244.2 billion for the same quarter, up 45% year over year (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/10/29/ase-asx-q3-2026-earnings-call-transcript/\">ASE call transcript</a>).</p>\n    <p><strong>When it adds up.</strong> Panels add nothing to TSMC's revenue this quarter or next, since volume production isn't expected until 2028 at the earliest. The fourth-quarter guidance of $52.3 billion to $54.3 billion comes from demand for its leading-edge chip processes. Chief executive C.C. Wei said CoWoS is \"still the number one choice for our customer\" (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/10/15/tsmc-tsm-q3-2026-earnings-call-transcript/\">TSMC call transcript</a>).</p>\n    <p><strong>How much, and whether it recurs.</strong> No source we opened puts a revenue figure on panel packaging. The wafer-based capacity it would compete with is large. TSMC's CoWoS capacity could reportedly double from about 130,000 wafers a month at the end of 2026 to 260,000 by the end of 2028 (<a href=\"https://www.trendforce.com/news/2026/09/14/news-tsmc-reportedly-targets-22-2nm-16-3nm-capacity-boost-by-mid-2027-cowos-to-double-by-2028/\">TrendForce News, September</a>). ASE expects more than $4 billion from its leading-edge packaging and testing in 2026, and double that in 2027 (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/10/29/ase-asx-q3-2026-earnings-call-transcript/\">ASE call transcript</a>).</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: if packaging's expected 10% share for 2026 held in the third quarter, it brought TSMC about $4.7 billion in three months, or roughly $19 billion at an annual rate, against the more than $4 billion ASE expects from leading-edge packaging and testing in 2026. That revenue repeats with every chip shipped, which is a reason to change the process carefully. The possible doubling of wafer capacity lands in the earliest year panels are expected, so panels look like extra room for the largest chips from 2028 at the earliest, with wafers still doing most of the work. Equipment makers would see the money first if TSMC orders tools in 2027, since packages ship later.</p>\n    </aside>\n"
+}

@@ -1,0 +1,94 @@
+{
+  "slug": "2026-12-28-asus-acer-msi-645-billion-inventory",
+  "date": "2026-12-28",
+  "title": "ASUS, Acer and MSI Hold NT$645 Billion of Inventory, Up Nearly 140% in a Year; ASUS Is 84% of the Increase",
+  "dek": "PC makers bought memory early to beat price rises, then buyers pulled back. ASUS's branded business now holds 196 days of inventory.",
+  "card": "Three Taiwanese PC makers hold NT$645 billion of parts and finished goods, up nearly 140% in a year. Pricier memory explains part of it, and slower sales and delayed AI servers add to the pile.",
+  "mins": 4,
+  "layers": [
+    "tap",
+    "pumping-station"
+  ],
+  "maps": [
+    [
+      "tap",
+      "Laptops and desktops that cost more to build and take longer to sell"
+    ],
+    [
+      "pumping-station",
+      "Memory bought early as prices climbed"
+    ]
+  ],
+  "mech": [
+    [
+      "Taiwan PC Trio ASUS, Acer, MSI Combined Inventories Up ~140% YoY",
+      "https://www.trendforce.com/news/2026/12/28/news-asus-acer-and-msis-combined-inventories-surge-nearly-140-yoy-amid-weakening-pc-demand/",
+      "TrendForce News",
+      "Dec 28, 2026"
+    ],
+    [
+      "HP Q4 fiscal 2026 earnings call transcript",
+      "https://www.fool.com/earnings/call-transcripts/2026/11/25/hp-hpq-q4-2026-earnings-call-transcript/",
+      "Motley Fool",
+      "Nov 25, 2026"
+    ],
+    [
+      "Mounting Finished-Goods Inventories Prompt Some PC OEMs to Adjust Memory Procurement Plans for 2027",
+      "https://www.trendforce.com/presscenter/news/20261111-13303.html",
+      "TrendForce",
+      "Nov 11, 2026"
+    ],
+    [
+      "Major PC makers are shifting production back to China as costs rise",
+      "https://www.techradar.com/pro/major-pc-makers-are-shifting-production-back-to-china-as-costs-rise-hp-asus-among-firms-moving-work-in-efficiency-push",
+      "TechRadar Pro",
+      "Nov 4, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "HP Q4 fiscal 2026 earnings call transcript",
+      "https://www.fool.com/earnings/call-transcripts/2026/11/25/hp-hpq-q4-2026-earnings-call-transcript/",
+      "Motley Fool",
+      "Nov 25, 2026"
+    ],
+    [
+      "Taiwan PC Trio ASUS, Acer, MSI Combined Inventories Up ~140% YoY",
+      "https://www.trendforce.com/news/2026/12/28/news-asus-acer-and-msis-combined-inventories-surge-nearly-140-yoy-amid-weakening-pc-demand/",
+      "TrendForce News",
+      "Dec 28, 2026"
+    ],
+    [
+      "Asus co-CEO says basic PCs will only offer 8GB RAM going forward",
+      "https://www.techradar.com/pro/bad-news-budget-fans-asus-co-ceo-says-basic-pcs-will-only-offer-8gb-ram-going-forward-as-rising-memory-prices-bite",
+      "TechRadar Pro",
+      "Nov 29, 2026"
+    ],
+    [
+      "TSMC Q3 2026 earnings call transcript (exchange rate)",
+      "https://www.fool.com/earnings/call-transcripts/2026/10/15/tsmc-tsm-q3-2026-earnings-call-transcript/",
+      "Motley Fool",
+      "Oct 15, 2026"
+    ]
+  ],
+  "why": "PC makers stocked up on memory to get ahead of rising prices, and now hold far more than a year ago while PC shipments shrink. HP plans more promotions to clear shelves, and ASUS says some cheaper PCs may drop to 8GB of memory.",
+  "topics": [
+    "pc-chips",
+    "memory"
+  ],
+  "connects": [
+    {
+      "slug": "2026-11-28-dram-revenue-369-percent-price-not-volume",
+      "dir": "upstream",
+      "why": "One 16Gb memory chip went from $8.70 to $48 in 11 months, so refilling a warehouse with the same number of chips costs about 5.5 times as much.",
+      "analysis": true
+    },
+    {
+      "slug": "2026-11-28-pc-chip-war-q3-2026",
+      "dir": "related",
+      "why": "PC shipments fell 20.1% in the third quarter after makers stocked up early; the unsold part of that buying shows up in these inventories.",
+      "analysis": true
+    }
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">ASUS, Acer and MSI together held NT$645.4 billion of inventory at the end of September, up nearly 140% year over year, according to their financial statements, as relayed on Dec 28 (<a href=\"https://www.trendforce.com/news/2026/12/28/news-asus-acer-and-msis-combined-inventories-surge-nearly-140-yoy-amid-weakening-pc-demand/\">TrendForce News</a>). That is about $20 billion at the NT$31.8 per dollar TSMC uses in its guidance (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/10/15/tsmc-tsm-q3-2026-earnings-call-transcript/\">TSMC call transcript</a>). ASUS held NT$483 billion of it, up 189% year over year; Acer held NT$97.3 billion, up 81%, and MSI NT$65.2 billion, up 34% (<a href=\"https://www.trendforce.com/news/2026/12/28/news-asus-acer-and-msis-combined-inventories-surge-nearly-140-yoy-amid-weakening-pc-demand/\">TrendForce News</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>The same laptop costs more to stock.</strong> HP gives the clearest numbers. Memory and storage were 15% to 18% of the cost of a PC's parts at the start of its 2026 fiscal year and close to 40% by the fourth quarter (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/11/25/hp-hpq-q4-2026-earnings-call-transcript/\">HP call transcript</a>). If nothing else in the machine changed price, our arithmetic says the whole parts bill rose 37% to 42%, and memory and storage cost 3 to 3.8 times as much.</p>\n    <p><strong>So makers bought early.</strong> PC brands pulled purchases and production into the first half of 2026 to beat further increases, and some ordered more than they needed. Then higher shop prices cut sales: notebook shipments fell 15.8% quarter over quarter in the third quarter (<a href=\"https://www.trendforce.com/presscenter/news/20261111-13303.html\">TrendForce</a>). Across all PCs, shipments fell 20.1% year over year in the same quarter, by IDC's count, with HP down 30.9% and ASUS down 8.6% (<a href=\"https://www.techradar.com/pro/major-pc-makers-are-shifting-production-back-to-china-as-costs-rise-hp-asus-among-firms-moving-work-in-efficiency-push\">TechRadar Pro, Nov 4</a>).</p>\n    <p><strong>Stock now sits longer.</strong> Inventory days measure how long goods wait before they are sold. ASUS's branded business doubled to 196 days in a year. Acer went from 66 to 109, and MSI from 82 to nearly 118 (<a href=\"https://www.trendforce.com/news/2026/12/28/news-asus-acer-and-msis-combined-inventories-surge-nearly-140-yoy-amid-weakening-pc-demand/\">TrendForce News</a>). HP stood at 84 days, up 11 in one quarter (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/11/25/hp-hpq-q4-2026-earnings-call-transcript/\">HP call transcript</a>).</p>\n    <p><strong>ASUS's pile is partly AI servers.</strong> Its chairman blamed fast growth in high-end AI servers as well as early parts buying, and some customers' data centers ran late, which held back deliveries. ASUS's raw materials rose more than 380% year over year and its finished goods 761%, while MSI's finished goods fell about 4% (<a href=\"https://www.trendforce.com/news/2026/12/28/news-asus-acer-and-msis-combined-inventories-surge-nearly-140-yoy-amid-weakening-pc-demand/\">TrendForce News</a>).</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>NT$645B</b><span>combined inventory at the end of September, up nearly 140% year over year</span></div>\n      <div class=\"stat\"><b>196 days</b><span>average inventory at ASUS's branded business, double a year earlier</span></div>\n      <div class=\"stat\"><b>~40%</b><span>memory and storage's share of HP's PC parts cost, up from 15–18%</span></div>\n    </div>\n    <aside class=\"analysis\">\n      <p>Our analysis: working back from the growth rates, the three held about NT$269 billion a year earlier, so they added NT$376 billion, and ASUS accounts for NT$316 billion, or 84%, of that. A parts bill up 37% to 42%, if theirs moved like HP's, would cover all of MSI's 34% rise and about half of Acer's 81%, with no extra machines in the warehouse. ASUS is a different case. Price alone comes nowhere near 189%, so most of its increase is more goods, some of it probably servers waiting for a data center.</p>\n    </aside>\n\n    <h2>The opportunity</h2>\n    <p><strong>Current revenue.</strong> HP reported $16 billion for its fiscal fourth quarter, up 9% year over year. PCs and related products brought in $11.8 billion of that, up 14%, even as consumer PC revenue fell 7%. The PC segment's operating margin was 3%, below its long-term range of 5% to 7% (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/11/25/hp-hpq-q4-2026-earnings-call-transcript/\">HP call transcript</a>). ASUS reported record quarterly revenue of NT$258.8 billion for the third quarter, up 36% year over year (<a href=\"https://www.techradar.com/pro/bad-news-budget-fans-asus-co-ceo-says-basic-pcs-will-only-offer-8gb-ram-going-forward-as-rising-memory-prices-bite\">TechRadar Pro, Nov 29</a>). No source we opened gives Acer's or MSI's.</p>\n    <p><strong>When it adds up.</strong> It depends on the product. ASUS's server revenue is forecast to jump 280% year over year in the fourth quarter (<a href=\"https://www.techradar.com/pro/bad-news-budget-fans-asus-co-ceo-says-basic-pcs-will-only-offer-8gb-ram-going-forward-as-rising-memory-prices-bite\">TechRadar Pro, Nov 29</a>). PCs look slower. HP expects revenue below its usual seasonal pattern this quarter and plans more promotions to clear shops' shelves over the coming months. It gave no revenue figure for the quarter. It expects industry-wide PC unit sales to fall by a high-single to low-double-digit percentage in calendar 2027, with market revenue roughly flat because prices are higher (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/11/25/hp-hpq-q4-2026-earnings-call-transcript/\">HP call transcript</a>). ASUS says some cheaper PCs may drop from 16GB to 8GB of memory (<a href=\"https://www.techradar.com/pro/bad-news-budget-fans-asus-co-ceo-says-basic-pcs-will-only-offer-8gb-ram-going-forward-as-rising-memory-prices-bite\">TechRadar Pro, Nov 29</a>).</p>\n    <p><strong>How much, and whether it recurs.</strong> Each item is sold once, so clearing stock is one-time revenue. Some of it has already lost value: Acer wrote down NT$3.74 billion in the first nine months of 2026, against NT$323 million a year earlier. Acer's chairman also noted that spot prices for flash storage chips are falling (<a href=\"https://www.trendforce.com/news/2026/12/28/news-asus-acer-and-msis-combined-inventories-surge-nearly-140-yoy-amid-weakening-pc-demand/\">TrendForce News</a>). Contract prices, which big PC makers pay, are still rising: PC memory by a forecast 13% to 18% quarter over quarter in the fourth quarter, and PC solid-state drives by less than 5% (<a href=\"https://www.trendforce.com/presscenter/news/20261111-13303.html\">TrendForce</a>).</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: if ASUS's delayed servers ship by the end of December, that part of the pile becomes revenue this quarter. For PCs and parts, hoarding pays while prices climb. If 13% to 18% a quarter held throughout, memory kept for 196 days, a little over two quarters, would cost 30% to 43% more to replace. The same arithmetic runs backward once prices fall, and the longer the stock sits, the bigger the loss. Flash storage is slowing first, with contract rises under 5% and spot prices falling. Acer's nine-month write-down is already 3.8% of the inventory it holds, so the makers with the most days of stock have the strongest reason to discount if memory prices follow.</p>\n    </aside>\n"
+}
