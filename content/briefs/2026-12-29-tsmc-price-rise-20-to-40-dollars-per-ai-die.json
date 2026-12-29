@@ -1,0 +1,81 @@
+{
+  "slug": "2026-12-29-tsmc-price-rise-20-to-40-dollars-per-ai-die",
+  "date": "2026-12-29",
+  "title": "TSMC's Reported 5–10% Price Rise Adds About $20 to $40 per Giant AI Die",
+  "dek": "The world's biggest contract chipmaker reportedly raises prices for its most advanced chips from January. Spread over a wafer, that is tens of dollars per die before defects, and billions a quarter for TSMC.",
+  "card": "TSMC reportedly raises advanced chip prices 5–10% from January. By our arithmetic that is $20 to $40 per giant AI die before defects, and roughly $2 to $4 billion a quarter for TSMC.",
+  "mins": 4,
+  "layers": [
+    "pumping-station"
+  ],
+  "maps": [
+    [
+      "pumping-station",
+      "What TSMC charges to print the most advanced AI and phone chips"
+    ]
+  ],
+  "mech": [
+    [
+      "TSMC Reportedly Eyes 5–10% Advanced-Node Price Hikes in 1Q27",
+      "https://www.trendforce.com/news/2026/12/29/news-tsmc-reportedly-eyes-5-10-advanced-node-price-hikes-in-1q27-what-to-watch-at-january-earnings-call/",
+      "TrendForce News",
+      "Dec 29, 2026"
+    ],
+    [
+      "TSMC eyes price hikes of up to 25% on chip production services in 2027",
+      "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-eyes-price-hikes-of-up-to-25-percent-on-chip-production-services-in-2027-report-claims-plans-to-raise-baseline-prices-by-5-percent-to-10-percent-on-advanced-nodes",
+      "Tom's Hardware",
+      "Jul 21, 2026"
+    ],
+    [
+      "TSMC details next-gen CoWoS roadmap: over 14-reticle packages",
+      "https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-details-next-gen-cowos-roadmap-over-14-reticle-packages-and-48x-leap-in-compute-power-expected-by-2029-massive-size-enables-24-hbm5e-stacks-and-additional-memory-bandwidth-jump",
+      "Tom's Hardware",
+      "Apr 27, 2026"
+    ],
+    [
+      "Nvidia's Vera Rubin platform in depth",
+      "https://www.tomshardware.com/pc-components/gpus/nvidias-vera-rubin-platform-in-depth-inside-nvidias-most-complex-ai-and-hpc-platform-to-date",
+      "Tom's Hardware",
+      "Nov 17, 2025"
+    ],
+    [
+      "TSMC Q3 2026 earnings call transcript",
+      "https://www.fool.com/earnings/call-transcripts/2026/10/15/tsmc-tsm-q3-2026-earnings-call-transcript/",
+      "Motley Fool",
+      "Oct 15, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "TSMC Q3 2026 earnings call transcript",
+      "https://www.fool.com/earnings/call-transcripts/2026/10/15/tsmc-tsm-q3-2026-earnings-call-transcript/",
+      "Motley Fool",
+      "Oct 15, 2026"
+    ],
+    [
+      "TSMC Reportedly Eyes 5–10% Advanced-Node Price Hikes in 1Q27",
+      "https://www.trendforce.com/news/2026/12/29/news-tsmc-reportedly-eyes-5-10-advanced-node-price-hikes-in-1q27-what-to-watch-at-january-earnings-call/",
+      "TrendForce News",
+      "Dec 29, 2026"
+    ],
+    [
+      "TSMC Reportedly Eyes 20% CoWoS Price Hike",
+      "https://www.trendforce.com/news/2026/10/27/news-tsmc-reportedly-eyes-20-cowos-price-hike-skips-equipment-price-renegotiations-amid-ai-demand-surge/",
+      "TrendForce News",
+      "Oct 27, 2026"
+    ],
+    [
+      "TSMC eyes price hikes of up to 25% on chip production services in 2027",
+      "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-eyes-price-hikes-of-up-to-25-percent-on-chip-production-services-in-2027-report-claims-plans-to-raise-baseline-prices-by-5-percent-to-10-percent-on-advanced-nodes",
+      "Tom's Hardware",
+      "Jul 21, 2026"
+    ]
+  ],
+  "why": "TSMC makes most of the advanced processors used for AI, so its price rises are expected to spread through the industry. The reported rise is 5–10% from the first quarter of 2027, with a further 10–15% on some extra orders.",
+  "topics": [
+    "chips"
+  ],
+  "connects": [],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">TSMC plans to raise prices for its advanced chips by 5–10% starting in the first quarter of 2027, Commercial Times reported, as relayed on Dec 29 (<a href=\"https://www.trendforce.com/news/2026/12/29/news-tsmc-reportedly-eyes-5-10-advanced-node-price-hikes-in-1q27-what-to-watch-at-january-earnings-call/\">TrendForce News</a>). In July, Nikkei reported that TSMC had finished negotiating with customers and would wait until the start of 2027 (<a href=\"https://www.tomshardware.com/tech-industry/semiconductors/tsmc-eyes-price-hikes-of-up-to-25-percent-on-chip-production-services-in-2027-report-claims-plans-to-raise-baseline-prices-by-5-percent-to-10-percent-on-advanced-nodes\">Tom's Hardware, July</a>). That start is now days away. TSMC declined to comment on pricing (<a href=\"https://www.trendforce.com/news/2026/12/29/news-tsmc-reportedly-eyes-5-10-advanced-node-price-hikes-in-1q27-what-to-watch-at-january-earnings-call/\">TrendForce News</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>Customers buy wafers.</strong> TSMC prints chips on round silicon wafers 300 mm across, and a customer pays per wafer. The cost of one die (a single piece of silicon cut from the wafer) depends on how many fit. A 2-nanometer (2nm) wafer, TSMC's newest generation, is estimated at $25,000 (<a href=\"https://www.trendforce.com/news/2026/12/29/news-tsmc-reportedly-eyes-5-10-advanced-node-price-hikes-in-1q27-what-to-watch-at-january-earnings-call/\">TrendForce News</a>).</p>\n    <p><strong>AI dies are as big as they get.</strong> The largest area a chipmaking machine can print in one step, called a reticle, is 26 by 33 mm, or 858 square mm (<a href=\"https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-details-next-gen-cowos-roadmap-over-14-reticle-packages-and-48x-leap-in-compute-power-expected-by-2029-massive-size-enables-24-hbm5e-stacks-and-additional-memory-bandwidth-jump\">Tom's Hardware, April</a>). Nvidia's Rubin processor uses two compute dies of nearly that size, made on a 3nm-class process (<a href=\"https://www.tomshardware.com/pc-components/gpus/nvidias-vera-rubin-platform-in-depth-inside-nvidias-most-complex-ai-and-hpc-platform-to-date\">Tom's Hardware</a>).</p>\n    <p><strong>The sum per die.</strong> We laid out full-reticle rectangles on a 300 mm wafer with a 3 mm unusable edge, and 64 fit. At $25,000 a wafer, that is about $391 per die before counting defects. A 5–10% rise adds $20 to $39. That uses the 2nm estimate; Rubin's 3nm-class wafers may be priced differently, and no source we opened gives a figure. If only half the dies worked, the cost per good die would be $781 and the rise $39 to $78.</p>\n    <p><strong>Late orders pay more.</strong> Customers who want more high-performance computing (HPC) chips than they originally committed to would reportedly pay another 10–15% on top, taking some increases to around 25% (<a href=\"https://www.tomshardware.com/tech-industry/semiconductors/tsmc-eyes-price-hikes-of-up-to-25-percent-on-chip-production-services-in-2027-report-claims-plans-to-raise-baseline-prices-by-5-percent-to-10-percent-on-advanced-nodes\">Tom's Hardware, July</a>). At 25%, the same die costs about $98 more.</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>64</b><span>full-size AI dies on one 300 mm wafer, by our layout</span></div>\n      <div class=\"stat\"><b>$391</b><span>per die at $25,000 a wafer, before defects</span></div>\n      <div class=\"stat\"><b>$20–39</b><span>added per die by a 5–10% rise</span></div>\n    </div>\n    <p><strong>Why TSMC can ask.</strong> TSMC makes the lion's share of advanced processors for AI, and its price rises are expected to ripple through the industry (<a href=\"https://www.tomshardware.com/tech-industry/semiconductors/tsmc-eyes-price-hikes-of-up-to-25-percent-on-chip-production-services-in-2027-report-claims-plans-to-raise-baseline-prices-by-5-percent-to-10-percent-on-advanced-nodes\">Tom's Hardware, July</a>). Chief executive C.C. Wei said in October that \"the demand is higher than the supply.\" TSMC is building three new 3nm factories, the first due to start volume production in the first half of 2027, and expects its yearly 2nm-family capacity to more than double in 2027 (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/10/15/tsmc-tsm-q3-2026-earnings-call-transcript/\">TSMC call transcript</a>).</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: a processor with two full-size dies at that 2nm price would carry about $40 to $80 of extra silicon cost before defects. The surcharge matters more. It makes unplanned chips carry two to four times the increase of planned ones, which rewards customers who commit early and lets TSMC size factories against firm orders.</p>\n    </aside>\n\n    <h2>The opportunity</h2>\n    <p><strong>Current revenue.</strong> TSMC reported $46.7 billion for the third quarter of 2026, up 41% year over year. Advanced chips, which TSMC defines as 7nm and below, made up 79% of wafer revenue (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/10/15/tsmc-tsm-q3-2026-earnings-call-transcript/\">TSMC call transcript</a>).</p>\n    <p><strong>When it adds up.</strong> Nothing changes this quarter, which TSMC guides at $52.3 billion to $54.3 billion (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/10/15/tsmc-tsm-q3-2026-earnings-call-transcript/\">TSMC call transcript</a>). The reported start is next quarter. TSMC's Jan 14 earnings call is the next chance to hear its 2027 outlook (<a href=\"https://www.trendforce.com/news/2026/12/29/news-tsmc-reportedly-eyes-5-10-advanced-node-price-hikes-in-1q27-what-to-watch-at-january-earnings-call/\">TrendForce News</a>).</p>\n    <p><strong>How much, and whether it recurs.</strong> TSMC has confirmed no figure, and reports differ: Liberty Times put the January rise at 3–6% depending on the process, steepest for 2nm and 3nm (<a href=\"https://www.trendforce.com/news/2026/10/27/news-tsmc-reportedly-eyes-20-cowos-price-hike-skips-equipment-price-renegotiations-amid-ai-demand-surge/\">TrendForce News, October</a>). Increases could also vary by order volume (<a href=\"https://www.trendforce.com/news/2026/12/29/news-tsmc-reportedly-eyes-5-10-advanced-node-price-hikes-in-1q27-what-to-watch-at-january-earnings-call/\">TrendForce News, December</a>). Asked on the Oct 15 call about earlier reports of price rises, Wei said only that pricing depends on market segment, location and technology. He did not say whether they cover volume already under contract. TSMC also has a cost to cover: it expects its overseas factories to trim gross margin (the share of revenue left after production costs) by 3–4 percentage points in the next few years, up from about 2 now. It guides this quarter's margin at 66% at the midpoint (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/10/15/tsmc-tsm-q3-2026-earnings-call-transcript/\">TSMC call transcript</a>).</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: take the $53.3 billion midpoint for this quarter and use last quarter's 79% wafer share to put advanced chips at about $42 billion. A 5–10% rise on that is $2.1 billion to $4.2 billion a quarter at unchanged volume, if it covers every advanced wafer, and the 3–6% version is $1.3 billion to $2.5 billion. The gain recurs with each order the new prices cover. With costs held flat, 5–10% would lift a 66% gross margin by 1.3 to 2.5 points. That would roughly cover the extra 1 to 2 points of drag from overseas factories as it arrives over the next few years.</p>\n    </aside>\n"
+}

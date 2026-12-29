@@ -57,6 +57,8 @@ Stage 2 pass. These lines are leads from the owner's research, not sources.
 - 2026-12-27-spacex-250-billion-nvidia-chips-6-gw (Daily Watch: reported SpaceX-Nvidia $250B chip purchases)
 - 2026-12-28-square-panels-ai-chip-packaging-121-vs-18 (news scan: panel-level chip packaging)
 - 2026-12-28-asus-acer-msi-645-billion-inventory (news scan: Taiwan PC makers' inventories)
+- 2026-12-29-tsmc-price-rise-20-to-40-dollars-per-ai-die (news scan: TSMC 2027 advanced-node price rise)
+- 2026-12-29-optical-module-prices-25-30-percent-dsp-shortage (news scan: optical module price rises, DSP shortage)
 
 ## Dropped
 

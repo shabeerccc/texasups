@@ -1,0 +1,82 @@
+{
+  "slug": "2026-12-29-optical-module-prices-25-30-percent-dsp-shortage",
+  "date": "2026-12-29",
+  "title": "AI's Fastest Optical Modules Cost Up to 30% More as One Chip Runs Short",
+  "dek": "Some makers have raised prices for 1.6-terabit optical modules by 25–30%. A key part in short supply is a signal-processing chip that two US companies mostly control.",
+  "card": "Some 1.6-terabit optical modules now cost 25–30% more, and 800G ones 10% more. A key scarce part is a signal chip that Marvell and Broadcom mostly supply.",
+  "mins": 4,
+  "layers": [
+    "mains",
+    "pumping-station"
+  ],
+  "maps": [
+    [
+      "mains",
+      "The plug-in modules that turn data into light between AI servers"
+    ],
+    [
+      "pumping-station",
+      "The 3nm and 5nm signal chips inside each module, now in short supply"
+    ]
+  ],
+  "mech": [
+    [
+      "Optical Transceiver Prices Climb as DSP Supply Tightens",
+      "https://www.trendforce.com/news/2026/12/29/news-optical-transceiver-prices-climb-as-dsp-supply-tightens-with-1-6t-modules-reportedly-up-to-30-higher/",
+      "TrendForce News",
+      "Dec 29, 2026"
+    ],
+    [
+      "Marvell Unveils Industry's First 3nm 1.6 Tbps PAM4 Interconnect Platform",
+      "https://investor.marvell.com/news-events/press-releases/detail/120/marvell-unveils-industrys-first-3nm-1-6-tbps-pam4-interconnect-platform-to-scale-accelerated-infrastructure",
+      "Marvell",
+      "Dec 3, 2024"
+    ],
+    [
+      "Marvell Q2 fiscal 2027 earnings call transcript",
+      "https://www.fool.com/earnings/call-transcripts/2026/08/31/marvell-mrvl-q2-2027-earnings-call-transcript/",
+      "Motley Fool",
+      "Aug 31, 2026"
+    ],
+    [
+      "ZJ Innolight Debuts on HKEX as InP Substrate Bottleneck Intensifies",
+      "https://www.trendforce.com/news/2026/08/03/news-zj-innolight-debuts-on-hkex-in-record-ipo-as-inp-substrate-bottleneck-intensifies/",
+      "TrendForce News",
+      "Aug 3, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "Marvell Q3 fiscal 2027 earnings call transcript",
+      "https://www.fool.com/earnings/call-transcripts/2026/12/02/marvell-mrvl-q3-2027-earnings-call-transcript/",
+      "Motley Fool",
+      "Dec 2, 2026"
+    ],
+    [
+      "China's optical firms ride turbulent AI market",
+      "https://www.lightreading.com/optical-networking/china-s-optical-firms-ride-turbulent-ai-market",
+      "Light Reading",
+      "Dec 21, 2026"
+    ],
+    [
+      "AI Networking and Interconnect Market Projected to Reach US$279.8 Billion in 2027",
+      "https://www.trendforce.com/presscenter/news/20261102-13291.html",
+      "TrendForce",
+      "Nov 2, 2026"
+    ]
+  ],
+  "why": "Data centers link AI servers with plug-in modules that turn electrical signals into light. Some makers now charge 25–30% more for the fastest ones, because a chip that goes into them is in short supply.",
+  "topics": [
+    "optics",
+    "chips"
+  ],
+  "connects": [
+    {
+      "slug": "2026-12-29-tsmc-price-rise-20-to-40-dollars-per-ai-die",
+      "dir": "upstream",
+      "why": "High-end module chips are made on 3nm and 5nm processes, the same advanced class of manufacturing for which TSMC reportedly plans a 5–10% price rise.",
+      "analysis": true
+    }
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">Some makers of optical transceivers, the plug-in modules that turn a server's electrical signals into light, have raised prices by 10% for 800-gigabit (800G) products and 25–30% for 1.6-terabit (1.6T) ones, China Securities Net reported, as relayed on Dec 29. The rises aren't universal: urgent spot orders (one-off purchases outside a contract) pay more, and quotes vary by customer (<a href=\"https://www.trendforce.com/news/2026/12/29/news-optical-transceiver-prices-climb-as-dsp-supply-tightens-with-1-6t-modules-reportedly-up-to-30-higher/\">TrendForce News</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>The chip in short supply.</strong> A key part of such a module is its digital signal processor (DSP), which cleans up the signal as it passes between electricity and light. DSPs have been short all year, and suppliers serve their biggest customers first, which pushes up spot prices for everyone else. Marvell holds 60–70% of the high-end market and Broadcom another 20–30% (<a href=\"https://www.trendforce.com/news/2026/12/29/news-optical-transceiver-prices-climb-as-dsp-supply-tightens-with-1-6t-modules-reportedly-up-to-30-higher/\">TrendForce News</a>).</p>\n    <p><strong>Inside a 1.6T module.</strong> A 1.6T module runs eight lanes of 200 gigabits per second (Gbps) each. Marvell's Ara DSP handles eight electrical lanes on one side and eight optical lanes on the other. It uses PAM4, which sends data as four-level pulses, and is built on a 3nm process. Marvell says it cuts the power of a 1.6T module by over 20%. Its earlier 1.6T chip was made on 5nm (<a href=\"https://investor.marvell.com/news-events/press-releases/detail/120/marvell-unveils-industrys-first-3nm-1-6-tbps-pam4-interconnect-platform-to-scale-accelerated-infrastructure\">Marvell</a>).</p>\n    <p><strong>That puts modules in the queue for advanced factories.</strong> The industry is moving from 100 Gbps per lane to 200. Module maker HGTECH points to DSPs made on 3nm and 5nm processes as a major bottleneck, because manufacturing capacity there is especially tight (<a href=\"https://www.trendforce.com/news/2026/12/29/news-optical-transceiver-prices-climb-as-dsp-supply-tightens-with-1-6t-modules-reportedly-up-to-30-higher/\">TrendForce News</a>). Marvell plans about $1 billion of prepayments to suppliers in its fiscal 2027 to lock in capacity (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/08/31/marvell-mrvl-q2-2027-earnings-call-transcript/\">Marvell call transcript, August</a>).</p>\n    <p><strong>More assembly capacity is coming.</strong> Zhongji Innolight, a leading Chinese module maker, set aside part of its July share sale to add an estimated 50 million high-end modules of yearly capacity over three years. DSPs aren't the only squeeze: indium phosphide, the material behind high-end laser chips, is also short (<a href=\"https://www.trendforce.com/news/2026/08/03/news-zj-innolight-debuts-on-hkex-in-record-ipo-as-inp-substrate-bottleneck-intensifies/\">TrendForce News, August</a>).</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>+25–30%</b><span>reported price rise for some 1.6T modules</span></div>\n      <div class=\"stat\"><b>8 × 200G</b><span>lanes inside one 1.6T module</span></div>\n      <div class=\"stat\"><b>80–100%</b><span>Marvell and Broadcom's combined share of high-end DSPs, adding the reported ranges</span></div>\n    </div>\n    <aside class=\"analysis\">\n      <p>Our analysis: PAM4 uses four brightness levels, so each pulse carries two bits. A 200 Gbps lane therefore sends about 100 billion pulses a second, one every 10 trillionths of a second. In that time light moves only about 2 mm through glass fiber, so neighboring pulses smear into each other easily, and telling four levels apart takes heavy computing. Doing that within a small plug's power budget is what pushes these chips onto 5nm and 3nm processes. If each new module needs one DSP, Innolight's extra 50 million a year means 50 million more of these chips, so adding assembly lines alone won't end the shortage.</p>\n    </aside>\n\n    <h2>The opportunity</h2>\n    <p><strong>Current revenue.</strong> Marvell reported $2.65 billion of data center revenue for the third quarter of its fiscal 2027, up 75% year over year, out of $3.155 billion in total (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/12/02/marvell-mrvl-q3-2027-earnings-call-transcript/\">Marvell call transcript, December</a>). Innolight's third-quarter revenue rose 172% year over year to 27.8 billion yuan ($4.1 billion), and rival Eoptolink's rose 80% to 10.9 billion yuan ($1.6 billion) (<a href=\"https://www.lightreading.com/optical-networking/china-s-optical-firms-ride-turbulent-ai-market\">Light Reading</a>).</p>\n    <p><strong>When it adds up.</strong> Marvell guides $3.9 billion for the current quarter at the midpoint, with data center revenue up nearly 30% from the previous quarter. It says 1.6T is in high-volume production, and expects demand for both 800G and 1.6T to stay very robust in fiscal 2028 (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/12/02/marvell-mrvl-q3-2027-earnings-call-transcript/\">Marvell call transcript, December</a>). Innolight says major customers have placed orders through 2027 (<a href=\"https://www.lightreading.com/optical-networking/china-s-optical-firms-ride-turbulent-ai-market\">Light Reading</a>). No source we opened says Marvell, Innolight or Eoptolink has raised its own prices, or puts a figure on what the rises add this quarter or next. The report says 800G spot prices are expected to keep climbing into 2027 (<a href=\"https://www.trendforce.com/news/2026/12/29/news-optical-transceiver-prices-climb-as-dsp-supply-tightens-with-1-6t-modules-reportedly-up-to-30-higher/\">TrendForce News</a>).</p>\n    <p><strong>How much, and whether it recurs.</strong> TrendForce forecast in November that plug-in module revenue in AI networks would grow 76% year over year to $84.1 billion in 2027, with 1.6T supplying about 56% of it. It expected 1.6T prices to keep falling as output grows, while staying more than twice the price of 800G (<a href=\"https://www.trendforce.com/presscenter/news/20261102-13291.html\">TrendForce, November</a>). Each module is a one-time hardware sale. Marvell expects revenue from links between servers, its largest business, to roughly double in fiscal 2027 and grow similarly in fiscal 2028 (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/12/02/marvell-mrvl-q3-2027-earnings-call-transcript/\">Marvell call transcript, December</a>).</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: 56% of $84.1 billion is about $47 billion of 1.6T modules in 2027. A 25–30% rise across all of it would add $12 billion to $14 billion, but that is a ceiling, since the reported rises are far from universal and urgent spot orders pay more. The rises also change the upgrade math. Rises of 25–30% and 10% make 1.6T 14–18% more expensive per bit relative to 800G than before. TrendForce already expected 1.6T to cost more than twice as much for twice the speed, so smaller buyers paying spot prices have a reason to stay on 800G for longer.</p>\n    </aside>\n"
+}
