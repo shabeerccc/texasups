@@ -1,0 +1,94 @@
+{
+  "slug": "2026-12-30-google-tpu-2027-volume-matches-nvidia",
+  "date": "2026-12-30",
+  "title": "Google May Build as Many AI Chips as Nvidia in 2027, but Its 8i Has 45% of Rubin's Memory Speed",
+  "dek": "Forecasts put both companies near 9 to 10 million chips. If those were all Google's 8i and Nvidia's Rubin, Nvidia would ship about 2.4 times the total memory speed.",
+  "card": "Google's 2027 AI chip output may roughly match Nvidia's at 9 to 10 million. But its 8i inference chip reads memory at 45% of the speed of Nvidia's Rubin.",
+  "mins": 4,
+  "layers": [
+    "pumping-station",
+    "water-tower"
+  ],
+  "maps": [
+    [
+      "pumping-station",
+      "Two chip families competing for the same factories and memory"
+    ],
+    [
+      "water-tower",
+      "Google's cloud, which rents these chips out and now sells whole systems"
+    ]
+  ],
+  "mech": [
+    [
+      "Google Closes In on NVIDIA, with 2027 TPU Production Reportedly to Match",
+      "https://www.trendforce.com/news/2026/12/30/news-google-closes-in-on-nvidia-with-2027-tpu-production-reportedly-to-match-the-chip-giants-ai-gpu-volumes/",
+      "TrendForce News",
+      "Dec 30, 2026"
+    ],
+    [
+      "TPU 8t and TPU 8i technical deep dive",
+      "https://cloud.google.com/blog/products/compute/tpu-8t-and-tpu-8i-technical-deep-dive",
+      "Google Cloud",
+      "Apr 22, 2026"
+    ],
+    [
+      "Nvidia launches Vera Rubin NVL72 AI supercomputer at CES",
+      "https://www.tomshardware.com/pc-components/gpus/nvidia-launches-vera-rubin-nvl72-ai-supercomputer-at-ces-promises-up-to-5x-greater-inference-performance-and-10x-lower-cost-per-token-than-blackwell-coming-2h-2026",
+      "Tom's Hardware",
+      "Jan 5, 2026"
+    ],
+    [
+      "NVIDIA's Memory Shake-Up: Rubin GPU Bandwidth Cut 13%",
+      "https://www.trendforce.com/news/2026/10/27/news-nvidias-memory-shake-up-rubin-ultra-rethinks-12-hi-hbm4e-for-8-hi-hbm4-rubin-gpu-bandwidth-cut-13/",
+      "TrendForce News",
+      "Oct 27, 2026"
+    ],
+    [
+      "Google Marks First 4-TPU Year with 8tx and 8i Max",
+      "https://www.trendforce.com/news/2026/11/10/news-google-marks-first-ever-4-tpu-year-with-8tx-and-8i-max-as-8i-max-doubles-hbm-bandwidth-to-tackle-memory-wall/",
+      "TrendForce News",
+      "Nov 10, 2026"
+    ],
+    [
+      "Nvidia's top customers are building their own AI chips",
+      "https://www.fool.com/investing/2026/12/21/nvidia-stock-s-biggest-risk-in-2027-its-top-customers-are-building-their-own-ai-chips/",
+      "The Motley Fool",
+      "Dec 21, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "Alphabet Q3 2026 earnings call transcript",
+      "https://www.fool.com/earnings/call-transcripts/2026/10/29/alphabet-googl-q3-2026-earnings-call-transcript/",
+      "The Motley Fool",
+      "Oct 29, 2026"
+    ],
+    [
+      "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+      "Nvidia",
+      "Nov 17, 2026"
+    ],
+    [
+      "Google Closes In on NVIDIA, with 2027 TPU Production Reportedly to Match",
+      "https://www.trendforce.com/news/2026/12/30/news-google-closes-in-on-nvidia-with-2027-tpu-production-reportedly-to-match-the-chip-giants-ai-gpu-volumes/",
+      "TrendForce News",
+      "Dec 30, 2026"
+    ]
+  ],
+  "why": "Google expects to have roughly as many AI chips made in 2027 as Nvidia, with orders reported from OpenAI and Anthropic. Chip for chip, Google's 8i reads memory at 8.6 terabytes a second, against 19.2 for Nvidia's Rubin.",
+  "topics": [
+    "chips",
+    "ai-cloud"
+  ],
+  "connects": [
+    {
+      "slug": "2026-12-10-broadcom-125-billion-ai-chips-4-6-gw",
+      "dir": "upstream",
+      "why": "Broadcom supplies TPUs to Google through 2031, so part of the forecast 9.5 million in 2027 feeds its $125 billion fiscal 2027 AI chip outlook.",
+      "analysis": true
+    }
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">Google expects the number of AI chips made for it at contract chipmakers such as TSMC to roughly match Nvidia's in 2027, Reuters reported, as relayed on Dec 30 (<a href=\"https://www.trendforce.com/news/2026/12/30/news-google-closes-in-on-nvidia-with-2027-tpu-production-reportedly-to-match-the-chip-giants-ai-gpu-volumes/\">TrendForce News</a>). Google's chip is the TPU (tensor processing unit), which it designs for AI work alone.</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>The count.</strong> JPMorgan expects TPU shipments to go from 4.6 million in 2026 to 9.5 million in 2027, while Nvidia's AI processors go from 8.9 million to 10.3 million. UBS, which counts chips packaged or produced rather than shipped, puts Google slightly ahead in 2027: 9 million TPUs against 8.8 million Nvidia chips. Analyst Ming-Chi Kuo, allowing for supply limits, projects 8 to 9 million TPUs (<a href=\"https://www.trendforce.com/news/2026/12/30/news-google-closes-in-on-nvidia-with-2027-tpu-production-reportedly-to-match-the-chip-giants-ai-gpu-volumes/\">TrendForce News</a>). Published figures vary: a Dec 21 report had JPMorgan at 8 million TPUs and 9.9 million Nvidia chips for 2027 (<a href=\"https://www.fool.com/investing/2026/12/21/nvidia-stock-s-biggest-risk-in-2027-its-top-customers-are-building-their-own-ai-chips/\">The Motley Fool</a>).</p>\n    <p><strong>A chip is not a fixed unit.</strong> Google's two main 2026 designs split the work. The TPU 8t trains models, and the 8i runs finished ones, which is called inference. The 8i carries 288 GB of high-bandwidth memory (HBM) and reads it at 8.6 terabytes per second (TB/s); the 8t has 216 GB at 6.5 TB/s (<a href=\"https://cloud.google.com/blog/products/compute/tpu-8t-and-tpu-8i-technical-deep-dive\">Google Cloud</a>). Nvidia's Rubin also has 288 GB, of the newer HBM4 type. Nvidia launched it at 22 TB/s and has since cut the figure to 19.2, according to a Wccftech report (<a href=\"https://www.trendforce.com/news/2026/10/27/news-nvidias-memory-shake-up-rubin-ultra-rethinks-12-hi-hbm4e-for-8-hi-hbm4-rubin-gpu-bandwidth-cut-13/\">TrendForce News, October</a>). By our arithmetic, the 8i has 45% of Rubin's memory speed and the 8t has 34%.</p>\n    <p><strong>Math speed shows a similar gap.</strong> In a compact 4-bit number format, the 8t peaks at 12.6 petaflops (quadrillion calculations a second) and the 8i at 10.1 (<a href=\"https://cloud.google.com/blog/products/compute/tpu-8t-and-tpu-8i-technical-deep-dive\">Google Cloud</a>). Nvidia rated Rubin at 35 for training when it launched (<a href=\"https://www.tomshardware.com/pc-components/gpus/nvidia-launches-vera-rubin-nvl72-ai-supercomputer-at-ces-promises-up-to-5x-greater-inference-performance-and-10x-lower-cost-per-token-than-blackwell-coming-2h-2026\">Tom's Hardware, January</a>), about 2.8 times the 8t.</p>\n    <p><strong>Google links chips in bulk.</strong> One 8t cluster joins 9,600 of them (<a href=\"https://cloud.google.com/blog/products/compute/tpu-8t-and-tpu-8i-technical-deep-dive\">Google Cloud</a>). The chip count can also understate Google. The TPU 8i Max, announced in November, puts two 8i chips in one package and doubles the memory speed to 17.2 TB/s (<a href=\"https://www.trendforce.com/news/2026/11/10/news-google-marks-first-ever-4-tpu-year-with-8tx-and-8i-max-as-8i-max-doubles-hbm-bandwidth-to-tackle-memory-wall/\">TrendForce News, November</a>).</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>9.5M vs 10.3M</b><span>TPUs and Nvidia AI processors in 2027, per JPMorgan</span></div>\n      <div class=\"stat\"><b>8.6 vs 19.2 TB/s</b><span>memory speed, TPU 8i and Nvidia Rubin</span></div>\n      <div class=\"stat\"><b>45%</b><span>the 8i's memory speed as a share of Rubin's, by our arithmetic</span></div>\n    </div>\n    <aside class=\"analysis\">\n      <p>Our analysis: memory speed matters because a chip reads the whole model from memory to write each word or piece of one. For a 70 GB model and one user, the ceiling is about 123 pieces a second on an 8i and 274 on a Rubin. Now multiply by the count. If all 9.5 million TPUs were 8i chips and all 10.3 million Nvidia chips were Rubins, Nvidia would ship about 2.4 times the total memory speed. If every TPU were an 8i Max package, the lead would shrink to about 1.2 times. The real mix will differ, and 8t chips would widen the gap. Equal chip counts therefore don't mean equal capacity.</p>\n    </aside>\n\n    <h2>The opportunity</h2>\n    <p><strong>Current revenue.</strong> Google Cloud's revenue was $30.7 billion in the third quarter of 2026, up 103% year over year. Management called sales of TPU systems \"a meaningful contributor\" without giving a figure (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/10/29/alphabet-googl-q3-2026-earnings-call-transcript/\">Alphabet call transcript</a>). Nvidia's data center revenue was $107.6 billion in the quarter that ended Oct 25, up 110% year over year (<a href=\"https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027\">Nvidia</a>).</p>\n    <p><strong>When it adds up.</strong> Google expects TPU system sales to keep growing this quarter, \"followed by a meaningful revenue ramp in 2027.\" A TPU system is more than a chip: it adds storage, networking and software. Alphabet's inventory rose to $13.3 billion from $2.4 billion at the end of 2025 because of the buildup for these sales (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/10/29/alphabet-googl-q3-2026-earnings-call-transcript/\">Alphabet call transcript</a>). Nvidia guides about $130 billion of total revenue for its current quarter, which has an extra week (<a href=\"https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027\">Nvidia</a>), and expects growth of 75% in its next fiscal year (<a href=\"https://www.trendforce.com/news/2026/12/30/news-google-closes-in-on-nvidia-with-2027-tpu-production-reportedly-to-match-the-chip-giants-ai-gpu-volumes/\">TrendForce News</a>).</p>\n    <p><strong>How much, and whether it recurs.</strong> No source we opened gives Google's TPU revenue or a price per chip. Google Cloud's signed backlog is $561 billion, most of it ordinary cloud contracts, and just over 55% should become revenue within 24 months (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/10/29/alphabet-googl-q3-2026-earnings-call-transcript/\">Alphabet call transcript</a>). Kuo says new orders from OpenAI and Anthropic extend Google's view of TPU demand to 2029 (<a href=\"https://www.trendforce.com/news/2026/12/30/news-google-closes-in-on-nvidia-with-2027-tpu-production-reportedly-to-match-the-chip-giants-ai-gpu-volumes/\">TrendForce News</a>). The Motley Fool argues that buyers with credible alternatives can push back harder on Nvidia's pricing (<a href=\"https://www.fool.com/investing/2026/12/21/nvidia-stock-s-biggest-risk-in-2027-its-top-customers-are-building-their-own-ai-chips/\">The Motley Fool, December</a>).</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: JPMorgan's figures have TPU shipments growing 107% in 2027 and Nvidia's 16%. Nvidia's own outlook of 75% revenue growth covers nearly the same 12 months, so if both hold, it would earn about 51% more total revenue for each chip shipped (1.75 ÷ 1.16). Google's shipments, by contrast, roughly double, and no source shows what it earns per chip. A system sale brings in revenue once, while a TPU rented through the cloud keeps earning. If Nvidia's outlook does need about 51% more revenue per chip, pricing pressure from big buyers would hit the part of its growth that matters most.</p>\n    </aside>\n"
+}

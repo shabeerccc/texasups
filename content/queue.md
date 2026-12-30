@@ -59,6 +59,8 @@ Stage 2 pass. These lines are leads from the owner's research, not sources.
 - 2026-12-28-asus-acer-msi-645-billion-inventory (news scan: Taiwan PC makers' inventories)
 - 2026-12-29-tsmc-price-rise-20-to-40-dollars-per-ai-die (news scan: TSMC 2027 advanced-node price rise)
 - 2026-12-29-optical-module-prices-25-30-percent-dsp-shortage (news scan: optical module price rises, DSP shortage)
+- 2026-12-30-broadcom-3000-watt-ai-chip-custom-cooling-plate (news scan: Frore cooling plate for Broadcom's 3,000 W AI chip)
+- 2026-12-30-google-tpu-2027-volume-matches-nvidia (news scan: Google TPU volumes near Nvidia's in 2027)
 
 ## Dropped
 

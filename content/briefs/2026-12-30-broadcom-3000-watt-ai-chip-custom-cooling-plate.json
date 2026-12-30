@@ -1,0 +1,99 @@
+{
+  "slug": "2026-12-30-broadcom-3000-watt-ai-chip-custom-cooling-plate",
+  "date": "2026-12-30",
+  "title": "Broadcom's Next AI Chip Draws Over 3,000 W and Gets a Cooling Plate Built Around Its Hot Spots",
+  "dek": "Startup Frore Systems has designed a liquid-cooled plate for the chip. At 3,000 W, its rated resistance to heat works out to about 24°C of temperature rise.",
+  "card": "One Broadcom AI chip package will draw over 3,000 W, with hot spots above 400 W per square cm. By our arithmetic, its custom cooling plate would run up to about 24°C hotter than the coolant.",
+  "mins": 4,
+  "layers": [
+    "pumping-station",
+    "water-tower"
+  ],
+  "maps": [
+    [
+      "pumping-station",
+      "A stacked custom AI chip whose heat now shapes the parts around it"
+    ],
+    [
+      "water-tower",
+      "The liquid loops that carry that heat out of the data center"
+    ]
+  ],
+  "mech": [
+    [
+      "Broadcom's upcoming AI chip packages to consume 3,000W",
+      "https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots",
+      "Tom's Hardware",
+      "Dec 30, 2026"
+    ],
+    [
+      "Samsung, Broadcom Reportedly Advance Panel-Level Packaging for AI XPUs with 12 HBM Stacks",
+      "https://www.trendforce.com/news/2026/12/23/news-samsung-broadcom-reportedly-advance-panel-level-packaging-for-ai-xpus-with-12-hbm-stacks/",
+      "TrendForce News",
+      "Dec 23, 2026"
+    ],
+    [
+      "AI Will Continue to Reshape the Global Tech Landscape in 2027",
+      "https://www.trendforce.com/presscenter/news/20261208-13345.html",
+      "TrendForce",
+      "Dec 8, 2026"
+    ],
+    [
+      "Nvidia announces liquid cooling system that runs 'hotter than a hot tub'",
+      "https://www.tomshardware.com/tech-industry/data-centers/nvidia-announces-liquid-cooling-system-that-runs-hotter-than-a-hot-tub-promises-to-reduce-electricity-consumption-and-cut-water-use-by-up-to-100-percent-but-sustainability-challenges-remain",
+      "Tom's Hardware",
+      "Jun 23, 2026"
+    ],
+    [
+      "Diamond-infused watercooling coldplates for 2,300W Nvidia Rubin",
+      "https://www.tomshardware.com/pc-components/liquid-cooling/diamond-infused-watercooling-coldplates-for-2-300w-nvidia-rubin-drop-temps-by-up-to-22c-bespoke-frore-liquidjet-diamond-cooling-tames-770-w-cm2-hotspots",
+      "Tom's Hardware",
+      "Oct 12, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "Broadcom Lifts FY2027 AI Revenue Outlook to $125B",
+      "https://www.trendforce.com/news/2026/12/10/news-broadcom-lifts-fy2027-ai-revenue-outlook-to-125b-eyes-5-xpus-for-four-customers-in-fy2028/",
+      "TrendForce News",
+      "Dec 10, 2026"
+    ],
+    [
+      "Vertiv Q3 2026 earnings call transcript",
+      "https://www.fool.com/earnings/call-transcripts/2026/10/28/vertiv-vrt-q3-2026-earnings-call-transcript/",
+      "The Motley Fool",
+      "Oct 28, 2026"
+    ],
+    [
+      "Liquid Cooling Becomes Standard for High-End AI Infrastructure",
+      "https://www.trendforce.com/presscenter/news/20260817-13183.html",
+      "TrendForce",
+      "Aug 17, 2026"
+    ],
+    [
+      "AI Will Continue to Reshape the Global Tech Landscape in 2027",
+      "https://www.trendforce.com/presscenter/news/20261208-13345.html",
+      "TrendForce",
+      "Dec 8, 2026"
+    ],
+    [
+      "Cooling system for a single Nvidia Blackwell Ultra NVL72 rack costs $50,000",
+      "https://www.tomshardware.com/pc-components/cooling/cooling-system-for-a-single-nvidia-blackwell-ultra-nvl72-rack-costs-a-staggering-usd50-000-set-to-increase-to-usd56-000-with-next-generation-nvl144-racks",
+      "Tom's Hardware",
+      "Nov 5, 2025"
+    ]
+  ],
+  "why": "One of Broadcom's coming AI chip packages draws over 3,000 watts. Its cooling plate was designed around that chip's own map of hot spots.",
+  "topics": [
+    "chips"
+  ],
+  "connects": [
+    {
+      "slug": "2026-12-10-broadcom-125-billion-ai-chips-4-6-gw",
+      "dir": "same",
+      "why": "Broadcom says each new custom chip draws more power. At 3,000 W each, about 333,000 of them would use a full gigawatt before any other equipment.",
+      "analysis": true
+    }
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">Cooling startup Frore Systems and Broadcom have developed a liquid-cooled plate for an upcoming Broadcom AI chip package that draws more than 3,000 watts, Tom's Hardware reported on Dec 30 (<a href=\"https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots\">Tom's Hardware</a>). The plate is shaped to that one chip's heat pattern.</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>More silicon in the same footprint.</strong> The chip is an XPU, a custom AI processor built for one customer. It uses Broadcom's 3.5D packaging, which stacks logic chips on top of each other and sets high-bandwidth memory (HBM) beside them. A package holds up to 6,000 square mm of silicon and 12 HBM stacks. Stacking shortens the wiring, but it puts one heat source on top of another with no extra surface to cool (<a href=\"https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots\">Tom's Hardware</a>).</p>\n    <p><strong>The heat bunches up.</strong> Hot spots on the compute chips pass 400 watts per square cm, and the memory passes 100 (<a href=\"https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots\">Tom's Hardware</a>). One report describes a package of this type with 12 HBM stacks as measuring 100 by 100 mm (<a href=\"https://www.trendforce.com/news/2026/12/23/news-samsung-broadcom-reportedly-advance-panel-level-packaging-for-ai-xpus-with-12-hbm-stacks/\">TrendForce News</a>). By our arithmetic, 3,000 W over those 100 square cm averages 30 W per square cm, so the worst spots put out roughly 13 times the average heat.</p>\n    <p><strong>What the plate does.</strong> A cold plate is a metal block with coolant running through it, pressed against the chip. In ordinary ones, coolant can arrive at the hottest spot already warm. Frore's sends it to the hot spots first, then to the rest of the package. Frore rates it at 0.0079°C per watt, measured at the plate's maximum temperature (<a href=\"https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots\">Tom's Hardware</a>). By our arithmetic, 3,000 W × 0.0079 is a rise of 23.7°C.</p>\n    <p><strong>Why degrees are scarce.</strong> Data centers want to run warm coolant so that they rarely need chillers (refrigeration units). Nvidia's system for its Rubin chips feeds coolant in at 45°C and takes it out at 55°C (<a href=\"https://www.tomshardware.com/tech-industry/data-centers/nvidia-announces-liquid-cooling-system-that-runs-hotter-than-a-hot-tub-promises-to-reduce-electricity-consumption-and-cut-water-use-by-up-to-100-percent-but-sustainability-challenges-remain\">Tom's Hardware, June</a>). TrendForce says conventional cold plates are approaching their limits, and expects finer channels, vapor chambers and boiling coolant to gain ground (<a href=\"https://www.trendforce.com/presscenter/news/20261208-13345.html\">TrendForce, December</a>).</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>3,000 W+</b><span>power draw of one chip package</span></div>\n      <div class=\"stat\"><b>400+ W/cm²</b><span>heat at the compute chips' hot spots</span></div>\n      <div class=\"stat\"><b>23.7°C</b><span>temperature rise at 3,000 W, by our arithmetic</span></div>\n    </div>\n    <p><strong>Not yet proven on this chip.</strong> Frore claims its plates give up to 25% more AI output per watt, but how much this Broadcom chip will gain is unknown (<a href=\"https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots\">Tom's Hardware</a>). The 25% figure rests on Frore's own estimates and simulation, which showed chips running about 12°C cooler than with conventional plates (<a href=\"https://www.tomshardware.com/pc-components/liquid-cooling/diamond-infused-watercooling-coldplates-for-2-300w-nvidia-rubin-drop-temps-by-up-to-22c-bespoke-frore-liquidjet-diamond-cooling-tames-770-w-cm2-hotspots\">Tom's Hardware, October</a>).</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: if this chip ran on the same 45°C coolant as Rubin, the plate's hottest point would sit near 69°C, and the silicon would be hotter still, because heat must also cross the layers between chip and plate. Every extra 0.001°C per watt of resistance adds 3°C at 3,000 W, about an eighth of the plate's whole 23.7°C rise. Flow matters too. Carrying away 3,000 W while the coolant warms by 10°C takes about 4.5 liters of a water-glycol mix a minute for each chip. That is the case for a custom plate: it spends the coolant where the heat is, instead of letting it arrive already warm.</p>\n    </aside>\n\n    <h2>The opportunity</h2>\n    <p><strong>Current revenue.</strong> Broadcom's AI chip revenue was $22.3 billion in its fiscal fourth quarter of 2026, up 245% year over year. Custom processors were about 75% of it (<a href=\"https://www.trendforce.com/news/2026/12/10/news-broadcom-lifts-fy2027-ai-revenue-outlook-to-125b-eyes-5-xpus-for-four-customers-in-fy2028/\">TrendForce News</a>). No source we opened reports Frore's revenue. For scale, Vertiv, a large supplier of data center power and cooling gear, reported about $4.3 billion of sales for the third quarter of 2026, up 61% year over year (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/10/28/vertiv-vrt-q3-2026-earnings-call-transcript/\">Vertiv call transcript</a>).</p>\n    <p><strong>When it adds up.</strong> No source we opened gives a shipping date, customer or order size for this chip or its plate, so we can't tie it to revenue this quarter or next. Broadcom expects about $26 billion of AI chip revenue in its fiscal first quarter of 2027 and $125 billion for the full fiscal year (<a href=\"https://www.trendforce.com/news/2026/12/10/news-broadcom-lifts-fy2027-ai-revenue-outlook-to-125b-eyes-5-xpus-for-four-customers-in-fy2028/\">TrendForce News</a>). Vertiv guides about $4.4 billion of sales for the fourth quarter (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/10/28/vertiv-vrt-q3-2026-earnings-call-transcript/\">Vertiv call transcript</a>).</p>\n    <p><strong>How much, and whether it recurs.</strong> Liquid cooling is set to reach 53% of AI chips in 2026, up from about 33% in 2025 (<a href=\"https://www.trendforce.com/presscenter/news/20260817-13183.html\">TrendForce, August</a>), and to pass 60% in 2027 (<a href=\"https://www.trendforce.com/presscenter/news/20261208-13345.html\">TrendForce, December</a>). A Morgan Stanley estimate from November 2025 put the cooling parts in one 72-processor Nvidia rack at $49,860, rising to $55,710 for the Rubin generation (about 12%, by our arithmetic), with plates going from $300 to $400 each (<a href=\"https://www.tomshardware.com/pc-components/cooling/cooling-system-for-a-single-nvidia-blackwell-ultra-nvl72-rack-costs-a-staggering-usd50-000-set-to-increase-to-usd56-000-with-next-generation-nvl144-racks\">Tom's Hardware, November 2025</a>). Frore faces established rivals: Cooler Master, AVC, Boyd and Auras are the major plate makers, and AVC has entered the custom-chip supply chains of Amazon, Google, Meta and OpenAI (<a href=\"https://www.trendforce.com/presscenter/news/20260817-13183.html\">TrendForce, August</a>).</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: if a million such chips shipped in a year, plates at $400 each would bring in $400 million. The million is our round number, since no source gives a volume, and a custom plate could cost more. Broadcom's custom processors, at 75% of $22.3 billion a quarter, run at about $67 billion a year. Cooling is a small bill attached to a very large one, so a chip buyer has little reason to save on the plate if it holds the chip back. Each plate sells once, with its chip, and a new chip needs a new design, because a plate cut for one heat map won't suit the next.</p>\n    </aside>\n"
+}
