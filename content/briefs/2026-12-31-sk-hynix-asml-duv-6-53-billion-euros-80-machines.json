@@ -1,0 +1,77 @@
+{
+  "slug": "2026-12-31-sk-hynix-asml-duv-6-53-billion-euros-80-machines",
+  "date": "2026-12-31",
+  "title": "SK hynix Orders €6.53 Billion of ASML Chip Machines, About a Fifth of Its Planned 2027–28 Immersion Output",
+  "dek": "The memory maker will buy deep ultraviolet tools through 2028. One estimate puts the order at about 80 immersion machines, the sharpest of that type; ASML’s plans imply roughly 340 to 390 of them over 2027 and 2028.",
+  "card": "SK hynix is buying €6.53 billion of deep ultraviolet machines from ASML through 2028, about 80 by one estimate. We work out why each extra memory layer uses up machines.",
+  "mins": 4,
+  "layers": [
+    "pumping-station"
+  ],
+  "maps": [
+    [
+      "pumping-station",
+      "The lithography machines that print memory chips, and how few of them can be built"
+    ]
+  ],
+  "mech": [
+    [
+      "SK hynix Reportedly Orders €6.53B in DUV Tools Through 2028",
+      "https://www.trendforce.com/news/2026/12/31/news-sk-hynix-reportedly-orders-e6-53b-in-duv-tools-through-2028-pushing-2026-asml-orders-past-e13b/",
+      "TrendForce News",
+      "Dec 31, 2026"
+    ],
+    [
+      "ASML Q2 2026 earnings call transcript",
+      "https://www.fool.com/earnings/call-transcripts/2026/07/15/asml-asml-q2-2026-earnings-call-transcript/",
+      "Motley Fool",
+      "Jul 15, 2026"
+    ],
+    [
+      "ASML Q3 2026 earnings call transcript",
+      "https://www.fool.com/earnings/call-transcripts/2026/10/14/asml-asml-q3-2026-earnings-call-transcript/",
+      "Motley Fool",
+      "Oct 14, 2026"
+    ],
+    [
+      "SK hynix Announces 3Q26 Financial Results",
+      "https://news.skhynix.com/en/q3-2026-business-results/",
+      "SK hynix",
+      "Oct 28, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "ASML Q3 2026 earnings call transcript",
+      "https://www.fool.com/earnings/call-transcripts/2026/10/14/asml-asml-q3-2026-earnings-call-transcript/",
+      "Motley Fool",
+      "Oct 14, 2026"
+    ],
+    [
+      "SK hynix Announces 3Q26 Financial Results",
+      "https://news.skhynix.com/en/q3-2026-business-results/",
+      "SK hynix",
+      "Oct 28, 2026"
+    ],
+    [
+      "SK hynix Reportedly Orders €6.53B in DUV Tools Through 2028",
+      "https://www.trendforce.com/news/2026/12/31/news-sk-hynix-reportedly-orders-e6-53b-in-duv-tools-through-2028-pushing-2026-asml-orders-past-e13b/",
+      "TrendForce News",
+      "Dec 31, 2026"
+    ]
+  ],
+  "why": "AI memory depends on ASML’s older machines as well as its newest ones, and ASML can build only so many. SK hynix has now booked €6.53 billion of them, with deliveries running through 2028.",
+  "topics": [
+    "memory",
+    "chips"
+  ],
+  "connects": [
+    {
+      "slug": "2026-12-25-ai-firms-seek-seven-year-memory-contracts",
+      "dir": "same",
+      "why": "SK hynix’s contracts already cover more than half of its 2027 and 2028 capacity, and these machines arrive in phases through the end of 2028.",
+      "analysis": true
+    }
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">SK hynix disclosed on Dec 30 that it will buy &euro;6.53 billion (about 9.31 trillion won) of chipmaking machines from the Dutch supplier ASML, with deliveries in phases through the end of 2028. They are deep ultraviolet (DUV) lithography tools, the older of the two types ASML sells for advanced chips (<a href=\"https://www.trendforce.com/news/2026/12/31/news-sk-hynix-reportedly-orders-e6-53b-in-duv-tools-through-2028-pushing-2026-asml-orders-past-e13b/\">TrendForce News</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>Two kinds of light.</strong> Lithography machines use light to print circuit patterns on silicon wafers. Extreme ultraviolet (EUV) tools print the finest layers. Even advanced chips still use DUV for the rest, because chipmakers reserve EUV for the layers that need the most precision (<a href=\"https://www.trendforce.com/news/2026/12/31/news-sk-hynix-reportedly-orders-e6-53b-in-duv-tools-through-2028-pushing-2026-asml-orders-past-e13b/\">TrendForce News</a>). A chip is built layer by layer.</p>\n    <p><strong>Newer memory needs more printing.</strong> Each new generation of DRAM, the main memory in computers and AI servers, takes more lithography, with both EUV and immersion DUV, according to ASML (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/07/15/asml-asml-q2-2026-earnings-call-transcript/\">ASML Q2 call transcript</a>). Immersion tools are the sharpest DUV machines: they put liquid between the lens and the wafer (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/10/14/asml-asml-q3-2026-earnings-call-transcript/\">ASML Q3 call transcript</a>). ASML says the DRAM designs now ramping up, including one called 1c, use more EUV and immersion layers than before (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/07/15/asml-asml-q2-2026-earnings-call-transcript/\">ASML Q2 call transcript</a>). SK hynix plans to rapidly raise the share of that process in its output (<a href=\"https://news.skhynix.com/en/q3-2026-business-results/\">SK hynix</a>).</p>\n    <p><strong>How many machines.</strong> SK hynix didn&#39;t say. The Elec, a Korean trade publication, estimates the order equals roughly 80 immersion systems, using ASML&#39;s average price of &euro;83.3 million each in the first half of 2026. The total also covers installation and modification. SK hynix ordered early because these machines take a long time to build and deliver (<a href=\"https://www.trendforce.com/news/2026/12/31/news-sk-hynix-reportedly-orders-e6-53b-in-duv-tools-through-2028-pushing-2026-asml-orders-past-e13b/\">TrendForce News</a>).</p>\n    <p><strong>ASML&#39;s output is limited for now.</strong> It expected to ship about 130 immersion systems in 2026, the same as in 2025. It plans 30% more capacity in 2027 and was studying another 30% for 2028 (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/07/15/asml-asml-q2-2026-earnings-call-transcript/\">ASML Q2 call transcript</a>). By October it was looking at going beyond that, and said its planned output for 2027 and 2028 won&#39;t fully meet demand. It has also raised prices on its most critical products, with the full effect due by 2028. Its next immersion model, due in 2027, is rated at 330 wafers an hour (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/10/14/asml-asml-q3-2026-earnings-call-transcript/\">ASML Q3 call transcript</a>).</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>&euro;6.53B</b><span>DUV machines ordered, delivered through 2028</span></div>\n      <div class=\"stat\"><b>~80</b><span>immersion systems that would buy, by The Elec&#39;s estimate</span></div>\n      <div class=\"stat\"><b>~130</b><span>immersion systems ASML expected to ship in all of 2026</span></div>\n    </div>\n    <aside class=\"analysis\">\n      <p>Our analysis: 30% growth takes ASML from 130 immersion systems to about 169 in 2027. If 2028 stays at 169, that is 338 over two years; if it grows another 30%, it is about 389. An order worth 80 systems would take 21% to 24% of that supply for one customer. Eighty is probably near the ceiling, since the total includes installation and prices are rising. The machine count matters because printing is a queue. At 330 wafers an hour, running nonstop for a 30-day month, one tool makes about 238,000 passes. A factory starting, say, 100,000 wafers a month therefore needs 42% of a perfect machine for every immersion step it adds, and more in practice, since no tool runs nonstop. Each extra layer in a new memory design uses up machines even if the factory makes no more wafers. More layers per wafer, plus a capped supply of machines, is a good reason to order two years ahead.</p>\n    </aside>\n\n    <h2>The opportunity</h2>\n    <p><strong>Current revenue.</strong> ASML reported &euro;11.7 billion of net sales for the third quarter of 2026. Of that, &euro;4.3 billion came from systems other than EUV, the group that includes DUV (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/10/14/asml-asml-q3-2026-earnings-call-transcript/\">ASML Q3 call transcript</a>). SK hynix reported 104.6 trillion won for the same quarter, up 328% year over year (<a href=\"https://news.skhynix.com/en/q3-2026-business-results/\">SK hynix</a>).</p>\n    <p><strong>When it adds up.</strong> SK hynix pays as each tool is delivered (<a href=\"https://www.trendforce.com/news/2026/12/31/news-sk-hynix-reportedly-orders-e6-53b-in-duv-tools-through-2028-pushing-2026-asml-orders-past-e13b/\">TrendForce News</a>), so ASML&#39;s income from the order is spread through the end of 2028. No source gives a schedule by quarter. ASML guided to &euro;14.2 billion to &euro;15.2 billion of sales for the fourth quarter of 2026, before this order was disclosed (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/10/14/asml-asml-q3-2026-earnings-call-transcript/\">ASML Q3 call transcript</a>). On SK hynix&#39;s side, the tools are expected at its new Yongin site, where the first cleanroom is now due to open in February 2027 instead of May, and at its M15X factory in Cheongju (<a href=\"https://www.trendforce.com/news/2026/12/31/news-sk-hynix-reportedly-orders-e6-53b-in-duv-tools-through-2028-pushing-2026-asml-orders-past-e13b/\">TrendForce News</a>).</p>\n    <p><strong>How much, and whether it recurs.</strong> The order is a one-time purchase. With &euro;6.91 billion of EUV tools announced in March, SK hynix has disclosed &euro;13.44 billion of ASML purchases in 2026 (<a href=\"https://www.trendforce.com/news/2026/12/31/news-sk-hynix-reportedly-orders-e6-53b-in-duv-tools-through-2028-pushing-2026-asml-orders-past-e13b/\">TrendForce News</a>). ASML also earns repeat income from servicing and upgrading installed machines: &euro;3.3 billion in the third quarter (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/10/14/asml-asml-q3-2026-earnings-call-transcript/\">ASML Q3 call transcript</a>). SK hynix, for its part, has long-term contracts with 14 major customers covering more than half of its 2027 and 2028 capacity (<a href=\"https://news.skhynix.com/en/q3-2026-business-results/\">SK hynix</a>).</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: spread evenly over 2027 and 2028, the order is worth about &euro;3.3 billion a year to ASML. Its non-EUV system sales ran at about &euro;17 billion a year in the third quarter (&euro;4.3 billion &times; 4), so this one customer would supply roughly 19% of those non-EUV system sales. Essentially none of it can land this quarter, and the first quarter of 2027 would see about an eighth if deliveries were even. For SK hynix the cost is modest: about 4.7 trillion won a year, against revenue running at about 418 trillion won a year (104.6 trillion &times; 4), or 1.1%. With more than half of its output for those two years already promised, a late machine could cost it more than an early one.</p>\n    </aside>\n"
+}

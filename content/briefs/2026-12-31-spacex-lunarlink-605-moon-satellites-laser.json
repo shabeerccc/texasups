@@ -1,0 +1,106 @@
+{
+  "slug": "2026-12-31-spacex-lunarlink-605-moon-satellites-laser",
+  "date": "2026-12-31",
+  "title": "SpaceX Asks to Put 605 Satellites Around the Moon and on the Way There, Where a Laser Beat Radio by at Least 26 Times",
+  "dek": "The Lunarlink network would relay calls and data from the Moon to Starlink by laser. NASA’s crewed Moon flight this year showed why: its radio links managed single-digit megabits per second, a laser 260.",
+  "card": "SpaceX wants FCC permission for 288 satellites orbiting the Moon and 317 on the way there. On Artemis II, a laser link ran at 260 megabits per second while radio stayed in single digits.",
+  "mins": 4,
+  "layers": [
+    "mains",
+    "regulation"
+  ],
+  "maps": [
+    [
+      "mains",
+      "Relay satellites and laser links carrying data between the Moon and Starlink"
+    ],
+    [
+      "regulation",
+      "The FCC must license the radio frequencies before any of it can operate"
+    ]
+  ],
+  "mech": [
+    [
+      "SpaceX Wants to Build 605-Satellite Communications Network Around the Moon",
+      "https://broadbandbreakfast.com/spacex-wants-to-build-605-satellite-communications-network-around-the-moon/",
+      "Broadband Breakfast",
+      "Dec 30, 2026"
+    ],
+    [
+      "SpaceX reveals 605-satellite Lunarlink constellation",
+      "https://www.tomshardware.com/tech-industry/space/elon-musks-spacex-reveals-605-satellite-lunarlink-constellation-to-bring-high-speed-internet-to-the-moon-lunar-satellite-constellation-would-connect-to-starlink-using-optical-links",
+      "Tom&#39;s Hardware",
+      "Dec 31, 2026"
+    ],
+    [
+      "NASA Laser Terminal Enhances Views During Artemis II Mission",
+      "https://www.nasa.gov/missions/artemis/artemis-2/nasa-laser-terminal-enhances-views-during-artemis-ii-mission/",
+      "NASA",
+      "Apr 28, 2026"
+    ],
+    [
+      "Networks Keeping NASA&#39;s Artemis II Mission Connected",
+      "https://www.nasa.gov/missions/artemis/networks-keeping-nasas-artemis-ii-mission-connected/",
+      "NASA",
+      "Jan 28, 2026"
+    ],
+    [
+      "NASA Selects Lunar Relay Contractor for Near Space Network Services",
+      "https://www.nasa.gov/news-release/nasa-selects-lunar-relay-contractor-for-near-space-network-services/",
+      "NASA",
+      "Sep 17, 2024"
+    ],
+    [
+      "Moons of the Solar System (fact sheet)",
+      "https://www.nasa.gov/wp-content/uploads/2009/12/solar_system_moons_lithograph.pdf",
+      "NASA",
+      "2009"
+    ],
+    [
+      "Moon",
+      "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/moon/",
+      "NASA",
+      "reference page"
+    ]
+  ],
+  "opp": [
+    [
+      "NASA Selects Lunar Relay Contractor for Near Space Network Services",
+      "https://www.nasa.gov/news-release/nasa-selects-lunar-relay-contractor-for-near-space-network-services/",
+      "NASA",
+      "Sep 17, 2024"
+    ],
+    [
+      "SpaceX eyes full Starship recovery as Starlink subs miss estimates",
+      "https://www.lightreading.com/satellite/spacex-eyes-full-starship-recovery-as-starlink-subs-miss-estimates",
+      "Light Reading",
+      "Oct 21, 2026"
+    ],
+    [
+      "SpaceX&#39;s AI business is beating expectations",
+      "https://techcrunch.com/2026/10/20/spacexs-ai-business-is-beating-expectations/",
+      "TechCrunch",
+      "Oct 20, 2026"
+    ],
+    [
+      "SpaceX reveals 605-satellite Lunarlink constellation",
+      "https://www.tomshardware.com/tech-industry/space/elon-musks-spacex-reveals-605-satellite-lunarlink-constellation-to-bring-high-speed-internet-to-the-moon-lunar-satellite-constellation-would-connect-to-starlink-using-optical-links",
+      "Tom&#39;s Hardware",
+      "Dec 31, 2026"
+    ]
+  ],
+  "why": "SpaceX wants to extend Starlink to the Moon with 605 satellites, connecting astronauts and rovers anywhere on the surface to Earth, mostly by laser. It still needs FCC approval, and the rocket meant to launch it is still in testing.",
+  "topics": [
+    "spacex",
+    "starlink"
+  ],
+  "connects": [
+    {
+      "slug": "2026-12-23-spacex-recovers-whole-starship-first-time",
+      "dir": "same",
+      "why": "Lunarlink is expected to launch on Starship. Flight 16 carried 24 Starlink satellites to Earth orbit; 605 of similar size would fill 26 such loads.",
+      "analysis": true
+    }
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">SpaceX asked the Federal Communications Commission (FCC) on Dec 28 for permission to deploy Lunarlink, a network of 288 satellites orbiting the Moon and 317 between the Moon and Earth (<a href=\"https://broadbandbreakfast.com/spacex-wants-to-build-605-satellite-communications-network-around-the-moon/\">Broadband Breakfast</a>). The FCC had not commented on the application as of Dec 31 (<a href=\"https://www.tomshardware.com/tech-industry/space/elon-musks-spacex-reveals-605-satellite-lunarlink-constellation-to-bring-high-speed-internet-to-the-moon-lunar-satellite-constellation-would-connect-to-starlink-using-optical-links\">Tom&#39;s Hardware</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>The Moon blocks the signal.</strong> When a spacecraft passes behind the Moon, radio to and from Earth is cut off. NASA planned for about 41 minutes of silence on Artemis II, this year&#39;s crewed flight around the Moon. Placing relay satellites around the Moon is how NASA intends to end those gaps (<a href=\"https://www.nasa.gov/missions/artemis/networks-keeping-nasas-artemis-ii-mission-connected/\">NASA, networks</a>). The Moon&#39;s South Pole has a similar problem: without relays, the choice of landing sites there is significantly limited, because of the lack of a direct link to ground stations on Earth (<a href=\"https://www.nasa.gov/news-release/nasa-selects-lunar-relay-contractor-for-near-space-network-services/\">NASA, relay contract</a>).</p>\n    <p><strong>Radio was the slow link.</strong> On Artemis II, NASA&#39;s radio networks, as currently set up, were limited to single-digit megabits per second at lunar distance. A laser terminal on the same capsule, Orion, sent data down at 260 megabits per second, and one session moved 26 gigabytes in under an hour (<a href=\"https://www.nasa.gov/missions/artemis/artemis-2/nasa-laser-terminal-enhances-views-during-artemis-ii-mission/\">NASA, laser terminal</a>). By our arithmetic, 26 gigabytes takes about 13 minutes at the full laser rate and at least 6.4 hours at 9 megabits per second.</p>\n    <p><strong>What SpaceX proposes.</strong> Lunarlink would connect astronauts, spacecraft and rovers to Earth (<a href=\"https://broadbandbreakfast.com/spacex-wants-to-build-605-satellite-communications-network-around-the-moon/\">Broadband Breakfast</a>), and SpaceX says it would work \"anywhere on the lunar surface.\" It would use radio to reach its users and to control its satellites. Traffic to Earth would go mostly by laser to the Starlink satellites already circling Earth. SpaceX argues that those laser links fall outside the FCC&#39;s authority, so the application covers only the radio frequencies (<a href=\"https://www.tomshardware.com/tech-industry/space/elon-musks-spacex-reveals-605-satellite-lunarlink-constellation-to-bring-high-speed-internet-to-the-moon-lunar-satellite-constellation-would-connect-to-starlink-using-optical-links\">Tom&#39;s Hardware</a>). Some of the satellites would travel alongside Starship on its lunar missions, and some could carry cameras that send back nearly real-time pictures of the surface (<a href=\"https://broadbandbreakfast.com/spacex-wants-to-build-605-satellite-communications-network-around-the-moon/\">Broadband Breakfast</a>).</p>\n    <p><strong>They wear out.</strong> The satellites in circular lunar orbits have a projected life of five years. At the end, SpaceX would crash them into designated areas of the Moon. They are expected to launch on Starship (<a href=\"https://www.tomshardware.com/tech-industry/space/elon-musks-spacex-reveals-605-satellite-lunarlink-constellation-to-bring-high-speed-internet-to-the-moon-lunar-satellite-constellation-would-connect-to-starlink-using-optical-links\">Tom&#39;s Hardware</a>).</p>\n    <p><strong>The distances.</strong> The Moon&#39;s mean radius is 1,737.4 km (<a href=\"https://www.nasa.gov/wp-content/uploads/2009/12/solar_system_moons_lithograph.pdf\">NASA, moons fact sheet</a>), and it orbits about 384,000 km from Earth on average (<a href=\"https://www.nasa.gov/aeronautics/aeronautics-stem/bga/moon/\">NASA, Moon</a>).</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>605</b><span>satellites requested: 288 around the Moon, 317 between it and Earth</span></div>\n      <div class=\"stat\"><b>260 Mbps</b><span>laser rate from Orion on Artemis II; radio managed single digits</span></div>\n      <div class=\"stat\"><b>41 min</b><span>planned Artemis II blackout behind the Moon</span></div>\n    </div>\n    <aside class=\"analysis\">\n      <p>Our analysis: geometry explains why one relay isn&#39;t enough. As an example, a satellite 1,000 km above a Moon 1,737 km in radius can see at most 18% of the surface at once and circles the Moon in about 3.6 hours, so any one spot loses it for most of each lap. A handful of well-placed satellites could cover a single region such as the South Pole. A fleet of 288 suggests SpaceX wants many satellites overhead everywhere, for capacity as well as coverage. Lasers don&#39;t fix the delay, though: light needs about 1.3 seconds to cross the roughly 384,000 km to Earth, so a rover driver on Earth waits about 2.6 seconds to see the result of a command, before any relay or processing delay.</p>\n    </aside>\n\n    <h2>The opportunity</h2>\n    <p><strong>Current revenue.</strong> SpaceX reported $14.6 billion of revenue for the third quarter of 2026, up 161% year over year. Its connectivity unit, which includes Starlink, brought in $5.24 billion of that, and businesses and governments accounted for $2.12 billion of the unit&#39;s total (<a href=\"https://www.lightreading.com/satellite/spacex-eyes-full-starship-recovery-as-starlink-subs-miss-estimates\">Light Reading</a>).</p>\n    <p><strong>When it adds up.</strong> Lunarlink can&#39;t add revenue this quarter or next: it has no FCC approval, and Starship, the rocket meant to carry it, is still in testing (<a href=\"https://www.tomshardware.com/tech-industry/space/elon-musks-spacex-reveals-605-satellite-lunarlink-constellation-to-bring-high-speed-internet-to-the-moon-lunar-satellite-constellation-would-connect-to-starlink-using-optical-links\">Tom&#39;s Hardware</a>). SpaceX forecast total revenue of $33 billion to $37 billion for the first quarter of 2027, before this filing (<a href=\"https://techcrunch.com/2026/10/20/spacexs-ai-business-is-beating-expectations/\">TechCrunch</a>).</p>\n    <p><strong>How much, and whether it recurs.</strong> No source we opened gives a price, a cost or a customer for Lunarlink. The clearest measure of demand is NASA&#39;s contract with Intuitive Machines for relay services between geostationary orbit and the Moon. It is worth up to $4.82 billion over five years plus a five-year option, from October 2024 to September 2034, and is paid out through individual task orders (<a href=\"https://www.nasa.gov/news-release/nasa-selects-lunar-relay-contractor-for-near-space-network-services/\">NASA, relay contract</a>).</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: spread evenly over 10 years, NASA&#39;s ceiling is about $482 million a year. SpaceX&#39;s connectivity unit made $5.24 billion in one quarter, or about $21 billion at an annual rate, so even work equal to the whole NASA ceiling would add only about 2%. Relay service paid by task order would recur, but so would the cost: a five-year life means replacing about 58 of the 288 lunar-orbit satellites a year. One government contract is unlikely to fill a fleet this size. SpaceX&#39;s own Moon missions would be the natural first user, with paying customers later.</p>\n    </aside>\n"
+}
