@@ -63,6 +63,8 @@ Stage 2 pass. These lines are leads from the owner's research, not sources.
 - 2026-12-30-google-tpu-2027-volume-matches-nvidia (news scan: Google TPU volumes near Nvidia's in 2027)
 - 2026-12-31-sk-hynix-asml-duv-6-53-billion-euros-80-machines (news scan: SK hynix orders ASML DUV tools)
 - 2026-12-31-spacex-lunarlink-605-moon-satellites-laser (Daily Watch: SpaceX Lunarlink FCC filing)
+- 2027-01-01-nrg-1-2-gw-texas-gas-plant-ai-capacity-payment (WebSearch: NRG signs hyperscaler for Donie, Texas gas plant)
+- 2027-01-01-us-law-asml-servicing-china-343-scanners (news scan and Daily Watch: export-control law reaches ASML servicing in China)
 
 ## Dropped
 

@@ -1,0 +1,107 @@
+{
+  "slug": "2027-01-01-nrg-1-2-gw-texas-gas-plant-ai-capacity-payment",
+  "date": "2027-01-01",
+  "title": "NRG Signs an AI Customer for a 1.2 GW Texas Gas Plant, With a Fixed Charge Owed Even if the Servers Sit Idle",
+  "dek": "The $3.2 billion plant will mostly serve one unnamed cloud company for 15 years. By our estimate the fixed charge works out to about $57 per megawatt-hour if the data center runs nonstop, and double that at half load.",
+  "card": "An unnamed AI company signed for 1 GW of a new $3.2 billion gas plant in Texas. It pays mainly for capacity, so idle servers get expensive. We work out how expensive.",
+  "mins": 4,
+  "layers": [
+    "reservoir",
+    "water-tower"
+  ],
+  "maps": [
+    [
+      "reservoir",
+      "A new gas plant backed by one AI customer&#39;s 15-year contract"
+    ],
+    [
+      "water-tower",
+      "The 1 GW data center it is built beside"
+    ]
+  ],
+  "mech": [
+    [
+      "NRG Energy’s First “Bring Your Own Power” Gas-Fired Plant to Supply AI Hyperscaler in Texas",
+      "https://www.powermag.com/nrg-energys-first-bring-your-own-power-gas-fired-plant-to-supply-ai-hyperscaler-in-texas/",
+      "POWER",
+      "Dec 30, 2026"
+    ],
+    [
+      "The POWER Interview: NRG’s Case for Bring Your Own Power",
+      "https://www.powermag.com/the-power-interview-nrgs-case-for-bring-your-own-power-and-the-labor-to-build-it/",
+      "POWER",
+      "Aug 5, 2026"
+    ],
+    [
+      "NRG Energy Q2 2026 earnings call transcript",
+      "https://www.fool.com/earnings/call-transcripts/2026/08/11/nrg-energy-nrg-q2-2026-earnings-call-transcript/",
+      "Motley Fool",
+      "Aug 11, 2026"
+    ],
+    [
+      "7HA gas turbine",
+      "https://www.gevernova.com/gas-power/products/gas-turbines/7ha",
+      "GE Vernova",
+      "Accessed Jan 1, 2027"
+    ],
+    [
+      "PJM Capacity Shortfall Surges to 16.3 GW",
+      "https://www.powermag.com/pjm-capacity-shortfall-surges-to-16-3-gw-in-third-consecutive-auction-to-miss-reliability-target/",
+      "POWER",
+      "Dec 23, 2026"
+    ],
+    [
+      "Gas Turbine Boom Tests Supply Chains as OEMs Race to Expand",
+      "https://www.powermag.com/ansaldo-us-gas-turbine-market-equipment-crunch/",
+      "POWER",
+      "Sep 1, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "NRG Energy company page (segment and nine-month revenue)",
+      "https://www.fool.com/quote/nyse/nrg/",
+      "Motley Fool",
+      "Accessed Jan 1, 2027"
+    ],
+    [
+      "NRG Energy Q3 2026 earnings call transcript",
+      "https://www.fool.com/earnings/call-transcripts/2026/11/09/nrg-energy-nrg-q3-2026-earnings-call-transcript/",
+      "Motley Fool",
+      "Nov 9, 2026"
+    ],
+    [
+      "NRG Energy Q2 2026 earnings call transcript",
+      "https://www.fool.com/earnings/call-transcripts/2026/08/11/nrg-energy-nrg-q2-2026-earnings-call-transcript/",
+      "Motley Fool",
+      "Aug 11, 2026"
+    ],
+    [
+      "NRG Energy’s First “Bring Your Own Power” Gas-Fired Plant to Supply AI Hyperscaler in Texas",
+      "https://www.powermag.com/nrg-energys-first-bring-your-own-power-gas-fired-plant-to-supply-ai-hyperscaler-in-texas/",
+      "POWER",
+      "Dec 30, 2026"
+    ]
+  ],
+  "why": "One AI company has signed for most of a new 1.2 GW gas plant beside its data center. Under terms NRG described in August, about 95% of the project’s free cash flow comes from a fixed payment, however much the data center runs. The first unit is due in late 2029.",
+  "topics": [
+    "ai-power",
+    "gas-turbines",
+    "texas"
+  ],
+  "connects": [
+    {
+      "slug": "2026-12-01-gas-turbines-sold-out-through-2030",
+      "dir": "same",
+      "why": "GE Vernova’s turbines are mostly sold out through 2030; NRG’s 5.4 GW of reserved units gives it a place in that queue for a late-2029 start.",
+      "analysis": true
+    },
+    {
+      "slug": "2026-12-25-pjm-capacity-shortfall-16-3-gw-price-cap",
+      "dir": "same",
+      "why": "PJM’s capped auction pays about $259 per installed megawatt per day; this plant’s expected earnings work out to about $1,140, roughly 4.4 times as much.",
+      "analysis": true
+    }
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">NRG Energy said on Dec 30 that an unnamed AI and cloud company has signed a 15-year contract for power from a new 1.2 gigawatt (GW) gas plant near Donie, in east-central Texas. The $3.2 billion plant will sit beside the customer&#39;s data center. One gigawatt goes to the customer and 200 megawatts (MW) to the Texas grid (<a href=\"https://www.powermag.com/nrg-energys-first-bring-your-own-power-gas-fired-plant-to-supply-ai-hyperscaler-in-texas/\">POWER</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>Two units, built beside the load.</strong> The plant is two combined-cycle units: gas turbines whose exhaust heat also makes steam for a second turbine. The first is expected by late 2029 and the second by early 2030 (<a href=\"https://www.powermag.com/nrg-energys-first-bring-your-own-power-gas-fired-plant-to-supply-ai-hyperscaler-in-texas/\">POWER</a>). NRG reserved nine such units totaling 5.4 GW with turbine maker GE Vernova and builder Kiewit (<a href=\"https://www.powermag.com/the-power-interview-nrgs-case-for-bring-your-own-power-and-the-labor-to-build-it/\">POWER interview</a>). GE Vernova says its 7HA turbines turn up to 64% of their fuel&#39;s energy into electricity in this kind of plant (<a href=\"https://www.gevernova.com/gas-power/products/gas-turbines/7ha\">GE Vernova</a>).</p>\n    <p><strong>The customer pays for megawatts.</strong> NRG set out the terms in August, before the contract was signed. A fixed capacity payment covers the cost of building the plant plus a return, and it was to start as soon as the plant enters service. A separate payment covers gas and running costs (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/08/11/nrg-energy-nrg-q2-2026-earnings-call-transcript/\">NRG Q2 call transcript</a>). NRG said about 95% of the project&#39;s free cash flow (cash left after costs) would come from the capacity payment, however much the data center runs. The customer&#39;s parent company would guarantee the contract (<a href=\"https://www.powermag.com/the-power-interview-nrgs-case-for-bring-your-own-power-and-the-labor-to-build-it/\">POWER interview</a>). The Dec 30 report doesn&#39;t restate these terms.</p>\n    <p><strong>What that costs.</strong> The build works out to about $2,700 per kilowatt (<a href=\"https://www.powermag.com/the-power-interview-nrgs-case-for-bring-your-own-power-and-the-labor-to-build-it/\">POWER interview</a>). In August NRG expected at least $500 million a year of adjusted EBITDA (earnings before interest, taxes, depreciation and amortization) at full operation. Its chief executive put the all-in price at probably &ldquo;$85 to $90 plus&rdquo; per megawatt-hour (MWh) at the customer&#39;s expected usage (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/08/11/nrg-energy-nrg-q2-2026-earnings-call-transcript/\">NRG Q2 call transcript</a>).</p>\n    <p><strong>For comparison.</strong> PJM, the largest US grid operator, also pays plants to be available. Its December auction hit its price cap of $337.83 per MW per day for the year starting June 2029. That is per MW of credited capacity, which averages 76.7 MW for every 100 MW installed (<a href=\"https://www.powermag.com/pjm-capacity-shortfall-surges-to-16-3-gw-in-third-consecutive-auction-to-miss-reliability-target/\">POWER, PJM auction</a>).</p>\n    <p><strong>The turbine queue.</strong> GE Vernova said in July it was mostly sold out through 2030 (<a href=\"https://www.powermag.com/ansaldo-us-gas-turbine-market-equipment-crunch/\">POWER, September</a>). NRG had already paid for reservations, and expected to have spent $0.8 billion on the project by the end of 2026 (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/08/11/nrg-energy-nrg-q2-2026-earnings-call-transcript/\">NRG Q2 call transcript</a>).</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>1.2 GW</b><span>new gas plant, 1 GW of it for one AI customer</span></div>\n      <div class=\"stat\"><b>$2,700/kW</b><span>NRG&#39;s build cost</span></div>\n      <div class=\"stat\"><b>15 years</b><span>contract length</span></div>\n    </div>\n    <aside class=\"analysis\">\n      <p>Our analysis: NRG hasn&#39;t published the fixed charge, so we use its $500 million of expected yearly earnings as a stand-in. Across 1,200 MW that is about $1,140 per installed MW per day. PJM&#39;s capped price works out to about $259 on the same basis ($337.83 &times; 0.767), so NRG&#39;s figure is roughly 4.4 times higher. PJM plants also earn money selling electricity, which narrows the real gap. Even so, the gap shows what a new plant needs when one buyer carries most of it. A fixed charge also punishes idle servers. Spread over 1 GW running every hour of the year (8.76 million MWh), $500 million is about $57 per MWh. At half that usage it is $114, before any gas is burned. That gives the customer a strong reason to keep its computers busy. The layout matters too. Nine units totaling 5.4 GW means about 600 MW each, so if one of Donie&#39;s two stops, the other covers only 60% of a 1 GW load. The site would then need the grid, other backup or a smaller computing load. NRG&#39;s paid-up place in the turbine queue is a big part of why 2029 is possible.</p>\n    </aside>\n\n    <h2>The opportunity</h2>\n    <p><strong>Current revenue.</strong> NRG had $27.2 billion of revenue in the nine months to Sept 30, 2026, up from $23.0 billion in the same period of 2025. Its Texas segment brought in $3.7 billion in the third quarter (<a href=\"https://www.fool.com/quote/nyse/nrg/\">Motley Fool company page</a>).</p>\n    <p><strong>When it adds up.</strong> Not this quarter or next. Payments start when the plant enters service (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/08/11/nrg-energy-nrg-q2-2026-earnings-call-transcript/\">NRG Q2 call transcript</a>), and the first unit is due in late 2029 (<a href=\"https://www.powermag.com/nrg-energys-first-bring-your-own-power-gas-fired-plant-to-supply-ai-hyperscaler-in-texas/\">POWER</a>). Until then the project is spending: NRG planned $1 billion in 2027, $1.1 billion in 2028 and $0.3 billion in 2029 (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/08/11/nrg-energy-nrg-q2-2026-earnings-call-transcript/\">NRG Q2 call transcript</a>). Its 2027 guidance is $5.5 billion to $6.0 billion of adjusted EBITDA, before the planned sale of 4.9 GW of other plants (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/11/09/nrg-energy-nrg-q3-2026-earnings-call-transcript/\">NRG Q3 call transcript</a>).</p>\n    <p><strong>How much, and whether it recurs.</strong> The income recurs for 15 years from a single customer. NRG has given the $500 million earnings figure but no revenue figure for the contract. It is also discussing a further project with the same customer totaling close to 2.4 GW (<a href=\"https://www.powermag.com/nrg-energys-first-bring-your-own-power-gas-fired-plant-to-supply-ai-hyperscaler-in-texas/\">POWER</a>). In November it said its data center pipeline exceeded the turbines and construction capacity it has reserved (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/11/09/nrg-energy-nrg-q3-2026-earnings-call-transcript/\">NRG Q3 call transcript</a>).</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: $500 million a year for 15 years is $7.5 billion, about 2.3 times the $3.2 billion build cost. It would add roughly 9% to the midpoint of NRG&#39;s 2027 guidance, though not before 2030. Revenue should come in higher than that, because fuel costs are billed on top. If the customer&#39;s expected usage is close to nonstop, $85 to $90 per MWh on 1 GW is about $745 million to $790 million a year; lower usage means less. NRG&#39;s scarce asset here is its place in the turbine queue. Donie uses two of its nine reserved units, or 22%, which leaves room for about three more plants this size.</p>\n    </aside>\n"
+}

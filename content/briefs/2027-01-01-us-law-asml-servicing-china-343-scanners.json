@@ -1,0 +1,106 @@
+{
+  "slug": "2027-01-01-us-law-asml-servicing-china-343-scanners",
+  "date": "2027-01-01",
+  "title": "US Chip Bill Targets Repairs on 343 ASML Scanners China Already Owns, Serviced About Twice a Year",
+  "dek": "Chinese chipmakers bought about 180 of one model in 2024 and 2025 alone. Some parts wear out in months, and once the bill is law, allies get 150 days to fall in line.",
+  "card": "China’s chipmakers own an estimated 343 ASML immersion scanners, and some parts last a month or two. We work out what happens if the repair visits stop.",
+  "mins": 4,
+  "layers": [
+    "pumping-station",
+    "regulation"
+  ],
+  "maps": [
+    [
+      "pumping-station",
+      "The scanners that print China&#39;s advanced chips, and the parts they use up"
+    ],
+    [
+      "regulation",
+      "A US bill that reaches machines already installed abroad"
+    ]
+  ],
+  "mech": [
+    [
+      "U.S. Curbs Threaten China Chip Tool Servicing",
+      "https://www.trendforce.com/news/2027/01/01/news-u-s-curbs-threaten-china-chip-tool-servicing-smics-asml-replacement-cost-estimated-nearly-60-higher/",
+      "TrendForce News",
+      "Jan 1, 2027"
+    ],
+    [
+      "China stockpiled 343 immersion DUV tools for advanced chipmaking",
+      "https://www.tomshardware.com/tech-industry/semiconductors/china-stockpiled-343-immersion-duv-tools-for-advanced-chipmaking-report-claims-270-asml-scanners-can-produce-7nm-processors-without-sanctioned-euv-tools",
+      "Tom’s Hardware",
+      "Oct 5, 2026"
+    ],
+    [
+      "ASML and EU condemn new US bans on chipmaking equipment for China",
+      "https://www.tomshardware.com/tech-industry/semiconductors/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china-warn-servicing-curbs-could-worsen-chip-shortages-and-put-ip-at-risk",
+      "Tom’s Hardware",
+      "Dec 22, 2026"
+    ],
+    [
+      "U.S. NDAA Heads for House Vote, Eyes Tighter Curbs on ASML",
+      "https://www.trendforce.com/news/2026/12/10/news-u-s-ndaa-heads-for-house-vote-eyes-18-month-blackwell-ban-on-china-and-tighter-curbs-on-asml/",
+      "TrendForce News",
+      "Dec 10, 2026"
+    ],
+    [
+      "MATCH Act Puts China’s DUV Access in Focus",
+      "https://www.trendforce.com/news/2026/12/23/deep-dive-match-act-puts-chinas-duv-access-in-focus-how-well-stocked-are-cxmt-and-ymtc/",
+      "TrendForce News",
+      "Dec 23, 2026"
+    ],
+    [
+      "ASML Just Issued a Major Warning on the MATCH Act",
+      "https://www.fool.com/investing/2026/12/23/asml-just-issued-a-major-warning-and-it-could-be-great-news-for-micron-investors/",
+      "Motley Fool",
+      "Dec 23, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "ASML Q3 2026 earnings call transcript",
+      "https://www.fool.com/earnings/call-transcripts/2026/10/14/asml-asml-q3-2026-earnings-call-transcript/",
+      "Motley Fool",
+      "Oct 14, 2026"
+    ],
+    [
+      "U.S. Curbs Threaten China Chip Tool Servicing",
+      "https://www.trendforce.com/news/2027/01/01/news-u-s-curbs-threaten-china-chip-tool-servicing-smics-asml-replacement-cost-estimated-nearly-60-higher/",
+      "TrendForce News",
+      "Jan 1, 2027"
+    ],
+    [
+      "ASML and EU condemn new US bans on chipmaking equipment for China",
+      "https://www.tomshardware.com/tech-industry/semiconductors/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china-warn-servicing-curbs-could-worsen-chip-shortages-and-put-ip-at-risk",
+      "Tom’s Hardware",
+      "Dec 22, 2026"
+    ],
+    [
+      "ASML Just Issued a Major Warning on the MATCH Act",
+      "https://www.fool.com/investing/2026/12/23/asml-just-issued-a-major-warning-and-it-could-be-great-news-for-micron-investors/",
+      "Motley Fool",
+      "Dec 23, 2026"
+    ]
+  ],
+  "why": "The bill reaches past new sales to the upkeep of machines China already has: an estimated 343 immersion scanners that the manufacturer typically services about every six months.",
+  "topics": [
+    "chips",
+    "memory"
+  ],
+  "connects": [
+    {
+      "slug": "2026-12-23-congress-chip-export-bill-331-0-location-checks",
+      "dir": "related",
+      "why": "The chip export package the House passed 331-0 contains the servicing rule that reaches these 343 scanners.",
+      "analysis": false
+    },
+    {
+      "slug": "2026-12-31-sk-hynix-asml-duv-6-53-billion-euros-80-machines",
+      "dir": "same",
+      "why": "ASML builds about 130 immersion scanners a year. SK hynix’s order would take an estimated 80, so replacing China’s 343 would compete for the same scarce supply.",
+      "analysis": true
+    }
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">A US chip export bill that was expected to become law today, Jan 1, reaches machines China already owns (<a href=\"https://www.trendforce.com/news/2027/01/01/news-u-s-curbs-threaten-china-chip-tool-servicing-smics-asml-replacement-cost-estimated-nearly-60-higher/\">TrendForce News</a>). Congress passed it on Dec 21. It covers the servicing of deep ultraviolet (DUV) chip-printing machines as well as their sale (<a href=\"https://www.fool.com/investing/2026/12/23/asml-just-issued-a-major-warning-and-it-could-be-great-news-for-micron-investors/\">Motley Fool</a>). We found no confirmation yet that it has become law.</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>The machines.</strong> Immersion scanners print fine chip patterns by shining DUV light through a film of liquid (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/10/14/asml-asml-q3-2026-earnings-call-transcript/\">ASML Q3 call transcript</a>). Chinese-owned chipmakers imported an estimated 343 of them from the Dutch company ASML between 2012 and early 2026, according to the Center for Technology &amp; Statecraft (CTS), a Washington think tank. About 270 are one model, the NXT:1980i, which can make 7-nanometer-class chips by printing a layer in several passes. CTS estimates Chinese buyers took about 90 of that model in 2024 and 89 in 2025. How many scanners still run is unclear (<a href=\"https://www.tomshardware.com/tech-industry/semiconductors/china-stockpiled-343-immersion-duv-tools-for-advanced-chipmaking-report-claims-270-asml-scanners-can-produce-7nm-processors-without-sanctioned-euv-tools\">Tom&#39;s Hardware</a>).</p>\n    <p><strong>They wear out on a schedule.</strong> Some parts need replacing every one to two months, according to a person familiar with the work. A foundry industry source says the manufacturer typically calibrates and maintains a scanner about every six months, and that parts of its light source, such as the discharge chamber, last about a year. Chinese factories do some of this work themselves from stock, but optics, sensors and calibration software are hard to replace. Without repairs or spares, machines can lose performance, yield fewer good chips or stop (<a href=\"https://www.trendforce.com/news/2027/01/01/news-u-s-curbs-threaten-china-chip-tool-servicing-smics-asml-replacement-cost-estimated-nearly-60-higher/\">TrendForce News</a>).</p>\n    <p><strong>What the bill changes.</strong> Its MATCH Act section (Multilateral Alignment of Technology Controls on Hardware) could severely restrict ASML&#39;s ability to service the machines already in China (<a href=\"https://www.tomshardware.com/tech-industry/semiconductors/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china-warn-servicing-curbs-could-worsen-chip-shortages-and-put-ip-at-risk\">Tom&#39;s Hardware, December</a>). In the version written into the defense bill, servicing needs US approval, and existing factories run by companies based outside China, potentially including Samsung&#39;s and SK hynix&#39;s, are exempt for five years (<a href=\"https://www.trendforce.com/news/2026/12/10/news-u-s-ndaa-heads-for-house-vote-eyes-18-month-blackwell-ban-on-china-and-tighter-curbs-on-asml/\">TrendForce, Dec 10</a>). Allies including the Netherlands and Japan get 150 days after it becomes law to align their own rules (<a href=\"https://www.fool.com/investing/2026/12/23/asml-just-issued-a-major-warning-and-it-could-be-great-news-for-micron-investors/\">Motley Fool</a>). Less advanced &ldquo;dry&rdquo; scanners mostly fall outside it. Nothing changes for ASML straight away, since the rules depend on talks between Washington and its allies (<a href=\"https://www.tomshardware.com/tech-industry/semiconductors/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china-warn-servicing-curbs-could-worsen-chip-shortages-and-put-ip-at-risk\">Tom&#39;s Hardware, December</a>).</p>\n    <p><strong>Buying a replacement is costlier.</strong> Appraisers valued one immersion scanner at a Beijing subsidiary of SMIC, China&#39;s largest contract chipmaker. It was booked at 516 million yuan when it entered service in 2021; replacing it would have cost 821 million yuan ($123 million) as of August 2025 (<a href=\"https://www.trendforce.com/news/2027/01/01/news-u-s-curbs-threaten-china-chip-tool-servicing-smics-asml-replacement-cost-estimated-nearly-60-higher/\">TrendForce News</a>).</p>\n    <p><strong>One exposed company.</strong> CXMT, China&#39;s main maker of DRAM (computer memory), has about 42 immersion scanners, by CTS&#39;s estimate. Its new factories could eventually double its capacity to around 600,000 wafers a month. China&#39;s planning agency reportedly summoned CXMT and the storage-chip maker YMTC in December to assess their machines and spare parts. One report in September said Chinese memory makers held enough ASML machines for three years of expansion, but how long their spare parts would last isn&#39;t public (<a href=\"https://www.trendforce.com/news/2026/12/23/deep-dive-match-act-puts-chinas-duv-access-in-focus-how-well-stocked-are-cxmt-and-ymtc/\">TrendForce, Dec 23</a>).</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>343</b><span>ASML immersion scanners imported by Chinese-owned chipmakers, by CTS&#39;s estimate</span></div>\n      <div class=\"stat\"><b>~6 months</b><span>typical gap between manufacturer services</span></div>\n      <div class=\"stat\"><b>150 days</b><span>for allies to align their rules</span></div>\n    </div>\n    <aside class=\"analysis\">\n      <p>Our analysis: if all 343 scanners still run and each is serviced twice a year, that is about 690 visits a year, or 13 a week. If the bill became law on Jan 1, the 150 days would end on May 31, 2027. That gives factories time to stock up, but a scanner uses a one-to-two-month part two to five times in the same span. After a cutoff the short-lived parts would run out first, so the effects would show within months unless stockpiles fill the gap. CXMT shows the scale. Its expansion target implies roughly 300,000 wafers a month now, or about 7,000 for each of its 42 scanners. If all 42 are equally productive, one scanner down takes about 2.4% of its immersion printing with it. Printing a layer in several passes makes this worse, because every wafer needs more scanner time.</p>\n    </aside>\n\n    <h2>The opportunity</h2>\n    <p><strong>Current revenue.</strong> ASML had &euro;11.7 billion of net sales in the third quarter of 2026. Of that, &euro;3.3 billion came from servicing and upgrading machines already installed worldwide. It expects &euro;44 billion to &euro;45 billion of sales for all of 2026, around 20% of it from China (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/10/14/asml-asml-q3-2026-earnings-call-transcript/\">ASML Q3 call transcript</a>). China&#39;s share of its machine sales was higher before that: 41% in 2024 and 33% in 2025 (<a href=\"https://www.tomshardware.com/tech-industry/semiconductors/china-stockpiled-343-immersion-duv-tools-for-advanced-chipmaking-report-claims-270-asml-scanners-can-produce-7nm-processors-without-sanctioned-euv-tools\">Tom&#39;s Hardware</a>). We found no ASML figure for how much of its service income is Chinese.</p>\n    <p><strong>When it adds up.</strong> The bill adds no revenue for ASML, and its passage doesn&#39;t immediately change what ASML can ship to China (<a href=\"https://www.tomshardware.com/tech-industry/semiconductors/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china-warn-servicing-curbs-could-worsen-chip-shortages-and-put-ip-at-risk\">Tom&#39;s Hardware, December</a>). ASML&#39;s fourth-quarter guidance, given in October, was &euro;14.2 billion to &euro;15.2 billion of sales, including about &euro;3.7 billion from installed machines (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/10/14/asml-asml-q3-2026-earnings-call-transcript/\">ASML Q3 call transcript</a>). After the vote, ASML still expected to meet its targets and kept its plan to build 30% more immersion scanners in 2027 (<a href=\"https://www.tomshardware.com/tech-industry/semiconductors/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china-warn-servicing-curbs-could-worsen-chip-shortages-and-put-ip-at-risk\">Tom&#39;s Hardware, December</a>).</p>\n    <p><strong>How much, and whether it recurs.</strong> Servicing repeats for as long as a machine runs, and Chinese firms already service other imported chip tools. Jiangsu Shenzhou Semiconductor supports the power systems inside them, and its technical support revenue rose from 227 million yuan in 2023 to 276 million yuan in 2025, nearly 22% over two years. Jiangsu Domo takes used machines apart for scarce spares, and its customers include SMIC (<a href=\"https://www.trendforce.com/news/2027/01/01/news-u-s-curbs-threaten-china-chip-tool-servicing-smics-asml-replacement-cost-estimated-nearly-60-higher/\">TrendForce News</a>). A pseudonymous lithography expert cited by Tom&#39;s Hardware has warned that Beijing could hand ASML&#39;s service contracts to a state-owned Chinese scanner maker, Shanghai Aishengna (<a href=\"https://www.tomshardware.com/tech-industry/semiconductors/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china-warn-servicing-curbs-could-worsen-chip-shortages-and-put-ip-at-risk\">Tom&#39;s Hardware, December</a>). ASML&#39;s machines for the most advanced chips, which use extreme ultraviolet (EUV) light, were already barred from China. ASML warned that the bill could &ldquo;potentially accelerate the development of alternatives&rdquo; (<a href=\"https://www.fool.com/investing/2026/12/23/asml-just-issued-a-major-warning-and-it-could-be-great-news-for-micron-investors/\">Motley Fool</a>).</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: if China&#39;s share of ASML&#39;s service income matched its 20% share of sales, it would be about &euro;0.66 billion a quarter, or &euro;2.6 billion a year. The true figure could be lower, because EUV machines barred from China also earn service income, or higher, because China took 41% of machine sales in 2024 and 33% in 2025. A full year&#39;s loss of &euro;2.6 billion would be about 6% of the &euro;44 billion to &euro;45 billion ASML expects for 2026. The reporting we cite doesn&#39;t say either Shenzhou or Domo services scanners, so their growth shows demand for local repair rather than a ready substitute for ASML. Optics and calibration software are where the 343 machines remain exposed.</p>\n    </aside>\n"
+}
