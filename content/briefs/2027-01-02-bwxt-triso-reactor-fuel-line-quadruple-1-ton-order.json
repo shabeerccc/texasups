@@ -1,0 +1,82 @@
+{
+  "slug": "2027-01-02-bwxt-triso-reactor-fuel-line-quadruple-1-ton-order",
+  "date": "2027-01-02",
+  "title": "BWXT to Nearly Quadruple a Reactor-Fuel Line; First Big Order Equals About Five Years of Today’s Output",
+  "dek": "Some new reactor designs need a coated fuel that few factories make. BWXT is spending $25 million to expand its line. By our estimate it could then keep about 140 MW of reactors running.",
+  "card": "Some new reactors need a coated fuel made on small lines. BWXT aims to expand one about fourfold by 2030. We work out how many megawatts that keeps running.",
+  "mins": 4,
+  "layers": [
+    "reservoir"
+  ],
+  "maps": [
+    [
+      "reservoir",
+      "The fuel supply behind the next generation of nuclear plants"
+    ]
+  ],
+  "mech": [
+    [
+      "BWXT to Nearly Quadruple TRISO Nuclear Fuel Manufacturing Capacity in Lynchburg",
+      "https://www.powermag.com/bwxt-to-nearly-quadruple-triso-nuclear-fuel-manufacturing-capacity-in-lynchburg/",
+      "POWER",
+      "Dec 23, 2026"
+    ],
+    [
+      "BWXT Q3 2026 earnings call transcript",
+      "https://www.fool.com/earnings/call-transcripts/2026/11/02/bwxt-q3-2026-earnings-call-transcript/",
+      "Motley Fool",
+      "Nov 2, 2026"
+    ],
+    [
+      "X-Energy Q3 2026 earnings call transcript",
+      "https://www.fool.com/earnings/call-transcripts/2026/11/12/x-energy-xe-q3-2026-earnings-call-transcript/",
+      "Motley Fool",
+      "Nov 12, 2026"
+    ],
+    [
+      "TRISO Particles: The Most Robust Nuclear Fuel on Earth",
+      "https://www.energy.gov/ne/articles/triso-particles-most-robust-nuclear-fuel-earth",
+      "US Department of Energy",
+      "Accessed Jan 2, 2027"
+    ],
+    [
+      "What is High-Assay Low-Enriched Uranium (HALEU)?",
+      "https://www.energy.gov/ne/articles/what-high-assay-low-enriched-uranium-haleu",
+      "US Department of Energy",
+      "Accessed Jan 2, 2027"
+    ],
+    [
+      "Why nuclear startups are supersizing their small modular reactors",
+      "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+      "TechCrunch",
+      "Dec 29, 2026"
+    ]
+  ],
+  "opp": [
+    [
+      "BWXT Q3 2026 earnings call transcript",
+      "https://www.fool.com/earnings/call-transcripts/2026/11/02/bwxt-q3-2026-earnings-call-transcript/",
+      "Motley Fool",
+      "Nov 2, 2026"
+    ],
+    [
+      "BWXT to Nearly Quadruple TRISO Nuclear Fuel Manufacturing Capacity in Lynchburg",
+      "https://www.powermag.com/bwxt-to-nearly-quadruple-triso-nuclear-fuel-manufacturing-capacity-in-lynchburg/",
+      "POWER",
+      "Dec 23, 2026"
+    ]
+  ],
+  "why": "Some new reactor designs, including X-energy’s and Kairos Power’s, are built around a coated uranium fuel. BWXT’s line has been able to make a couple of hundred kilograms a year, and one customer has already ordered a metric ton. The expansion aims for about four times that output by 2030.",
+  "topics": [
+    "ai-power"
+  ],
+  "connects": [
+    {
+      "slug": "2026-12-24-amazon-beaver-valley-1872-mw-nuclear-12-reactors-fuel",
+      "dir": "same",
+      "why": "Beaver Valley’s 12 proposed reactors would use about 764,000 pebbles a year, roughly 5.5 metric tons of uranium; BWXT’s expanded line equals about a seventh of that.",
+      "analysis": true
+    }
+  ],
+  "body_html": "    <h2>What happened</h2>\n    <p class=\"hook\">BWX Technologies (BWXT) said on Dec 22 that it will nearly quadruple output of a coated nuclear fuel called TRISO at its plant in Lynchburg, Virginia. It told POWER it will spend $25 million, start up the new coating furnaces in 2028 and aim for the full fourfold increase by 2030 (<a href=\"https://www.powermag.com/bwxt-to-nearly-quadruple-triso-nuclear-fuel-manufacturing-capacity-in-lynchburg/\">POWER</a>).</p>\n\n    <h2>How it actually works</h2>\n    <p><strong>A containment wall around every speck.</strong> TRISO stands for tri-structural isotropic. Each particle is a uranium kernel about the size of a poppy seed, wrapped in layers of carbon and ceramic that hold in radioactive by-products. The US Department of Energy says the particles cannot melt in a commercial high-temperature reactor (<a href=\"https://www.energy.gov/ne/articles/triso-particles-most-robust-nuclear-fuel-earth\">Department of Energy</a>). The particles are then set in graphite, as small compacts or as round pebbles, depending on the reactor (<a href=\"https://www.powermag.com/bwxt-to-nearly-quadruple-triso-nuclear-fuel-manufacturing-capacity-in-lynchburg/\">POWER</a>). X-energy and Kairos Power are among the developers whose reactors are designed to use it (<a href=\"https://www.energy.gov/ne/articles/triso-particles-most-robust-nuclear-fuel-earth\">Department of Energy</a>).</p>\n    <p><strong>The line is small.</strong> Chief executive Rex Geveden told analysts in November that Lynchburg could make &ldquo;a couple of hundred kilograms a year&rdquo;. He said new technology, extra equipment and better operations could &ldquo;at least quadruple&rdquo; that (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/11/02/bwxt-q3-2026-earnings-call-transcript/\">BWXT Q3 call transcript</a>). BWXT won&#39;t publish exact capacity, citing competition (<a href=\"https://www.powermag.com/bwxt-to-nearly-quadruple-triso-nuclear-fuel-manufacturing-capacity-in-lynchburg/\">POWER</a>).</p>\n    <p><strong>The order is large.</strong> In October, microreactor developer Antares Nuclear placed a first order for fuel containing one metric ton of uranium. Manufacturing runs through the end of the decade (<a href=\"https://www.powermag.com/bwxt-to-nearly-quadruple-triso-nuclear-fuel-manufacturing-capacity-in-lynchburg/\">POWER</a>). BWXT calls Antares its first large-scale commercial customer, and the same line must also make fuel for the US Army&#39;s Janus microreactor program (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/11/02/bwxt-q3-2026-earnings-call-transcript/\">BWXT Q3 call transcript</a>).</p>\n    <p><strong>How much power a ton of fuel supports.</strong> X-energy is building a fuel plant, TX-1, in Tennessee. It is designed to make 700,000 pebbles a year containing five metric tons of uranium (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/11/12/x-energy-xe-q3-2026-earnings-call-transcript/\">X-energy Q3 call transcript</a>). That is enough to keep up to 11 of its reactors running once they are up and fuelled (<a href=\"https://www.powermag.com/bwxt-to-nearly-quadruple-triso-nuclear-fuel-manufacturing-capacity-in-lynchburg/\">POWER</a>). Each of those reactors is rated at 80 megawatts (MW) (<a href=\"https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/\">TechCrunch</a>).</p>\n    <p><strong>Others are building too.</strong> Standard Nuclear&#39;s existing plant can process 0.5 metric tons of uranium a year. It wants federal clearance in February 2027 to run two more, each starting at up to one metric ton (<a href=\"https://www.powermag.com/bwxt-to-nearly-quadruple-triso-nuclear-fuel-manufacturing-capacity-in-lynchburg/\">POWER</a>).</p>\n    <div class=\"stats\">\n      <div class=\"stat\"><b>4&times;</b><span>planned TRISO output at Lynchburg by 2030</span></div>\n      <div class=\"stat\"><b>1 metric ton</b><span>uranium in Antares&#39; first order</span></div>\n      <div class=\"stat\"><b>$25 million</b><span>cost of the expansion</span></div>\n    </div>\n    <aside class=\"analysis\">\n      <p>Our analysis: BWXT didn&#39;t say whether its &ldquo;couple of hundred kilograms&rdquo; counts uranium or finished fuel. We read it as 200 kg of uranium, the unit used for the Antares order; if it means finished fuel, the line is smaller than we estimate. Antares&#39; one ton would then fill the old line for five years with no room for the Army. At four times the rate, 800 kg, it takes 15 months. TX-1&#39;s design numbers show what that is worth in electricity. Eleven 80 MW reactors make 880 MW on five tons a year, or 176 MW per ton. That works out to about 7 grams of uranium and 11 megawatt-hours per pebble, if the reactors run nonstop. On the same ratio, BWXT&#39;s line goes from refuelling about 35 MW to about 140 MW. Filling a new reactor for the first time takes extra fuel. Microreactors use their fuel differently, so this is a guide to scale. It suggests the expanded line suits early microreactors, while fleets of power plants need factories several times larger.</p>\n    </aside>\n\n    <h2>The opportunity</h2>\n    <p><strong>Current revenue.</strong> BWXT had revenue of $953.0 million in the third quarter of 2026, up 10% year over year. Government Operations, the segment that reports its advanced nuclear work, brought in $639.1 million, up 4% year over year (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/11/02/bwxt-q3-2026-earnings-call-transcript/\">BWXT Q3 call transcript</a>).</p>\n    <p><strong>When it adds up.</strong> The expansion adds nothing this quarter or next, because the new furnaces start in 2028. Fuel from the existing line can bring in revenue sooner: Antares expects to use BWXT fuel in its first electricity-producing reactor, which it is targeting for operation in 2027 (<a href=\"https://www.powermag.com/bwxt-to-nearly-quadruple-triso-nuclear-fuel-manufacturing-capacity-in-lynchburg/\">POWER</a>). For 2027, BWXT expects Government Operations revenue to grow by a high single-digit to low double-digit percentage. It targets $5.5 billion to $6 billion of company revenue by 2030 (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/11/02/bwxt-q3-2026-earnings-call-transcript/\">BWXT Q3 call transcript</a>).</p>\n    <p><strong>How much, and whether it recurs.</strong> Our sources give no price for the Antares contract. It can repeat: the deal covers several years, allows for more fuel later, and sets quantities through individual task orders. BWXT isn&#39;t the only supplier, though: Antares also has a firm one-ton order with Standard Nuclear, with options for up to seven more tons (<a href=\"https://www.powermag.com/bwxt-to-nearly-quadruple-triso-nuclear-fuel-manufacturing-capacity-in-lynchburg/\">POWER</a>).</p>\n    <p><strong>The bigger factory is still a maybe.</strong> BWXT is also planning a commercial plant in Gillette, Wyoming, with Kairos Power, and expects a final investment decision in 2028. As of December 2025, the proposal combined $100 million from the state with $473.6 million from BWXT. Kairos has an agreement with Google for up to 500 MW of reactors by 2035 (<a href=\"https://www.powermag.com/bwxt-to-nearly-quadruple-triso-nuclear-fuel-manufacturing-capacity-in-lynchburg/\">POWER</a>). Geveden set two conditions: firm demand, starting with Kairos, and a commercial supply of HALEU, or high-assay low-enriched uranium (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/11/02/bwxt-q3-2026-earnings-call-transcript/\">BWXT Q3 call transcript</a>). That is uranium enriched to between 5% and 20%; today&#39;s reactors use up to 5% (<a href=\"https://www.energy.gov/ne/articles/what-high-assay-low-enriched-uranium-haleu\">Department of Energy</a>).</p>\n    <aside class=\"analysis\">\n      <p>Our analysis: at 176 MW per ton, Google&#39;s 500 MW would need about 2.8 tons of uranium a year once running, more than three times what the expanded Lynchburg line could make. Kairos uses a different reactor, so the true figure will differ, but the gap is wide enough to explain why Wyoming is on the table. If $25 million is the full cost of the Lynchburg work, it is about 4% of the roughly $574 million once proposed for Wyoming. That lets BWXT serve the Army and Antares while it waits for the orders and enriched uranium that would justify a full factory.</p>\n    </aside>\n"
+}

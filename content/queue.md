@@ -65,6 +65,7 @@ Stage 2 pass. These lines are leads from the owner's research, not sources.
 - 2026-12-31-spacex-lunarlink-605-moon-satellites-laser (Daily Watch: SpaceX Lunarlink FCC filing)
 - 2027-01-01-nrg-1-2-gw-texas-gas-plant-ai-capacity-payment (WebSearch: NRG signs hyperscaler for Donie, Texas gas plant)
 - 2027-01-01-us-law-asml-servicing-china-343-scanners (news scan and Daily Watch: export-control law reaches ASML servicing in China)
+- 2027-01-02-bwxt-triso-reactor-fuel-line-quadruple-1-ton-order (news scan: BWXT TRISO fuel line expansion)
 
 ## Dropped
 
@@ -76,3 +77,4 @@ Stage 2 pass. These lines are leads from the owner's research, not sources.
 - From the AI Hardware Supply Chain PDF: ETF list, analyst targets, six-stock comparison, hedge-fund flows, P/E and earnings guidance (investment content, banned)
 - Tesla Austin R&D chip fab projected at $8B (Dec 19): failed Stage 2 twice on source attribution; the Governor's release and other outlets weren't reachable to spread sourcing
 - Ibiden chip substrates nearly booked through 2035 (Dec 24): failed Stage 2 twice; Ibiden's latest reported sales and forecast weren't on any reachable page (ibiden.com, digitimes.com, quartr.com blocked by the session's network settings)
+- XPeng IRON robots, 6,300 a month to match its cars' profit (Jan 2): still failed Stage 2 after two fix rounds; the last issue was "last quarter" used for Q3 2026 figures (small wording fix, sources held up)
